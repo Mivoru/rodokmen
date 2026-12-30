@@ -951,7 +951,11 @@
   "id": "a1736-a1737",
   "otec": "a1736",
   "matka": "a1737",
-  "svatba": null,
+  "svatba": {
+   "text": "před 24. 4. 1741",
+   "rok": 1741,
+   "typ": "před"
+  },
   "stav": "D",
   "nalezy": []
  },
@@ -972,7 +976,7 @@
   "otec": "a1740",
   "matka": "a1741",
   "svatba": {
-   "text": "před 1739",
+   "text": "před 15. 12. 1739",
    "rok": 1739,
    "typ": "před"
   },
@@ -984,8 +988,8 @@
   "otec": "a1742",
   "matka": "a1743",
   "svatba": {
-   "text": "před 13. 1. 1744",
-   "rok": 1744,
+   "text": "před 19. 4. 1740",
+   "rok": 1740,
    "typ": "před"
   },
   "stav": "D",
@@ -1145,6 +1149,18 @@
   "otec": "a3438",
   "matka": "a3439",
   "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3480-a3481",
+  "otec": "a3480",
+  "matka": "a3481",
+  "svatba": {
+   "text": "před 8. 9. 1713",
+   "rok": 1713,
+   "typ": "před"
+  },
   "stav": "D",
   "nalezy": []
  },
@@ -3244,18 +3260,20 @@
   ]
  },
  {
-  "id": "a1737_1-a1737",
-  "otec": "a1737_1",
-  "matka": "a1737",
+  "id": "a1736-a1736_1",
+  "otec": "a1736",
+  "matka": "a1736_1",
   "svatba": {
-   "text": "7. 1. 1772",
-   "rok": 1772,
-   "typ": "přesně",
-   "datum": "1772-01-07"
+   "text": "před 7. 1. 1751",
+   "rok": 1751,
+   "typ": "před"
   },
   "stav": "P",
   "nalezy": [
-   "N733"
+   "N681",
+   "N721",
+   "N733",
+   "N775"
   ]
  },
  {
@@ -3380,6 +3398,17 @@
   "id": "a1742-a1742_1",
   "otec": "a1742",
   "matka": "a1742_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [
+   "N792",
+   "N788"
+  ]
+ },
+ {
+  "id": "a1742-a1742_2",
+  "otec": "a1742",
+  "matka": "a1742_2",
   "svatba": {
    "text": "21. 1. 1769 Jičín",
    "rok": 1769,

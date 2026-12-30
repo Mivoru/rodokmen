@@ -1071,6 +1071,16 @@
  },
  {
   "rodina": "a870-a871",
+  "dite": "eral0",
+  "stav": "D"
+ },
+ {
+  "rodina": "a870-a871",
+  "dite": "erdo0",
+  "stav": "D"
+ },
+ {
+  "rodina": "a870-a871",
   "dite": "erjos",
   "stav": "D"
  },
@@ -1421,36 +1431,6 @@
  },
  {
   "rodina": "a1736-a1737",
-  "dite": "zd1kat",
-  "stav": "P"
- },
- {
-  "rodina": "a1736-a1737",
-  "dite": "zd1do1",
-  "stav": "P"
- },
- {
-  "rodina": "a1736-a1737",
-  "dite": "zd1js1",
-  "stav": "P"
- },
- {
-  "rodina": "a1736-a1737",
-  "dite": "zd1jos",
-  "stav": "P"
- },
- {
-  "rodina": "a1736-a1737",
-  "dite": "zd1do2",
-  "stav": "P"
- },
- {
-  "rodina": "a1736-a1737",
-  "dite": "zd1lu2",
-  "stav": "P"
- },
- {
-  "rodina": "a1736-a1737",
   "dite": "zd1jan",
   "stav": "P"
  },
@@ -1497,7 +1477,7 @@
  {
   "rodina": "a1740-a1741",
   "dite": "a870",
-  "stav": "P"
+  "stav": "D"
  },
  {
   "rodina": "a1740-a1741",
@@ -1512,6 +1492,11 @@
  {
   "rodina": "a1740-a1741",
   "dite": "er1dka",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1742-a1743",
+  "dite": "rglud",
   "stav": "P"
  },
  {
@@ -1762,6 +1747,16 @@
  {
   "rodina": "a3438-a3439",
   "dite": "a1719",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3480-a3481",
+  "dite": "a1740",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3480-a3481",
+  "dite": "erzuz",
   "stav": "P"
  },
  {
@@ -2631,6 +2626,11 @@
  },
  {
   "rodina": "a868-a868_1",
+  "dite": "zdbar",
+  "stav": "D"
+ },
+ {
+  "rodina": "a868-a868_1",
   "dite": "zdfra",
   "stav": "D"
  },
@@ -2745,6 +2745,36 @@
   "stav": "D"
  },
  {
+  "rodina": "a1736-a1736_1",
+  "dite": "zd1kat",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1736-a1736_1",
+  "dite": "zd1do1",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1736-a1736_1",
+  "dite": "zd1js1",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1736-a1736_1",
+  "dite": "zd1jos",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1736-a1736_1",
+  "dite": "zd1do2",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1736-a1736_1",
+  "dite": "zd1lu2",
+  "stav": "P"
+ },
+ {
   "rodina": "a1738-a1738_1",
   "dite": "krkat7",
   "stav": "D"
@@ -2752,6 +2782,11 @@
  {
   "rodina": "a1738-a1738_1",
   "dite": "krvac7",
+  "stav": "D"
+ },
+ {
+  "rodina": "a1738-a1738_1",
+  "dite": "krfrt",
   "stav": "D"
  },
  {
@@ -2805,7 +2840,17 @@
   "stav": "P"
  },
  {
-  "rodina": "a1742-a1742_1",
+  "rodina": "er1jan-er1jan_1",
+  "dite": "er1js",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1742-a1742_2",
+  "dite": "rgjan",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1742-a1742_2",
   "dite": "rgkat",
   "stav": "D"
  },
