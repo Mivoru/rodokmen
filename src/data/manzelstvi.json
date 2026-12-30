@@ -405,7 +405,11 @@
   "id": "a430-a431",
   "otec": "a430",
   "matka": "a431",
-  "svatba": null,
+  "svatba": {
+   "text": "mezi 9/1802 a 10/1807",
+   "rok": 1802,
+   "typ": "mezi"
+  },
   "stav": "D",
   "nalezy": []
  },
@@ -461,9 +465,9 @@
   "otec": "a440",
   "matka": "a441",
   "svatba": {
-   "text": "nejspíš před 10. 6. 1807",
-   "rok": 1807,
-   "typ": "před"
+   "text": "nejspíš mezi 9/1803 a 6/1807",
+   "rok": 1803,
+   "typ": "mezi"
   },
   "stav": "D",
   "nalezy": []
@@ -631,20 +635,6 @@
    "datum": "1775-08-22"
   },
   "stav": "D",
-  "nalezy": []
- },
- {
-  "id": "a860-a861",
-  "otec": "a860",
-  "matka": "a861",
-  "svatba": {
-   "text": "27. 5. 1776 Smidary",
-   "rok": 1776,
-   "typ": "přesně",
-   "datum": "1776-05-27",
-   "misto": "Smidary"
-  },
-  "stav": "P",
   "nalezy": []
  },
  {
@@ -943,28 +933,6 @@
    "typ": "přesně",
    "datum": "1743-05-07",
    "misto": "Chroustov"
-  },
-  "stav": "D",
-  "nalezy": []
- },
- {
-  "id": "a1720-x",
-  "otec": "a1720",
-  "matka": null,
-  "svatba": null,
-  "stav": "D",
-  "nalezy": []
- },
- {
-  "id": "a1722-a1723",
-  "otec": "a1722",
-  "matka": "a1723",
-  "svatba": {
-   "text": "nejspíš 23. 1. 1752 Starý Bydžov (P)",
-   "rok": 1752,
-   "typ": "asi",
-   "datum": "1752-01-23",
-   "misto": "Starý Bydžov"
   },
   "stav": "D",
   "nalezy": []
@@ -3090,22 +3058,6 @@
   ]
  },
  {
-  "id": "ru1_1-ru1",
-  "otec": "ru1_1",
-  "matka": "ru1",
-  "svatba": {
-   "text": "25. 5. 1801 Starý Bydžov",
-   "rok": 1801,
-   "typ": "přesně",
-   "datum": "1801-05-25",
-   "misto": "Starý Bydžov"
-  },
-  "stav": "P",
-  "nalezy": [
-   "N823"
-  ]
- },
- {
   "id": "a868-a868_1",
   "otec": "a868",
   "matka": "a868_1",
@@ -3769,6 +3721,29 @@
   "stav": "D",
   "nalezy": [
    "N850"
+  ]
+ },
+ {
+  "id": "a860-x",
+  "otec": "a860",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a430-rskor",
+  "otec": "a430",
+  "matka": "rskor",
+  "svatba": {
+   "text": "26. 5. 1786 Chomutice",
+   "rok": 1786,
+   "typ": "přesně",
+   "datum": "1786-05-26"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N878"
   ]
  }
 ]

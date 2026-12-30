@@ -1304,8 +1304,10 @@
   },
   "popis": "podruh, později hajný",
   "stav": "D",
-  "prameny": "10376/010; svatba 148-12 sken 168 (voják, 38 let); 148-3628 sken 116, panský hajný",
-  "nalezy": [],
+  "prameny": "10376/010; svatba 148-12 sken 168 (voják, 38 let); 148-3628 sken 116, panský hajný; v Chotělicích 11/1852–12/1872 nezemřel",
+  "nalezy": [
+   "N870"
+  ],
   "povolani": [
    "hajný",
    "podruh"
@@ -1329,15 +1331,18 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1809–1810 (P)",
+   "text": "7. 9. 1809 Nevratice 49",
    "rok": 1809,
-   "typ": "asi"
+   "typ": "přesně",
+   "datum": "1809-09-07"
   },
   "umrti": null,
   "popis": "z Chotělic 31",
   "stav": "D",
-  "prameny": "148-12 skeny 163 a 168 (vdova po Josefu Giranovi)",
-  "nalezy": [],
+  "prameny": "148-12 skeny 163 a 168 (vdova po Josefu Giranovi); křest 57-1 sken 204 (f. 214v)",
+  "nalezy": [
+   "N872"
+  ],
   "povolani": [],
   "mista": [
    "Chotělice",
@@ -1477,21 +1482,29 @@
   "generace": 7,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš křest 22. 7. 1813 Kněžice 59 (P)",
+   "rok": 1813,
+   "typ": "asi",
+   "datum": "1813-07-22",
+   "misto": "Kněžice"
+  },
   "umrti": null,
   "popis": "baráčník, V. Kozojedy 42",
   "stav": "D",
-  "prameny": "",
-  "nalezy": [],
+  "prameny": "190-5 sken 132; křest Kněžice 03 sken 51 (eBadatelna, ID 6603)",
+  "nalezy": [
+   "N880"
+  ],
   "povolani": [
    "baráčník"
   ],
   "mista": [
+   "Kněžice",
    "Velké Kozojedy"
   ],
   "prijmeni": "Rančák",
   "rokRazeni": 1813,
-  "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -1538,21 +1551,28 @@
   "generace": 7,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "křest 12. 5. 1824 Lhota Bradlecká 32",
+   "rok": 1824,
+   "typ": "přesně",
+   "datum": "1824-05-12",
+   "misto": "Lhota Bradlecká 32"
+  },
   "umrti": null,
   "popis": "V. Kozojedy",
   "stav": "D",
-  "prameny": "",
+  "prameny": "křest 187-4 sken 117 (s. 224); 190-6 sken 179",
   "nalezy": [
-   "85"
+   "85",
+   "N860"
   ],
   "povolani": [],
   "mista": [
+   "Lhota Bradlecká",
    "Velké Kozojedy"
   ],
   "prijmeni": "Červená",
-  "rokRazeni": 1814,
-  "rokOdhad": true,
+  "rokRazeni": 1824,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -1907,17 +1927,20 @@
    "misto": "Chotělice"
   },
   "umrti": {
-   "text": "před 9. 5. 1871",
-   "rok": 1871,
-   "typ": "před"
+   "text": "19. 4. 1870 Chotělice 56, 67 let",
+   "rok": 1870,
+   "typ": "přesně",
+   "datum": "1870-04-19",
+   "misto": "Chotělice"
   },
   "popis": "švec",
   "stav": "D",
-  "prameny": "František Ignác; 10375/041; svatba 148-12 sken 161; 148-3628 sken 115 (obuvník, č. 47); František † 1854 v č. 55 je jiný muž, 148-16 sken 137",
+  "prameny": "František Ignác; 10375/041; svatba 148-12 sken 161; 148-3628 sken 115 (obuvník, č. 47); František † 1854 v č. 55 je jiný muž, 148-16 sken 137; úmrtí 148-3630 sken 128 (s. 251)",
   "nalezy": [
    "129",
    "N824",
-   "N833"
+   "N833",
+   "N868"
   ],
   "povolani": [
    "švec a obuvník"
@@ -2050,28 +2073,37 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "nejspíš 19. 10. 1777",
-   "rok": 1777,
-   "typ": "asi",
-   "datum": "1777-10-19"
+   "text": "asi 1761 (25 let při svatbě 1786; podle úmrtí asi 1754)",
+   "rok": 1761,
+   "typ": "asi"
   },
   "umrti": {
-   "text": "před 26. 2. 1827 (P)",
-   "rok": 1827,
-   "typ": "před"
+   "text": "5. 11. 1824 Chotělice 46, zapsáno 70 let",
+   "rok": 1824,
+   "typ": "přesně",
+   "datum": "1824-11-05",
+   "misto": "Chotělice"
   },
-  "popis": "Chotělice 31",
+  "popis": "baráčník, Nevratice 47, 49 a 51, později Chotělice 46; r. 1849 psán jako tesař",
   "stav": "D",
-  "prameny": "křest 148-5 sken 40 (jméno matky v něm není); 148-12 sken 160; křest 1777 je pochybný, viz 860; při svatbě dcery 1845 je psán jako domkář z Nevratic",
+  "prameny": "1. svatba 57-8321 sken 23 (f. 18v); úmrtí 148-16 sken 116 (s. 296); křty dětí 57-5371 a 57-1; dřívější křest 19. 10. 1777 neplatí, dítě zemřelo 30. 4. 1778 (148-14 sken 72)",
   "nalezy": [
-   "N854"
+   "N854",
+   "N865",
+   "N866",
+   "N876",
+   "N877",
+   "N878"
   ],
-  "povolani": [],
+  "povolani": [
+   "tesař",
+   "baráčník"
+  ],
   "mista": [
    "Chotělice"
   ],
   "prijmeni": "Rosůlek",
-  "rokRazeni": 1777,
+  "rokRazeni": 1761,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -2085,18 +2117,19 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "nejspíš křest 14. 7. 1781 Smrkovice 48 (P)",
+   "text": "křest 14. 7. 1781 Smrkovice 48",
    "rok": 1781,
-   "typ": "asi",
+   "typ": "přesně",
    "datum": "1781-07-14",
    "misto": "Smrkovice"
   },
   "umrti": null,
   "popis": "ze Smrkovic 21",
   "stav": "D",
-  "prameny": "10378/169; křest 118-1 sken 67 (f. 63v)",
+  "prameny": "10378/169; křest 118-1 sken 67 (f. 63v); potvrzuje křest dcery 7. 9. 1809, 57-1 sken 204",
   "nalezy": [
-   "N644"
+   "N644",
+   "N873"
   ],
   "povolani": [],
   "mista": [
@@ -2337,18 +2370,25 @@
   "generace": 8,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1780 (věk při úmrtí, P)",
+   "rok": 1780,
+   "typ": "asi"
+  },
   "umrti": {
-   "text": "před únorem 1845",
-   "rok": 1845,
-   "typ": "před"
+   "text": "nejspíš 13. 3. 1843 Kněžice 98, 63 let (P)",
+   "rok": 1843,
+   "typ": "asi",
+   "datum": "1843-03-13",
+   "misto": "Kněžice"
   },
   "popis": "baráčník, později vejminkář, Kněžice 59",
   "stav": "D",
-  "prameny": "12984/136; křty dětí Kněžice 03 skeny 34 a 43 (eBadatelna, ID 6603)",
+  "prameny": "12984/136; křty dětí Kněžice 03 skeny 34 a 43 (eBadatelna, ID 6603); úmrtí Kněžice 16 sken 23 (eBadatelna, ID 6616)",
   "nalezy": [
    "192",
-   "N846"
+   "N846",
+   "N879"
   ],
   "povolani": [
    "baráčník"
@@ -2357,8 +2397,7 @@
    "Kněžice"
   ],
   "prijmeni": "Rančák",
-  "rokRazeni": 1781,
-  "rokOdhad": true,
+  "rokRazeni": 1780,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -2376,11 +2415,13 @@
   "popis": "z Městce Králové 106",
   "stav": "D",
   "prameny": "190-5 sken 132; křty dětí Kněžice 03 skeny 34 a 43 (eBadatelna, ID 6603); dřívější údaj o Opočnici neplatí",
-  "nalezy": [],
+  "nalezy": [
+   "N881"
+  ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Kršňáková",
-  "rokRazeni": 1781,
+  "rokRazeni": 1780,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -3036,11 +3077,19 @@
    "datum": "1777-08-29",
    "misto": "Chotělice"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "16. 2. 1865 Chotělice 8, zapsáno 92 let",
+   "rok": 1865,
+   "typ": "přesně",
+   "datum": "1865-02-16",
+   "misto": "Chotělice"
+  },
   "popis": "",
   "stav": "D",
-  "prameny": "10374/010",
-  "nalezy": [],
+  "prameny": "10374/010; úmrtí 148-3630 sken 122 (s. 238)",
+  "nalezy": [
+   "N867"
+  ],
   "povolani": [],
   "mista": [
    "Chotělice"
@@ -3268,76 +3317,6 @@
   "jistota": "dolozeno"
  },
  {
-  "id": "a860",
-  "jmeno": "František Rosůlek",
-  "pohlavi": "M",
-  "predek": true,
-  "cislo": 860,
-  "generace": 9,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "asi 1751 (věk při úmrtí, P)",
-   "rok": 1751,
-   "typ": "asi"
-  },
-  "umrti": {
-   "text": "nejspíš 11. 7. 1813 Starý Bydžov 63, 62 let (P)",
-   "rok": 1813,
-   "typ": "asi",
-   "datum": "1813-07-11",
-   "misto": "Starý Bydžov 63"
-  },
-  "popis": "Starý Bydžov 36",
-  "stav": "P",
-  "prameny": "148-11 sken 123 (dům 36 souhlasí); 10374/017; ve smidarské farnosti nekřtěn; úmrtí 153A-3553 sken 20 (s. 35); POCHYBNÉ: v č. 36 zemřeli 1789 a 1790 dva malí synové Václavové, předek 430 tedy nemusí být jeho syn",
-  "nalezy": [
-   "N851"
-  ],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov",
-   "Smidary"
-  ],
-  "prijmeni": "Rosůlek",
-  "rokRazeni": 1751,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
-  "id": "a861",
-  "jmeno": "Marie Kubištová",
-  "pohlavi": "F",
-  "predek": true,
-  "cislo": 861,
-  "generace": 9,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "nejspíš křest 14. 8. 1754 Starý Bydžov (P)",
-   "rok": 1754,
-   "typ": "asi",
-   "datum": "1754-08-14",
-   "misto": "Starý Bydžov"
-  },
-  "umrti": null,
-  "popis": "Starý Bydžov 36",
-  "stav": "P",
-  "prameny": "r. 1781 matka psaná Magdalena; 148-11 sken 123; křest rejstřík 148-3 sken 29; originál křtu 148-3 sken 264 (s. 405); rodičovství k 430 je pochybné, viz 860",
-  "nalezy": [
-   "270"
-  ],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov",
-   "Smidary"
-  ],
-  "prijmeni": "Kubištová",
-  "rokRazeni": 1754,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
   "id": "a862",
   "jmeno": "Ferdinand Hošek",
   "pohlavi": "M",
@@ -3352,16 +3331,17 @@
    "typ": "asi"
   },
   "umrti": {
-   "text": "po 26. 1. 1796",
-   "rok": 1796,
+   "text": "po 7. 9. 1809",
+   "rok": 1809,
    "typ": "po"
   },
   "popis": "polovičník, chalupník, sedlák, Smrkovice 48",
-  "stav": "P",
-  "prameny": "118-1 skeny 34–80; 118-7 sken 9; závisí na křtu 431",
+  "stav": "D",
+  "prameny": "118-1 skeny 34–80; 118-7 sken 9; otec Magdaleny (431) při křtu vnučky 1809, 57-1 sken 204",
   "nalezy": [
    "N645",
-   "N666"
+   "N666",
+   "N873"
   ],
   "povolani": [
    "sedlák",
@@ -3373,7 +3353,7 @@
   "prijmeni": "Hošek",
   "rokRazeni": 1744,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a863",
@@ -3391,8 +3371,8 @@
    "typ": "před"
   },
   "popis": "Smrkovice 48",
-  "stav": "P",
-  "prameny": "118-1 skeny 34 a 67; závisí na křtu 431",
+  "stav": "D",
+  "prameny": "118-1 skeny 34 a 67; rodné příjmení je čtené nejistě",
   "nalezy": [
    "N646"
   ],
@@ -3404,7 +3384,7 @@
   "rokRazeni": 1744,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a864",
@@ -3728,16 +3708,17 @@
   "vetev": 27,
   "narozeni": null,
   "umrti": null,
-  "popis": "soused, Městec Králové 106",
+  "popis": "soused, Městec Králové 106; dříve nejspíš č. 4 a r. 1813 č. 25",
   "stav": "D",
   "prameny": "křest vnuka 15. 8. 1810, Kněžice 03 sken 43 (eBadatelna, ID 6603)",
   "nalezy": [
-   "N844"
+   "N844",
+   "N882"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Kršňák",
-  "rokRazeni": 1753,
+  "rokRazeni": 1752,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -4981,100 +4962,6 @@
   "rokRazeni": 1716,
   "pres": [],
   "jistota": "dolozeno"
- },
- {
-  "id": "a1720",
-  "jmeno": "Václav Rosůlek",
-  "pohlavi": "M",
-  "predek": true,
-  "cislo": 1720,
-  "generace": 10,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": null,
-  "umrti": {
-   "text": "před 27. 5. 1776",
-   "rok": 1776,
-   "typ": "před"
-  },
-  "popis": "Starý Bydžov",
-  "stav": "P",
-  "prameny": "148-11 sken 123",
-  "nalezy": [],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Rosůlek",
-  "rokRazeni": 1723,
-  "rokOdhad": true,
-  "pres": [
-   "a860"
-  ],
-  "jistota": "hypoteza"
- },
- {
-  "id": "a1722",
-  "jmeno": "Jan Kubišta",
-  "pohlavi": "M",
-  "predek": true,
-  "cislo": 1722,
-  "generace": 10,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "nejspíš 13. 5. 1725 Starý Bydžov (P)",
-   "rok": 1725,
-   "typ": "asi",
-   "datum": "1725-05-13",
-   "misto": "Starý Bydžov"
-  },
-  "umrti": {
-   "text": "po květnu 1776",
-   "rok": 1776,
-   "typ": "po"
-  },
-  "popis": "Starý Bydžov",
-  "stav": "P",
-  "prameny": "148-11 sken 123; 148-10 sken 222; ve vsi byl i druhý pár Jan a Marie Kubištovi; křest v originálu 148-2 sken 484, rodiče Jindřich Kubišta a Kateřina (3444, 3445)",
-  "nalezy": [],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Kubišta",
-  "rokRazeni": 1725,
-  "pres": [
-   "a861"
-  ],
-  "jistota": "hypoteza"
- },
- {
-  "id": "a1723",
-  "jmeno": "Marie Skalická (?)",
-  "pohlavi": "F",
-  "predek": true,
-  "cislo": 1723,
-  "generace": 10,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": null,
-  "umrti": null,
-  "popis": "Starý Bydžov",
-  "stav": "P",
-  "prameny": "matka při křtu 1754, rejstřík 148-3 sken 29; 148-10 sken 222",
-  "nalezy": [],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Skalická",
-  "rokRazeni": 1725,
-  "rokOdhad": true,
-  "pres": [
-   "a861"
-  ],
-  "jistota": "hypoteza"
  },
  {
   "id": "a1736",
@@ -19750,9 +19637,10 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1811",
+   "text": "9. 12. 1811 Nevratice 51",
    "rok": 1811,
-   "typ": "asi"
+   "typ": "přesně",
+   "datum": "1811-12-09"
   },
   "umrti": {
    "text": "po 2. 2. 1835",
@@ -19763,7 +19651,8 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "72"
+   "72",
+   "N874"
   ],
   "povolani": [],
   "mista": [
@@ -19782,25 +19671,30 @@
   "generace": 7,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš 28. 7. 1799 Nevratice 47",
+   "rok": 1799,
+   "typ": "asi",
+   "datum": "1799-07-28"
+  },
   "umrti": {
    "text": "po 17. 5. 1877",
    "rok": 1877,
    "typ": "po"
   },
-  "popis": "",
+  "popis": "při křtu syna 1844 je jako její matka psaná Hošková, podle věku je ale z prvního manželství",
   "stav": "D",
   "prameny": "",
   "nalezy": [
    "73",
    "75",
-   "74"
+   "74",
+   "N871"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Rosůlková",
-  "rokRazeni": 1809,
-  "rokOdhad": true,
+  "rokRazeni": 1799,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -19813,9 +19707,10 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1800",
-   "rok": 1800,
-   "typ": "asi"
+   "text": "nejspíš 26. 1. 1797 Nevratice 47",
+   "rok": 1797,
+   "typ": "asi",
+   "datum": "1797-01-26"
   },
   "umrti": {
    "text": "po 11. 9. 1849",
@@ -19827,14 +19722,15 @@
   "prameny": "",
   "nalezy": [
    "183",
-   "184"
+   "184",
+   "N871"
   ],
   "povolani": [],
   "mista": [
    "Chotělice"
   ],
   "prijmeni": "Rosůlková",
-  "rokRazeni": 1800,
+  "rokRazeni": 1797,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -19901,7 +19797,7 @@
    "Chotělice"
   ],
   "prijmeni": "Flégr",
-  "rokRazeni": 1809,
+  "rokRazeni": 1799,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -19964,7 +19860,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Flégrová",
-  "rokRazeni": 1837,
+  "rokRazeni": 1827,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -20160,298 +20056,6 @@
   ],
   "prijmeni": "Ouředník",
   "rokRazeni": 1786,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
-  "id": "ru1",
-  "jmeno": "Kateřina Rosůlková",
-  "pohlavi": "F",
-  "predek": false,
-  "generace": 8,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "15. 9. 1779 Starý Bydžov 36",
-   "rok": 1779,
-   "typ": "přesně",
-   "datum": "1779-09-15",
-   "misto": "Starý Bydžov 36"
-  },
-  "umrti": {
-   "text": "po 25. 5. 1801",
-   "rok": 1801,
-   "typ": "po"
-  },
-  "popis": "",
-  "stav": "P",
-  "prameny": "",
-  "nalezy": [
-   "N823"
-  ],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Rosůlková",
-  "rokRazeni": 1779,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
-  "id": "ru2",
-  "jmeno": "Barbora Rosůlková",
-  "pohlavi": "F",
-  "predek": false,
-  "generace": 8,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "29. 10. 1781 Starý Bydžov 36",
-   "rok": 1781,
-   "typ": "přesně",
-   "datum": "1781-10-29",
-   "misto": "Starý Bydžov 36"
-  },
-  "umrti": null,
-  "popis": "matka zapsána jako Magdalena",
-  "stav": "P",
-  "prameny": "",
-  "nalezy": [],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Rosůlková",
-  "rokRazeni": 1781,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
-  "id": "ru3",
-  "jmeno": "Anna Rosůlková",
-  "pohlavi": "F",
-  "predek": false,
-  "generace": 8,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "19. 3. 1784 Starý Bydžov 36",
-   "rok": 1784,
-   "typ": "přesně",
-   "datum": "1784-03-19",
-   "misto": "Starý Bydžov 36"
-  },
-  "umrti": null,
-  "popis": "",
-  "stav": "P",
-  "prameny": "",
-  "nalezy": [],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Rosůlková",
-  "rokRazeni": 1784,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
-  "id": "ru4",
-  "jmeno": "Josef Rosůlek",
-  "pohlavi": "M",
-  "predek": false,
-  "generace": 8,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "23. 4. 1786 Starý Bydžov 36",
-   "rok": 1786,
-   "typ": "přesně",
-   "datum": "1786-04-23",
-   "misto": "Starý Bydžov 36"
-  },
-  "umrti": null,
-  "popis": "",
-  "stav": "P",
-  "prameny": "",
-  "nalezy": [],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Rosůlek",
-  "rokRazeni": 1786,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
-  "id": "ru5",
-  "jmeno": "Jan Rosůlek",
-  "pohlavi": "M",
-  "predek": false,
-  "generace": 8,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "25. 4. 1787 Starý Bydžov 36",
-   "rok": 1787,
-   "typ": "přesně",
-   "datum": "1787-04-25",
-   "misto": "Starý Bydžov 36"
-  },
-  "umrti": null,
-  "popis": "",
-  "stav": "P",
-  "prameny": "",
-  "nalezy": [],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Rosůlek",
-  "rokRazeni": 1787,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
-  "id": "ru6",
-  "jmeno": "Václav Rosůlek",
-  "pohlavi": "M",
-  "predek": false,
-  "generace": 8,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "asi 30. 5. 1789 Starý Bydžov 36",
-   "rok": 1789,
-   "typ": "asi",
-   "datum": "1789-05-30",
-   "misto": "Starý Bydžov 36"
-  },
-  "umrti": {
-   "text": "20. 6. 1789 Starý Bydžov 36",
-   "rok": 1789,
-   "typ": "přesně",
-   "datum": "1789-06-20",
-   "misto": "Starý Bydžov 36"
-  },
-  "popis": "zemřel ve třech týdnech",
-  "stav": "P",
-  "prameny": "",
-  "nalezy": [
-   "N852"
-  ],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Rosůlek",
-  "rokRazeni": 1789,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
-  "id": "ru7",
-  "jmeno": "Václav Rosůlek",
-  "pohlavi": "M",
-  "predek": false,
-  "generace": 8,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "asi 2. 9. 1790 Starý Bydžov 36",
-   "rok": 1790,
-   "typ": "asi",
-   "datum": "1790-09-02",
-   "misto": "Starý Bydžov 36"
-  },
-  "umrti": {
-   "text": "18. 9. 1790 Starý Bydžov 36",
-   "rok": 1790,
-   "typ": "přesně",
-   "datum": "1790-09-18",
-   "misto": "Starý Bydžov 36"
-  },
-  "popis": "zemřel v 16 dnech",
-  "stav": "P",
-  "prameny": "",
-  "nalezy": [
-   "N852"
-  ],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Rosůlek",
-  "rokRazeni": 1790,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
-  "id": "ru8",
-  "jmeno": "František Rosůlek",
-  "pohlavi": "M",
-  "predek": false,
-  "generace": 8,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "asi 25. 2. 1797 Starý Bydžov 36",
-   "rok": 1797,
-   "typ": "asi",
-   "datum": "1797-02-25",
-   "misto": "Starý Bydžov 36"
-  },
-  "umrti": {
-   "text": "18. 3. 1797 Starý Bydžov 36",
-   "rok": 1797,
-   "typ": "přesně",
-   "datum": "1797-03-18",
-   "misto": "Starý Bydžov 36"
-  },
-  "popis": "zemřel ve třech týdnech",
-  "stav": "P",
-  "prameny": "",
-  "nalezy": [
-   "N852"
-  ],
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Rosůlek",
-  "rokRazeni": 1797,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
-  "id": "ru1_1",
-  "jmeno": "Jan Hollmann",
-  "pohlavi": "M",
-  "predek": false,
-  "generace": 8,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "asi 1773",
-   "rok": 1773,
-   "typ": "asi"
-  },
-  "umrti": null,
-  "popis": "Starý Bydžov 69, vdovec",
-  "stav": "P",
-  "prameny": "",
-  "nalezy": [
-   "N823"
-  ],
-  "prizeny": true,
-  "povolani": [],
-  "mista": [
-   "Starý Bydžov"
-  ],
-  "prijmeni": "Hollmann",
-  "rokRazeni": 1773,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -22997,10 +22601,10 @@
   "linie": "pribyl",
   "vetev": 27,
   "narozeni": {
-   "text": "křest 2. 1. 1816 Lhota Bradlecká 32",
-   "rok": 1816,
+   "text": "křest 25. 4. 1820 Lhota Bradlecká 32",
+   "rok": 1820,
    "typ": "přesně",
-   "datum": "1816-01-02",
+   "datum": "1820-04-25",
    "misto": "Lhota Bradlecká 32"
   },
   "umrti": {
@@ -23008,19 +22612,19 @@
    "rok": 1841,
    "typ": "po"
   },
-  "popis": "",
+  "popis": "křestní list vydán 28. 5. 1844",
   "stav": "D",
   "prameny": "",
   "nalezy": [
    "86",
-   "N847"
+   "N861"
   ],
   "povolani": [],
   "mista": [
    "Lhota Bradlecká"
   ],
   "prijmeni": "Červená",
-  "rokRazeni": 1816,
+  "rokRazeni": 1820,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -28078,5 +27682,280 @@
   "rokRazeni": 1759,
   "pres": [],
   "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a860",
+  "jmeno": "Václav Rosůlek st.",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 860,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 26. 5. 1786",
+   "rok": 1786,
+   "typ": "před"
+  },
+  "popis": "poddaný z císařské strany",
+  "stav": "D",
+  "prameny": "otec při svatbě syna 57-8321 sken 23 (f. 18v); křest syna a vlastní úmrtí zatím nenalezeny",
+  "nalezy": [
+   "N878"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Rosůlek",
+  "rokRazeni": 1733,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "rsjos",
+  "jmeno": "Josef Rosůlek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "4. 10. 1807 Nevratice 47",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-10-04"
+  },
+  "umrti": {
+   "text": "po 3. 5. 1832",
+   "rok": 1832,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N875"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Rosůlek",
+  "rokRazeni": 1807,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "rskor",
+  "jmeno": "Magdalena Kořínková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1765",
+   "rok": 1765,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "mezi 9/1802 a 10/1807",
+   "rok": 1802,
+   "typ": "mezi"
+  },
+  "popis": "dcera Jakuba Kořínka ze Smrkovic",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N876",
+   "N878"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kořínková",
+  "rokRazeni": 1765,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "rsmar",
+  "jmeno": "Marie Magdalena Rosůlková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "11. 4. 1793 Nevratice 37",
+   "rok": 1793,
+   "typ": "přesně",
+   "datum": "1793-04-11"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N871"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Rosůlková",
+  "rokRazeni": 1793,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "rsjan",
+  "jmeno": "Jan Rosůlek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "17. 9. 1802 Nevratice 47",
+   "rok": 1802,
+   "typ": "přesně",
+   "datum": "1802-09-17"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N871"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Rosůlek",
+  "rokRazeni": 1802,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ce1an1",
+  "jmeno": "Anna Červená",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 2. 1. 1816 Lhota Bradlecká 32",
+   "rok": 1816,
+   "typ": "přesně",
+   "datum": "1816-01-02",
+   "misto": "Lhota Bradlecká 32"
+  },
+  "umrti": null,
+  "popis": "nejspíš zemřela malá, úmrtí nehledáno",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N847",
+   "N861"
+  ],
+  "povolani": [],
+  "mista": [
+   "Lhota Bradlecká"
+  ],
+  "prijmeni": "Červená",
+  "rokRazeni": 1816,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ce1jos",
+  "jmeno": "Josef Červený",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 2. 1. 1814 Lhota Bradlecká 32",
+   "rok": 1814,
+   "typ": "přesně",
+   "datum": "1814-01-02",
+   "misto": "Lhota Bradlecká 32"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N862"
+  ],
+  "povolani": [],
+  "mista": [
+   "Lhota Bradlecká"
+  ],
+  "prijmeni": "Červený",
+  "rokRazeni": 1814,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "hn3vac",
+  "jmeno": "Václav Červený",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "22. 4. 1812 Lhota Bradlecká 32",
+   "rok": 1812,
+   "typ": "přesně",
+   "datum": "1812-04-22",
+   "misto": "Lhota Bradlecká 32"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N863"
+  ],
+  "povolani": [],
+  "mista": [
+   "Lhota Bradlecká"
+  ],
+  "prijmeni": "Červený",
+  "rokRazeni": 1812,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "hn3ja1",
+  "jmeno": "Jan Červený",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "10. 1. 1814 Lhota Bradlecká 32",
+   "rok": 1814,
+   "typ": "přesně",
+   "datum": "1814-01-10",
+   "misto": "Lhota Bradlecká 32"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N863"
+  ],
+  "povolani": [],
+  "mista": [
+   "Lhota Bradlecká"
+  ],
+  "prijmeni": "Červený",
+  "rokRazeni": 1814,
+  "pres": [],
+  "jistota": "dolozeno"
  }
 ]
