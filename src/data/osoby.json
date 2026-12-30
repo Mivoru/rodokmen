@@ -1357,12 +1357,20 @@
   "generace": 7,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš křest 22. 9. 1803 Milíčeves 21 (P)",
+   "rok": 1803,
+   "typ": "asi",
+   "datum": "1803-09-22",
+   "misto": "Milíčeves"
+  },
   "umrti": null,
   "popis": "baráčník, Milíčeves 35",
   "stav": "D",
-  "prameny": "",
-  "nalezy": [],
+  "prameny": "křest 112-2 sken 100 (s. 45)",
+  "nalezy": [
+   "N622"
+  ],
   "povolani": [
    "baráčník"
   ],
@@ -1370,8 +1378,7 @@
    "Milíčeves"
   ],
   "prijmeni": "Miffek",
-  "rokRazeni": 1797,
-  "rokOdhad": true,
+  "rokRazeni": 1803,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -1395,7 +1402,7 @@
    "Robousy"
   ],
   "prijmeni": "Ždárská",
-  "rokRazeni": 1797,
+  "rokRazeni": 1803,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -1599,22 +1606,26 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1776 (věk 17 let při svatbě)",
-   "rok": 1776,
-   "typ": "asi"
+   "text": "křest 6. 4. 1777 Sběř 17",
+   "rok": 1777,
+   "typ": "přesně",
+   "datum": "1777-04-06",
+   "misto": "Sběř 17"
   },
   "umrti": null,
   "popis": "ze Sběře 18",
   "stav": "D",
-  "prameny": "12669/285; svatba 181-7 sken 64; možný křest 6. 4. 1777 Sběř 17 (P), 181-2 sken 86",
-  "nalezy": [],
+  "prameny": "12669/285; svatba 181-7 sken 64; možný křest 6. 4. 1777 Sběř 17 (P), 181-2 sken 86; křest 181-2 sken 86 potvrzen vyloučením ostatních (skeny 74–88)",
+  "nalezy": [
+   "N635"
+  ],
   "povolani": [],
   "mista": [
    "Sběř",
    "Hradišťko"
   ],
   "prijmeni": "Novotná",
-  "rokRazeni": 1776,
+  "rokRazeni": 1777,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -2061,21 +2072,91 @@
   "generace": 8,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš křest 14. 7. 1781 Smrkovice 48 (P)",
+   "rok": 1781,
+   "typ": "asi",
+   "datum": "1781-07-14",
+   "misto": "Smrkovice"
+  },
   "umrti": null,
   "popis": "ze Smrkovic 21",
   "stav": "D",
-  "prameny": "10378/169",
-  "nalezy": [],
+  "prameny": "10378/169; křest 118-1 sken 67 (f. 63v)",
+  "nalezy": [
+   "N644"
+  ],
   "povolani": [],
   "mista": [
    "Smrkovice"
   ],
   "prijmeni": "Hošková",
-  "rokRazeni": 1777,
-  "rokOdhad": true,
+  "rokRazeni": 1781,
   "pres": [],
   "jistota": "dolozeno"
+ },
+ {
+  "id": "a432",
+  "jmeno": "Jan Mifek ml.",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 432,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1779 (věk při svatbě)",
+   "rok": 1779,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "baráčník, Milíčeves 21",
+  "stav": "P",
+  "prameny": "112-2 skeny 86, 94, 100; závisí na křtu Václava (216); svatba 112-5 sken 18 (s. 10)",
+  "nalezy": [
+   "N623"
+  ],
+  "povolani": [
+   "baráčník"
+  ],
+  "mista": [
+   "Milíčeves",
+   "Nemyčeves"
+  ],
+  "prijmeni": "Mifek",
+  "rokRazeni": 1779,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a433",
+  "jmeno": "Anna Krejzlarová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 433,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1780 (věk při svatbě)",
+   "rok": 1780,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "z Nemyčevsi 50",
+  "stav": "P",
+  "prameny": "112-2 skeny 94 a 100; závisí na 216; svatba 112-5 sken 18 (s. 10)",
+  "nalezy": [
+   "N624"
+  ],
+  "povolani": [],
+  "mista": [
+   "Nemyčeves"
+  ],
+  "prijmeni": "Krejzlarová",
+  "rokRazeni": 1780,
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a434",
@@ -2087,9 +2168,11 @@
   "linie": "pribyl",
   "vetev": 27,
   "narozeni": {
-   "text": "asi 1779 (věk při svatbě)",
-   "rok": 1779,
-   "typ": "asi"
+   "text": "15. 2. 1781, křest 16. 2. Robousy 27",
+   "rok": 1781,
+   "typ": "přesně",
+   "datum": "1781-02-15",
+   "misto": "Robousy"
   },
   "umrti": {
    "text": "před 12. 4. 1827",
@@ -2098,8 +2181,10 @@
   },
   "popis": "baráčník, Robousy 14",
   "stav": "D",
-  "prameny": "112-3 sken 31, děd při křtu vnuka; svatba v originálu 70-32 sken 73 (s. 138)",
-  "nalezy": [],
+  "prameny": "112-3 sken 31, děd při křtu vnuka; svatba v originálu 70-32 sken 73 (s. 138); křest 70-20 sken 42 (s. 77)",
+  "nalezy": [
+   "N610"
+  ],
   "povolani": [
    "baráčník"
   ],
@@ -2107,7 +2192,7 @@
    "Robousy"
   ],
   "prijmeni": "Ždárský",
-  "rokRazeni": 1779,
+  "rokRazeni": 1781,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -2121,21 +2206,25 @@
   "linie": "pribyl",
   "vetev": 27,
   "narozeni": {
-   "text": "asi 1783 (věk při svatbě)",
-   "rok": 1783,
-   "typ": "asi"
+   "text": "nejspíš křest 7. 3. 1778 Robousy 23 (P)",
+   "rok": 1778,
+   "typ": "asi",
+   "datum": "1778-03-07",
+   "misto": "Robousy"
   },
   "umrti": null,
   "popis": "Robousy 23",
   "stav": "D",
-  "prameny": "112-3 sken 31; svatba v originálu 70-32 sken 73 (s. 138)",
-  "nalezy": [],
+  "prameny": "112-3 sken 31; svatba v originálu 70-32 sken 73 (s. 138); křest 70-20 sken 29 (s. 50)",
+  "nalezy": [
+   "N614"
+  ],
   "povolani": [],
   "mista": [
    "Robousy"
   ],
   "prijmeni": "Erbanová",
-  "rokRazeni": 1783,
+  "rokRazeni": 1778,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -2360,9 +2449,11 @@
   "linie": "pribyl",
   "vetev": 27,
   "narozeni": {
-   "text": "nejspíš asi 1776 (P)",
+   "text": "nejspíš křest 18. 2. 1776 Lhota Bradlecká 27 (P)",
    "rok": 1776,
-   "typ": "asi"
+   "typ": "asi",
+   "datum": "1776-02-18",
+   "misto": "Lhota Bradlecká 27"
   },
   "umrti": {
    "text": "před 26. 4. 1841",
@@ -2371,15 +2462,17 @@
   },
   "popis": "sedlák, V. Kozojedy 23",
   "stav": "D",
-  "prameny": "190-5 sken 139; svatba 112-5 sken 26",
+  "prameny": "190-5 sken 139; svatba 112-5 sken 26; křest 187-2 sken 59 (list 54)",
   "nalezy": [
    "N607",
-   "N601"
+   "N601",
+   "N621"
   ],
   "povolani": [
    "sedlák"
   ],
   "mista": [
+   "Lhota Bradlecká",
    "Velké Kozojedy",
    "Nemyčeves"
   ],
@@ -2450,7 +2543,7 @@
    "Sběř"
   ],
   "prijmeni": "Novotný",
-  "rokRazeni": 1748,
+  "rokRazeni": 1749,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -2471,18 +2564,18 @@
    "typ": "po"
   },
   "popis": "Sběř 17",
-  "stav": "P",
-  "prameny": "181-2 sken 86, závisí na křtu 417",
+  "stav": "D",
+  "prameny": "181-2 sken 86, matka při křtu Marie (417)",
   "nalezy": [],
   "povolani": [],
   "mista": [
    "Sběř"
   ],
   "prijmeni": "Kateřina",
-  "rokRazeni": 1748,
+  "rokRazeni": 1749,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a836",
@@ -3197,6 +3290,207 @@
   "jistota": "pravdepodobne"
  },
  {
+  "id": "a862",
+  "jmeno": "Ferdinand Hošek",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 862,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1744–1745 (věk při 2. svatbě)",
+   "rok": 1744,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "po 26. 1. 1796",
+   "rok": 1796,
+   "typ": "po"
+  },
+  "popis": "polovičník, chalupník, sedlák, Smrkovice 48",
+  "stav": "P",
+  "prameny": "118-1 skeny 34–80; 118-7 sken 9; závisí na křtu 431",
+  "nalezy": [
+   "N645",
+   "N666"
+  ],
+  "povolani": [
+   "sedlák",
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Smrkovice"
+  ],
+  "prijmeni": "Hošek",
+  "rokRazeni": 1744,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a863",
+  "jmeno": "Kateřina Urlichová(?)",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 863,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 26. 1. 1796",
+   "rok": 1796,
+   "typ": "před"
+  },
+  "popis": "Smrkovice 48",
+  "stav": "P",
+  "prameny": "118-1 skeny 34 a 67; závisí na křtu 431",
+  "nalezy": [
+   "N646"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smrkovice"
+  ],
+  "prijmeni": "Urlichová(?)",
+  "rokRazeni": 1744,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a864",
+  "jmeno": "Jan Mifek st. (též Michek)",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 864,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1752 (věk při 2. svatbě)",
+   "rok": 1752,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "mezi 3/1794 a 9. 1. 1798",
+   "rok": 1794,
+   "typ": "mezi"
+  },
+  "popis": "baráčník, nejspíš švec, Milíčeves 2 (1778), pak č. 21",
+  "stav": "P",
+  "prameny": "112A-1 sken 33; 112-5 skeny 18 a 32; 112-2 sken 18; závisí na 216",
+  "nalezy": [
+   "N634"
+  ],
+  "povolani": [
+   "švec a obuvník",
+   "baráčník"
+  ],
+  "mista": [
+   "Milíčeves"
+  ],
+  "prijmeni": "Mifek",
+  "rokRazeni": 1752,
+  "pres": [
+   "a432"
+  ],
+  "jistota": "hypoteza"
+ },
+ {
+  "id": "a865",
+  "jmeno": "Anna Čendelínová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 865,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "mezi 9/1786 a 29. 9. 1792",
+   "rok": 1786,
+   "typ": "mezi"
+  },
+  "popis": "Milíčeves 21",
+  "stav": "P",
+  "prameny": "112-2 sken 18, matka při křtu Anny 1784; u Jana (432) nepřímo",
+  "nalezy": [
+   "N679"
+  ],
+  "povolani": [],
+  "mista": [
+   "Milíčeves"
+  ],
+  "prijmeni": "Čendelínová",
+  "rokRazeni": 1752,
+  "rokOdhad": true,
+  "pres": [
+   "a432"
+  ],
+  "jistota": "hypoteza"
+ },
+ {
+  "id": "a866",
+  "jmeno": "Jiří Krejzlar",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 866,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "chalupník (čtvrtník), Nemyčeves 50",
+  "stav": "P",
+  "prameny": "112-2 sken 94 (s. 32); závisí na 216; 112A-1 sken 45, 112-5 skeny 18, 19, 34",
+  "nalezy": [
+   "N625"
+  ],
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Nemyčeves"
+  ],
+  "prijmeni": "Krejzlar",
+  "rokRazeni": 1744,
+  "rokOdhad": true,
+  "pres": [
+   "a433"
+  ],
+  "jistota": "hypoteza"
+ },
+ {
+  "id": "a867",
+  "jmeno": "Anna Junková(?)",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 867,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Nemyčeves 50",
+  "stav": "P",
+  "prameny": "112-5 skeny 18 a 19; závisí na 216",
+  "nalezy": [
+   "N637"
+  ],
+  "povolani": [],
+  "mista": [
+   "Nemyčeves"
+  ],
+  "prijmeni": "Junková(?)",
+  "rokRazeni": 1744,
+  "rokOdhad": true,
+  "pres": [
+   "a433"
+  ],
+  "jistota": "hypoteza"
+ },
+ {
   "id": "a868",
   "jmeno": "Jiří Ždárský",
   "pohlavi": "M",
@@ -3206,17 +3500,28 @@
   "linie": "pribyl",
   "vetev": 27,
   "narozeni": {
-   "text": "asi 1742 (věk při 2. svatbě)",
+   "text": "asi 1742–1743",
    "rok": 1742,
    "typ": "asi"
   },
-  "umrti": null,
-  "popis": "šenkýř, Robousy 27",
+  "umrti": {
+   "text": "23. 8. 1818 Robousy 33, 75 let",
+   "rok": 1818,
+   "typ": "přesně",
+   "datum": "1818-08-23",
+   "misto": "Robousy"
+  },
+  "popis": "šenkýř a rychtář, Robousy 27 (šenkýř od 1771, rychtář 1773–1778); původem z Podůlší",
   "stav": "D",
-  "prameny": "70-32 skeny 70 a 73",
-  "nalezy": [],
+  "prameny": "70-32 skeny 70 a 73; 70-20 skeny 24–44; svatby 70-19 sken 99 (s. 46) a 70-20 sken 84 (s. 13); 70-20 skeny 7 a 12; úmrtí 70-34 sken 105 (s. 32)",
+  "nalezy": [
+   "N655",
+   "N684",
+   "N739"
+  ],
   "povolani": [
-   "šenkýř"
+   "šenkýř",
+   "rychtář"
   ],
   "mista": [
    "Robousy"
@@ -3235,25 +3540,36 @@
   "generace": 9,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "křest 20. 7. 1758 Robousy",
+   "rok": 1758,
+   "typ": "přesně",
+   "datum": "1758-07-20",
+   "misto": "Robousy"
+  },
   "umrti": {
-   "text": "před 24. 11. 1795",
+   "text": "28. 8. 1795 Robousy 27",
    "rok": 1795,
-   "typ": "před"
+   "typ": "přesně",
+   "datum": "1795-08-28",
+   "misto": "Robousy"
   },
   "popis": "Robousy 27",
-  "stav": "P",
-  "prameny": "70-20 sken 22 (s. 37), matka při křtu Kateřiny 1776; platí, je-li Jan (434) z téhož manželství",
-  "nalezy": [],
+  "stav": "D",
+  "prameny": "70-20 sken 42 (s. 77), matka při křtu Jana (434); skeny 22 a 27, křty dcer 1776 a 1777; křest 70-19 sken 38 (s. 69); svatba 70-20 sken 84 (s. 13); 70-25 skeny 6, 10 a 14; úmrtí 70-34 sken 92 (s. 6)",
+  "nalezy": [
+   "N611",
+   "N703",
+   "N738"
+  ],
   "povolani": [],
   "mista": [
    "Robousy"
   ],
   "prijmeni": "Křišpínová",
-  "rokRazeni": 1742,
-  "rokOdhad": true,
+  "rokRazeni": 1758,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a870",
@@ -3264,16 +3580,29 @@
   "generace": 9,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš 14. 12. 1748, křest 15. 12. Robousy (P)",
+   "rok": 1748,
+   "typ": "asi",
+   "datum": "1748-12-14",
+   "misto": "Robousy"
+  },
   "umrti": {
-   "text": "nejspíš po 20. 11. 1803",
-   "rok": 1803,
-   "typ": "po"
+   "text": "4. 4. 1808 Robousy 26 (dříve 23)",
+   "rok": 1808,
+   "typ": "přesně",
+   "datum": "1808-04-04",
+   "misto": "Robousy"
   },
   "popis": "sedlák, Robousy 23",
   "stav": "D",
-  "prameny": "70-32 sken 73",
-  "nalezy": [],
+  "prameny": "70-32 sken 73; křest 70-19 sken 17 (s. 26); úmrtí 70-34 sken 100 (s. 23)",
+  "nalezy": [
+   "N657",
+   "N662",
+   "N676",
+   "N740"
+  ],
   "povolani": [
    "sedlák"
   ],
@@ -3281,8 +3610,7 @@
    "Robousy"
   ],
   "prijmeni": "Erban",
-  "rokRazeni": 1747,
-  "rokOdhad": true,
+  "rokRazeni": 1748,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -3295,21 +3623,36 @@
   "generace": 9,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
-  "umrti": null,
+  "narozeni": {
+   "text": "nejspíš 13. 1. 1744 Robousy (P)",
+   "rok": 1744,
+   "typ": "asi",
+   "datum": "1744-01-13",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "7. 4. 1819 Robousy 26 (dříve 23)",
+   "rok": 1819,
+   "typ": "přesně",
+   "datum": "1819-04-07",
+   "misto": "Robousy"
+  },
   "popis": "Robousy 23",
-  "stav": "P",
-  "prameny": "70-20 sken 11 (s. 15), matka při křtu Jana 1773; platí, je-li Kateřina (435) z téhož manželství",
-  "nalezy": [],
+  "stav": "D",
+  "prameny": "70-20 sken 11 (s. 15), matka při křtu Jana 1773; sken 29 (s. 50), matka při křtu Kateřiny 1778; 70-20 skeny 51 a 80, dcera Jana Regmana z č. 23; křest 70-19 sken 4 (s. 1); 70-25 skeny 6 a 11; úmrtí 70-34 sken 105 (s. 33)",
+  "nalezy": [
+   "N631",
+   "N672",
+   "N741"
+  ],
   "povolani": [],
   "mista": [
    "Robousy"
   ],
   "prijmeni": "Regmanová",
-  "rokRazeni": 1747,
-  "rokOdhad": true,
+  "rokRazeni": 1744,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a884",
@@ -3446,6 +3789,56 @@
   "rokRazeni": 1753,
   "pres": [],
   "jistota": "dolozeno"
+ },
+ {
+  "id": "a892",
+  "jmeno": "Jan Červený ml.",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 892,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Lhota Bradlecká 27 (1776)",
+  "stav": "P",
+  "prameny": "187-2 sken 59, otec při křtu Jana; platí, je-li to křest Jana (446)",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Lhota Bradlecká"
+  ],
+  "prijmeni": "Červený",
+  "rokRazeni": 1748,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a893",
+  "jmeno": "Alžběta",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 893,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Lhota Bradlecká 27 (1776)",
+  "stav": "P",
+  "prameny": "187-2 sken 59; závisí na 446",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Lhota Bradlecká"
+  ],
+  "prijmeni": "Alžběta",
+  "rokRazeni": 1748,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a894",
@@ -4536,6 +4929,75 @@
   "jistota": "hypoteza"
  },
  {
+  "id": "a1736",
+  "jmeno": "Václav Ždárský",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 1736,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1703 (věk při úmrtí, P)",
+   "rok": 1703,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "nejspíš 26. 4. 1768 Podůlší, 65 let (P)",
+   "rok": 1768,
+   "typ": "asi",
+   "datum": "1768-04-26"
+  },
+  "popis": "nejspíš šenkýř, Podůlší 15 (farnost Železnice)",
+  "stav": "D",
+  "prameny": "70-19 sken 99 (s. 46), otec ženicha Jiřího; původ potvrzuje svědek z Podůlší při svatbě 1776, 70-20 sken 84; šenkýř a úmrtí 187-7 skeny 70 a 106, úmrtí sken 100 (P)",
+  "nalezy": [
+   "N656",
+   "N685",
+   "N733",
+   "N745",
+   "N755"
+  ],
+  "povolani": [
+   "šenkýř"
+  ],
+  "mista": [],
+  "prijmeni": "Ždárský",
+  "rokRazeni": 1703,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1737",
+  "jmeno": "Ludmila",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 1737,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "nejspíš po 7. 1. 1772",
+   "rok": 1772,
+   "typ": "po"
+  },
+  "popis": "Podůlší 15",
+  "stav": "P",
+  "prameny": ", rodné příjmení neznámé; 70-19 sken 20 (s. 33) a skeny 40 a 43; 187-7 sken 70, manželka Václava Ždárského; mateřství k Jiřímu (868) nedoloženo",
+  "nalezy": [
+   "N681",
+   "N721"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Ludmila",
+  "rokRazeni": 1703,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
   "id": "a1738",
   "jmeno": "Jiří Křišpín",
   "pohlavi": "M",
@@ -4544,23 +5006,134 @@
   "generace": 10,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
-  "umrti": null,
-  "popis": "Robousy",
-  "stav": "P",
-  "prameny": "70-20 sken 22 (s. 37), otec Alžběty; závisí na 869",
-  "nalezy": [],
-  "povolani": [],
+  "narozeni": {
+   "text": "asi 1714 (věk při úmrtí)",
+   "rok": 1714,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "4. 7. 1786 Robousy 6, 72 let",
+   "rok": 1786,
+   "typ": "přesně",
+   "datum": "1786-07-04",
+   "misto": "Robousy"
+  },
+  "popis": "sedlák, Robousy (nejspíš č. 6)",
+  "stav": "D",
+  "prameny": "70-20 skeny 22, 27 a 84, otec Alžběty (869); křty dětí 70-19 skeny 14, 19, 22, 27, 31, 38; úmrtí 70-25 sken 21 (s. 5)",
+  "nalezy": [
+   "N652",
+   "N686",
+   "N723"
+  ],
+  "povolani": [
+   "sedlák"
+  ],
   "mista": [
    "Robousy"
   ],
   "prijmeni": "Křišpín",
   "rokRazeni": 1714,
-  "rokOdhad": true,
-  "pres": [
-   "a869"
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1739",
+  "jmeno": "Magdalena",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 1739,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "po 9. 5. 1760",
+   "rok": 1760,
+   "typ": "po"
+  },
+  "popis": "Robousy",
+  "stav": "D",
+  "prameny": ", rodné příjmení neznámé; 70-19 sken 38 (s. 69), matka při křtu Alžběty (869); sken 42",
+  "nalezy": [
+   "N673"
   ],
-  "jistota": "hypoteza"
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Magdalena",
+  "rokRazeni": 1714,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1740",
+  "jmeno": "Matěj Erban",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 1740,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "mezi 28. 7. 1768 a 28. 1. 1770",
+   "rok": 1768,
+   "typ": "mezi"
+  },
+  "popis": "Robousy, nejspíš krejčí",
+  "stav": "P",
+  "prameny": "70-19 skeny 10, 17, 19, 25, 30, 100, 103, 106; 70-20 sken 85",
+  "nalezy": [
+   "N643",
+   "N651"
+  ],
+  "povolani": [
+   "krejčí"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erban",
+  "rokRazeni": 1720,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a1741",
+  "jmeno": "Kateřina",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 1741,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "po 26. 7. 1755, možná 22. 2. 1786 Robousy 22",
+   "rok": 1755,
+   "typ": "po",
+   "misto": "Robousy"
+  },
+  "popis": "Robousy",
+  "stav": "P",
+  "prameny": ", rodné příjmení neznámé; 70-19 sken 17 (s. 26), matka při křtu Josefa (870)",
+  "nalezy": [
+   "N669",
+   "N724"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Kateřina",
+  "rokRazeni": 1720,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a1742",
@@ -4572,22 +5145,60 @@
   "linie": "pribyl",
   "vetev": 27,
   "narozeni": null,
-  "umrti": null,
-  "popis": "Robousy",
-  "stav": "P",
-  "prameny": "70-20 sken 11 (s. 15), otec Alžběty; závisí na 871",
-  "nalezy": [],
-  "povolani": [],
+  "umrti": {
+   "text": "mezi 30. 6. 1771 a 11. 1. 1773",
+   "rok": 1771,
+   "typ": "mezi"
+  },
+  "popis": "sedlák, Robousy 23",
+  "stav": "D",
+  "prameny": "70-20 skeny 11 a 29, otec Alžběty (871); 70-20 skeny 7 a 80; 70-19 sken 104 (s. 56)",
+  "nalezy": [
+   "N649",
+   "N671"
+  ],
+  "povolani": [
+   "sedlák"
+  ],
   "mista": [
    "Robousy"
   ],
   "prijmeni": "Regman",
-  "rokRazeni": 1719,
+  "rokRazeni": 1718,
   "rokOdhad": true,
-  "pres": [
-   "a871"
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1743",
+  "jmeno": "Dorota",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 1743,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 21. 1. 1769",
+   "rok": 1769,
+   "typ": "před"
+  },
+  "popis": "Robousy 23",
+  "stav": "P",
+  "prameny": ", rodné příjmení neznámé; 70-19 sken 4 (s. 1), matka při křtu Alžběty",
+  "nalezy": [
+   "N660"
   ],
-  "jistota": "hypoteza"
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Dorota",
+  "rokRazeni": 1718,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a1768",
@@ -18586,7 +19197,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Rosůlková",
-  "rokRazeni": 1805,
+  "rokRazeni": 1809,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -18688,7 +19299,7 @@
    "Chotělice"
   ],
   "prijmeni": "Flégr",
-  "rokRazeni": 1805,
+  "rokRazeni": 1809,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -18751,7 +19362,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Flégrová",
-  "rokRazeni": 1833,
+  "rokRazeni": 1837,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -19167,6 +19778,71 @@
   "jistota": "dolozeno"
  },
  {
+  "id": "zdkaj",
+  "jmeno": "Kateřina Ždárská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1806",
+   "rok": 1806,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "24. 5. 1807 Robousy 43",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-05-24",
+   "misto": "Robousy"
+  },
+  "popis": "zemřela jako půlroční",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N743"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Ždárská",
+  "rokRazeni": 1806,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a868_1",
+  "jmeno": "Kateřina Rytířová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "mezi 10",
+   "rok": null,
+   "typ": "mezi"
+  },
+  "popis": "1773 a 18. 2. 1776",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N655",
+   "N694"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Rytířová",
+  "rokRazeni": 1742,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
   "id": "zdfra",
   "jmeno": "Františka Ždárská",
   "pohlavi": "F",
@@ -19175,9 +19851,10 @@
   "linie": "pribyl",
   "vetev": 27,
   "narozeni": {
-   "text": "asi 1775",
-   "rok": 1775,
-   "typ": "asi"
+   "text": "jaro 1771 Robousy 27",
+   "rok": 1771,
+   "typ": "přesně",
+   "misto": "Robousy"
   },
   "umrti": {
    "text": "po 22. 11. 1795",
@@ -19188,19 +19865,51 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "187"
+   "187",
+   "N695"
   ],
   "povolani": [],
   "mista": [
    "Robousy"
   ],
   "prijmeni": "Ždárská",
-  "rokRazeni": 1775,
+  "rokRazeni": 1771,
   "pres": [],
   "jistota": "dolozeno"
  },
  {
-  "id": "zdkat",
+  "id": "zddor",
+  "jmeno": "Dorota Ždárská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 7. 8. 1773 Robousy 27",
+   "rok": 1773,
+   "typ": "přesně",
+   "datum": "1773-08-07",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N694"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Ždárská",
+  "rokRazeni": 1773,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "zdka1",
   "jmeno": "Kateřina Ždárská",
   "pohlavi": "F",
   "predek": false,
@@ -19214,16 +19923,11 @@
    "datum": "1776-10-28",
    "misto": "Robousy"
   },
-  "umrti": {
-   "text": "po 19. 11. 1799",
-   "rok": 1799,
-   "typ": "po"
-  },
-  "popis": "",
+  "umrti": null,
+  "popis": "nejspíš zemřela malá",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "190",
    "N608"
   ],
   "povolani": [],
@@ -19236,6 +19940,73 @@
   "jistota": "dolozeno"
  },
  {
+  "id": "zdkat",
+  "jmeno": "Kateřina Ždárská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "21. 11. 1777 Robousy 27",
+   "rok": 1777,
+   "typ": "přesně",
+   "datum": "1777-11-21",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "po 19. 11. 1799",
+   "rok": 1799,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "190",
+   "N613"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Ždárská",
+  "rokRazeni": 1777,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "zdan1",
+  "jmeno": "Anna Ždárská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "1. 1. 1780 Robousy 27",
+   "rok": 1780,
+   "typ": "přesně",
+   "datum": "1780-01-01",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "nejspíš zemřela malá",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N688"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Ždárská",
+  "rokRazeni": 1780,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
   "id": "zdann",
   "jmeno": "Anna Ždárská",
   "pohlavi": "F",
@@ -19244,27 +20015,198 @@
   "linie": "pribyl",
   "vetev": 27,
   "narozeni": {
-   "text": "asi 1785",
-   "rok": 1785,
-   "typ": "asi"
+   "text": "křest 3. 7. 1783 Robousy 27",
+   "rok": 1783,
+   "typ": "přesně",
+   "datum": "1783-07-03",
+   "misto": "Robousy"
   },
   "umrti": {
    "text": "po 24. 10. 1807",
    "rok": 1807,
    "typ": "po"
   },
-  "popis": "",
+  "popis": "den křtu je nejistý; sňatek nejspíš patří jí",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "186"
+   "186",
+   "N633"
   ],
   "povolani": [],
-  "mista": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Ždárská",
+  "rokRazeni": 1783,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "zdlud",
+  "jmeno": "Ludmila Ždárská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 7. 9. 1785 Robousy 27",
+   "rok": 1785,
+   "typ": "přesně",
+   "datum": "1785-09-07",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "dvojče Alžběty",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N707"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
   "prijmeni": "Ždárská",
   "rokRazeni": 1785,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "zdalz",
+  "jmeno": "Alžběta Ždárská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 7. 9. 1785 Robousy 27",
+   "rok": 1785,
+   "typ": "přesně",
+   "datum": "1785-09-07",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "nejspíš 11. 9. 1785",
+   "rok": 1785,
+   "typ": "asi",
+   "datum": "1785-09-11"
+  },
+  "popis": "dvojče Ludmily; zemřela po několika dnech",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N707",
+   "N726"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Ždárská",
+  "rokRazeni": 1785,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "zdal2",
+  "jmeno": "Alžběta Ždárská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 11. 2. 1788 Robousy 27",
+   "rok": 1788,
+   "typ": "přesně",
+   "datum": "1788-02-11",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N715"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Ždárská",
+  "rokRazeni": 1788,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "zddo2",
+  "jmeno": "Dorota Ždárská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 5. 6. 1790 Robousy 27",
+   "rok": 1790,
+   "typ": "přesně",
+   "datum": "1790-06-05",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N715"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Ždárská",
+  "rokRazeni": 1790,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "zdjos",
+  "jmeno": "Josef Ždárský",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi konec srpna 1795 Robousy 27",
+   "rok": 1795,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "15. 2. 1796 Robousy 27",
+   "rok": 1796,
+   "typ": "přesně",
+   "datum": "1796-02-15",
+   "misto": "Robousy"
+  },
+  "popis": "matka zemřela v době jeho narození",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N742"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Ždárský",
+  "rokRazeni": 1795,
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "zdfra_1",
@@ -19329,7 +20271,7 @@
   "jistota": "pravdepodobne"
  },
  {
-  "id": "a868_1",
+  "id": "a868_2",
   "jmeno": "Dorota Janoušková",
   "pohlavi": "F",
   "predek": false,
@@ -19421,6 +20363,106 @@
   ],
   "prijmeni": "Erban",
   "rokRazeni": 1773,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ermat",
+  "jmeno": "Matěj Erban",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "8. 2. 1783 Robousy 23",
+   "rok": 1783,
+   "typ": "přesně",
+   "datum": "1783-02-08",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N630"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erban",
+  "rokRazeni": 1783,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "erlud",
+  "jmeno": "Ludmila Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 2. 8. 1785 Robousy 23",
+   "rok": 1785,
+   "typ": "přesně",
+   "datum": "1785-08-02",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N708"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1785,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ervac",
+  "jmeno": "Václav Erban",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 20. 10. 1788 Robousy 23",
+   "rok": 1788,
+   "typ": "přesně",
+   "datum": "1788-10-20",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "27. 1. 1790 Robousy 23",
+   "rok": 1790,
+   "typ": "přesně",
+   "datum": "1790-01-27",
+   "misto": "Robousy"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N716",
+   "N728"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erban",
+  "rokRazeni": 1788,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -21203,6 +22245,37 @@
   "jistota": "pravdepodobne"
  },
  {
+  "id": "hn1bar",
+  "jmeno": "Barbora Hnízdová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 12. 9. 1787 Nemyčeves 61",
+   "rok": 1787,
+   "typ": "přesně",
+   "datum": "1787-09-12",
+   "misto": "Nemyčeves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N648"
+  ],
+  "povolani": [],
+  "mista": [
+   "Nemyčeves"
+  ],
+  "prijmeni": "Hnízdová",
+  "rokRazeni": 1787,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
   "id": "hn1dor",
   "jmeno": "Dorota Hnízdová",
   "pohlavi": "F",
@@ -21484,6 +22557,1824 @@
   ],
   "prijmeni": "Červená",
   "rokRazeni": 1827,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "zd1jan",
+  "jmeno": "Jan Ždárský",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "po listopadu 1772",
+   "rok": 1772,
+   "typ": "po"
+  },
+  "popis": "šenkýř, Podůlší",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N722",
+   "N731"
+  ],
+  "povolani": [
+   "šenkýř"
+  ],
+  "mista": [],
+  "prijmeni": "Ždárský",
+  "rokRazeni": 1731,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "zd1jos",
+  "jmeno": "Josef Ždárský",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1761",
+   "rok": 1761,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "29. 1. 1771 Podůlší",
+   "rok": 1771,
+   "typ": "přesně",
+   "datum": "1771-01-29"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N745"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Ždárský",
+  "rokRazeni": 1761,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a1737_1",
+  "jmeno": "Jiří Kazda",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "sedlák, Kbelnice 1; druhý manžel, vdovec",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N733"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "sedlák"
+  ],
+  "mista": [],
+  "prijmeni": "Kazda",
+  "rokRazeni": 1703,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "zd1jan_1",
+  "jmeno": "Anna Soukupová(?)",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "dcera Matěje Soukupa(?) z Dolního Zámezí",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N722"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Soukupová(?)",
+  "rokRazeni": 1731,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krdor",
+  "jmeno": "Dorota Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 24. 11. 1747 Robousy",
+   "rok": 1747,
+   "typ": "přesně",
+   "datum": "1747-11-24",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "po 23. 10. 1786",
+   "rok": 1786,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N674",
+   "N618"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1747,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krja1",
+  "jmeno": "Jan Křišpín",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "21. 1. 1750 Robousy",
+   "rok": 1750,
+   "typ": "přesně",
+   "datum": "1750-01-21",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "nejspíš zemřel malý",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N677"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpín",
+  "rokRazeni": 1750,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krjir",
+  "jmeno": "Jiří Křišpín",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 4. 10. 1751 Robousy",
+   "rok": 1751,
+   "typ": "přesně",
+   "datum": "1751-10-04",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "nejspíš po 30. 7. 1778",
+   "rok": 1778,
+   "typ": "po"
+  },
+  "popis": "sedlák, Robousy 6",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N682",
+   "N619"
+  ],
+  "povolani": [
+   "sedlák"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpín",
+  "rokRazeni": 1751,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krja2",
+  "jmeno": "Jan Křišpín",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 30. 4. 1754 Robousy",
+   "rok": 1754,
+   "typ": "přesně",
+   "datum": "1754-04-30",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N693"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpín",
+  "rokRazeni": 1754,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krjos",
+  "jmeno": "Josef Křišpín",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 15. 11. 1755 Robousy",
+   "rok": 1755,
+   "typ": "přesně",
+   "datum": "1755-11-15",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "nejspíš 8. 1. 1820 Robousy 5",
+   "rok": 1820,
+   "typ": "asi",
+   "datum": "1820-01-08",
+   "misto": "Robousy"
+  },
+  "popis": "sedlák, Robousy 6",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N698",
+   "N709",
+   "N751"
+  ],
+  "povolani": [
+   "sedlák"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpín",
+  "rokRazeni": 1755,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krdor_1",
+  "jmeno": "Jan Klobouček",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "chalupník, Robousy 15",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N618"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Klobouček",
+  "rokRazeni": 1747,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kljos",
+  "jmeno": "Josef Klobouček",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "14. 1. 1780 Robousy 15",
+   "rok": 1780,
+   "typ": "přesně",
+   "datum": "1780-01-14",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N690"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Klobouček",
+  "rokRazeni": 1780,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "kljan",
+  "jmeno": "Jan Klobouček",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 12. 4. 1781 Robousy 15",
+   "rok": 1781,
+   "typ": "přesně",
+   "datum": "1781-04-12",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N618"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Klobouček",
+  "rokRazeni": 1781,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "klann",
+  "jmeno": "Anna Kloboučková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 23. 10. 1786 Robousy",
+   "rok": 1786,
+   "typ": "přesně",
+   "datum": "1786-10-23",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N710"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Kloboučková",
+  "rokRazeni": 1786,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "klja2",
+  "jmeno": "Jan Klobouček",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 20. 1. 1789 Robousy 34",
+   "rok": 1789,
+   "typ": "přesně",
+   "datum": "1789-01-20",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N718"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Klobouček",
+  "rokRazeni": 1789,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krjir_1",
+  "jmeno": "Ludmila Milická(?)",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "dcera Václava Milického(?) z Dílců",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N619"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Milická(?)",
+  "rokRazeni": 1751,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krann",
+  "jmeno": "Anna Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 30. 7. 1778 Robousy 6",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-07-30",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N619"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1778,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krjos_1",
+  "jmeno": "Dorota Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N709"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1755,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kran2",
+  "jmeno": "Anna Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 7. 12. 1786 Robousy 6",
+   "rok": 1786,
+   "typ": "přesně",
+   "datum": "1786-12-07",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N709"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1786,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krsk2",
+  "jmeno": "Kateřina Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 18. 1. 1790 Robousy 6",
+   "rok": 1790,
+   "typ": "přesně",
+   "datum": "1790-01-18",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N717"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1790,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krlud",
+  "jmeno": "Ludmila Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi duben 1794 Robousy 6",
+   "rok": 1794,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "7. 8. 1794 Robousy 6",
+   "rok": 1794,
+   "typ": "přesně",
+   "datum": "1794-08-07",
+   "misto": "Robousy"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N747"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1794,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krjn1",
+  "jmeno": "Jan Křišpín",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1796 Robousy 6",
+   "rok": 1796,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "20. 11. 1796 Robousy 6",
+   "rok": 1796,
+   "typ": "přesně",
+   "datum": "1796-11-20",
+   "misto": "Robousy"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N750"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpín",
+  "rokRazeni": 1796,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krjn2",
+  "jmeno": "Jan Křišpín",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1797 Robousy 6",
+   "rok": 1797,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "12. 10. 1797 Robousy 6",
+   "rok": 1797,
+   "typ": "přesně",
+   "datum": "1797-10-12",
+   "misto": "Robousy"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N750"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpín",
+  "rokRazeni": 1797,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1jan",
+  "jmeno": "Jan Erban",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "11. 3. 1746 Robousy",
+   "rok": 1746,
+   "typ": "přesně",
+   "datum": "1746-03-11",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "nejspíš 6. 2. 1785 Robousy 20",
+   "rok": 1785,
+   "typ": "asi",
+   "datum": "1785-02-06",
+   "misto": "Robousy"
+  },
+  "popis": "zemřel na horkou nemoc",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N668",
+   "N725"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erban",
+  "rokRazeni": 1746,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1tom",
+  "jmeno": "Tomáš Erban",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "5. 9. 1750 Robousy",
+   "rok": 1750,
+   "typ": "přesně",
+   "datum": "1750-09-05",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N678"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erban",
+  "rokRazeni": 1750,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1dor",
+  "jmeno": "Dorota Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 16. 1. 1753 Robousy",
+   "rok": 1753,
+   "typ": "přesně",
+   "datum": "1753-01-16",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "po 5. 10. 1776",
+   "rok": 1776,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N689",
+   "N683"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1753,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1alz",
+  "jmeno": "Alžběta Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 26. 7. 1755 Robousy",
+   "rok": 1755,
+   "typ": "přesně",
+   "datum": "1755-07-26",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "po 9. 11. 1781",
+   "rok": 1781,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N697",
+   "N663"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1755,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1jan_1",
+  "jmeno": "Kateřina Jandourková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N725"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Jandourková",
+  "rokRazeni": 1746,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1anp",
+  "jmeno": "Anna Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 28. 8. 1785 Robousy 21",
+   "rok": 1785,
+   "typ": "přesně",
+   "datum": "1785-08-28",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "pohrobek",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N725"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1785,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1dor_1",
+  "jmeno": "Josef Štolba",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "syn tesaře Josefa Štolby, Dílce 17",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N683"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Štolba",
+  "rokRazeni": 1753,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1alz_1",
+  "jmeno": "Jiří Koutský",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "syn Václava Koutského, Dílce 9",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N663"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Koutský",
+  "rokRazeni": 1755,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kout1",
+  "jmeno": "Anna Koutská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "9. 11. 1781 Dílce 9",
+   "rok": 1781,
+   "typ": "přesně",
+   "datum": "1781-11-09"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N663"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Koutská",
+  "rokRazeni": 1781,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a1742_1",
+  "jmeno": "Kateřina Novotná",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "nejspíš 17. 2. 1798 Robousy",
+   "rok": 1798,
+   "typ": "asi",
+   "datum": "1798-02-17",
+   "misto": "Robousy"
+  },
+  "popis": "druhá žena, dcera Josefa Novotného z Robouské Lhoty; ovdověla a znovu se vdala za Tomáše Břízka",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N649",
+   "N671",
+   "N748"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Novotná",
+  "rokRazeni": 1718,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "rgkat",
+  "jmeno": "Kateřina Regmanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "29. 6. 1771 Robousy 23",
+   "rok": 1771,
+   "typ": "přesně",
+   "datum": "1771-06-29",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N696"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Regmanová",
+  "rokRazeni": 1771,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "mi2jan",
+  "jmeno": "Jan Mifek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 28. 8. 1799 Milíčeves 21",
+   "rok": 1799,
+   "typ": "přesně",
+   "datum": "1799-08-28",
+   "misto": "Milíčeves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N626"
+  ],
+  "povolani": [],
+  "mista": [
+   "Milíčeves"
+  ],
+  "prijmeni": "Mifek",
+  "rokRazeni": 1799,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "mi1va1",
+  "jmeno": "Václav Josef Mifek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 31. 3. 1778 Milíčeves 2",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-03-31",
+   "misto": "Milíčeves"
+  },
+  "umrti": null,
+  "popis": "psán Michek; otec švec; nejspíš zemřel malý, protože další Václav se narodil 1786",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N713"
+  ],
+  "povolani": [
+   "švec a obuvník"
+  ],
+  "mista": [
+   "Milíčeves"
+  ],
+  "prijmeni": "Mifek",
+  "rokRazeni": 1778,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "mi1ann",
+  "jmeno": "Anna Mifková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 1. 6. 1784 Milíčeves 21",
+   "rok": 1784,
+   "typ": "přesně",
+   "datum": "1784-06-01",
+   "misto": "Milíčeves"
+  },
+  "umrti": null,
+  "popis": "psána Michková",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N680"
+  ],
+  "povolani": [],
+  "mista": [
+   "Milíčeves"
+  ],
+  "prijmeni": "Mifková",
+  "rokRazeni": 1784,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "mi1vac",
+  "jmeno": "Václav Mifek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 10. 9. 1786 Milíčeves 21",
+   "rok": 1786,
+   "typ": "přesně",
+   "datum": "1786-09-10",
+   "misto": "Milíčeves"
+  },
+  "umrti": null,
+  "popis": "příjmení v zápisu zkomoleno na Witek",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N702"
+  ],
+  "povolani": [],
+  "mista": [
+   "Milíčeves"
+  ],
+  "prijmeni": "Mifek",
+  "rokRazeni": 1786,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a864_1",
+  "jmeno": "Dorota Bučková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1760",
+   "rok": 1760,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "druhá žena, dcera chalupníka Františka Bučka",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N634"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Bučková",
+  "rokRazeni": 1760,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "mi1bar",
+  "jmeno": "Barbora Mifková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 4. 12. 1794 Milíčeves 21",
+   "rok": 1794,
+   "typ": "přesně",
+   "datum": "1794-12-04",
+   "misto": "Milíčeves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N627"
+  ],
+  "povolani": [],
+  "mista": [
+   "Milíčeves"
+  ],
+  "prijmeni": "Mifková",
+  "rokRazeni": 1794,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kzvac",
+  "jmeno": "Václav Krejzlar",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1772",
+   "rok": 1772,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "po 29. 10. 1799",
+   "rok": 1799,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N638"
+  ],
+  "povolani": [],
+  "mista": [
+   "Milíčeves"
+  ],
+  "prijmeni": "Krejzlar",
+  "rokRazeni": 1772,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kzdor",
+  "jmeno": "Dorota Krejzlarová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1779",
+   "rok": 1779,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "po 4. 2. 1799",
+   "rok": 1799,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N639"
+  ],
+  "povolani": [],
+  "mista": [
+   "Nemyčeves"
+  ],
+  "prijmeni": "Krejzlarová",
+  "rokRazeni": 1779,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kzjan",
+  "jmeno": "Jan Krejzlar",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1782",
+   "rok": 1782,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "chalupník, Nemyčeves 62",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N640",
+   "N701"
+  ],
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Nemyčeves"
+  ],
+  "prijmeni": "Krejzlar",
+  "rokRazeni": 1782,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kzjo1",
+  "jmeno": "Josef Krejzlar",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 24. 10. 1782 Nemyčeves 50",
+   "rok": 1782,
+   "typ": "přesně",
+   "datum": "1782-10-24",
+   "misto": "Nemyčeves"
+  },
+  "umrti": null,
+  "popis": "nejspíš zemřel malý",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N665"
+  ],
+  "povolani": [],
+  "mista": [
+   "Nemyčeves"
+  ],
+  "prijmeni": "Krejzlar",
+  "rokRazeni": 1782,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kzjo2",
+  "jmeno": "Josef Krejzlar",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 15. 11. 1786 Nemyčeves 50",
+   "rok": 1786,
+   "typ": "přesně",
+   "datum": "1786-11-15",
+   "misto": "Nemyčeves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N647"
+  ],
+  "povolani": [],
+  "mista": [
+   "Nemyčeves"
+  ],
+  "prijmeni": "Krejzlar",
+  "rokRazeni": 1786,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kzvac_1",
+  "jmeno": "Kateřina Regmanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1782",
+   "rok": 1782,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "dcera baráčníka Františka Regmana",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N638"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Milíčeves"
+  ],
+  "prijmeni": "Regmanová",
+  "rokRazeni": 1782,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kzdor_1",
+  "jmeno": "František Pančík(?)",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1774",
+   "rok": 1774,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "syn slatinského kováře Jana",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N639"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Nemyčeves"
+  ],
+  "prijmeni": "Pančík(?)",
+  "rokRazeni": 1774,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kzjan_1",
+  "jmeno": "Anna Girsová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1782",
+   "rok": 1782,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "dcera baráčníka Jiřího Girsy",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N640",
+   "N701"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Girsová",
+  "rokRazeni": 1782,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kzbar",
+  "jmeno": "Barbora Krejzlarová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1800",
+   "rok": 1800,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "po 3. 11. 1836",
+   "rok": 1836,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N701"
+  ],
+  "povolani": [],
+  "mista": [
+   "Nemyčeves"
+  ],
+  "prijmeni": "Krejzlarová",
+  "rokRazeni": 1800,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "kzbar_1",
+  "jmeno": "Josef Feyfar",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1799",
+   "rok": 1799,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "podruh, Nemyčeves 61",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N701"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "podruh"
+  ],
+  "mista": [
+   "Nemyčeves"
+  ],
+  "prijmeni": "Feyfar",
+  "rokRazeni": 1799,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "hskvac",
+  "jmeno": "Václav Hošek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "18. 1. 1769 Smrkovice 48",
+   "rok": 1769,
+   "typ": "přesně",
+   "datum": "1769-01-18",
+   "misto": "Smrkovice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N641"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smrkovice"
+  ],
+  "prijmeni": "Hošek",
+  "rokRazeni": 1769,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "hskkat",
+  "jmeno": "Kateřina Hošková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "4. 8. 1771 Smrkovice 48",
+   "rok": 1771,
+   "typ": "přesně",
+   "datum": "1771-08-04",
+   "misto": "Smrkovice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N641"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smrkovice"
+  ],
+  "prijmeni": "Hošková",
+  "rokRazeni": 1771,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "hsktom",
+  "jmeno": "Tomáš Hošek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "14. 12. 1773 Smrkovice 48",
+   "rok": 1773,
+   "typ": "přesně",
+   "datum": "1773-12-14",
+   "misto": "Smrkovice"
+  },
+  "umrti": {
+   "text": "po 8. 9. 1801",
+   "rok": 1801,
+   "typ": "po"
+  },
+  "popis": "familiant, Smrkovice 48; ženil se jako vdovec",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N641",
+   "N667"
+  ],
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Smrkovice"
+  ],
+  "prijmeni": "Hošek",
+  "rokRazeni": 1773,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "hskbar",
+  "jmeno": "Barbora Hošková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "28. 1. 1776 Smrkovice 48",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-01-28",
+   "misto": "Smrkovice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N641"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smrkovice"
+  ],
+  "prijmeni": "Hošková",
+  "rokRazeni": 1776,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "hskann",
+  "jmeno": "Anna Hošková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "17. 5. 1778 Smrkovice 48",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-05-17",
+   "misto": "Smrkovice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N641"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smrkovice"
+  ],
+  "prijmeni": "Hošková",
+  "rokRazeni": 1778,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "hskja1",
+  "jmeno": "Jan Hošek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "3. 2. 1780 Smrkovice 48",
+   "rok": 1780,
+   "typ": "přesně",
+   "datum": "1780-02-03",
+   "misto": "Smrkovice"
+  },
+  "umrti": null,
+  "popis": "nejspíš zemřel malý",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N641"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smrkovice"
+  ],
+  "prijmeni": "Hošek",
+  "rokRazeni": 1780,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "hskja2",
+  "jmeno": "Jan Hošek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 4. 1. 1785 Smrkovice 48",
+   "rok": 1785,
+   "typ": "přesně",
+   "datum": "1785-01-04",
+   "misto": "Smrkovice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N642"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smrkovice"
+  ],
+  "prijmeni": "Hošek",
+  "rokRazeni": 1785,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "hsktom_1",
+  "jmeno": "Kateřina Šperková(?)",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1784",
+   "rok": 1784,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "dcera baráčníka Jana Šperka(?) z Vohnišťan",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N667"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Šperková(?)",
+  "rokRazeni": 1784,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a862_1",
+  "jmeno": "Ludmila Matějková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1766",
+   "rok": 1766,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "druhá žena, dcera Karla Matějky z Vohnišťan",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N666"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Matějková",
+  "rokRazeni": 1766,
   "pres": [],
   "jistota": "dolozeno"
  },

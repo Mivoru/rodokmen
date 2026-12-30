@@ -1881,5 +1881,719 @@
   "text": "bratr Kateřiny (435): Robousy 23, otec Josef Erban, sedlák, matka Alžběta, dcera Jana Regmana (Rejmana) z Robous. Bratr Jan měl při svatbě 20. 11. 1803 podle zápisu 26 let, mohl by to tedy být i mladší Jan po zemřelém bratrovi.",
   "zdroj": "70-20 sken 11 (s. 15)",
   "predek": 435
+ },
+ "N610": {
+  "nadpis": "Jan Ždárský (434): křest",
+  "stav": "D",
+  "text": "narozen 15. 2., křest 16. 2. 1781 Robousy 27 jako Jan Matěj; otec Jiří Ždárský, šenkýř, matka Alžběta rozená Křišpínová, poddaní panství Kumburk; kmotři Ignác Frantz, učitel v Robousích, František Hurych, sedlák, a Dorota, žena Václava Vaňka. Při svatbě 20. 4. 1803 mu bylo skutečně 22 let.",
+  "zdroj": "70-20 sken 42 (s. 77)",
+  "predek": 434
+ },
+ "N611": {
+  "nadpis": "Alžběta Křišpínová (869): matka Jana Ždárského",
+  "stav": "D",
+  "text": "doložena jako matka Jana (434) přímo v jeho křtu 16. 2. 1781; dcera Jiřího Křišpína z Robous podle křtů dcer 28. 10. 1776 a 23. 11. 1777. Zemřela mezi 2/1781 a 24. 11. 1795.",
+  "zdroj": "70-20 skeny 22, 27 a 42 (s. 37, 47, 77)",
+  "predek": 869
+ },
+ "N613": {
+  "nadpis": "Kateřina Ždárská (* 1777)",
+  "stav": "D",
+  "text": "sestra Jana (434): narozena 21. 11., křest 23. 11. 1777 Robousy 27, otec šenkýř Jiří Ždárský, matka Alžběta, dcera Jiřího Křišpína z Robous. Její věk sedí na 22 let při svatbě s Josefem Erbanem ml. 19. 11. 1799 (bez dvou dnů). Starší Kateřina, křtěná 28. 10. 1776, tedy nejspíš zemřela jako malá.",
+  "zdroj": "70-20 sken 27 (s. 47)",
+  "predek": 434
+ },
+ "N614": {
+  "nadpis": "Kateřina Erbanová (435): křest",
+  "stav": "P",
+  "text": "nejspíš křest 7. 3. 1778 Robousy 23, otec Josef Erban, sedlák, matka Alžběta, dcera Jana Regmana z Robous; kmotři Kateřina, žena sedláka Jana Erbana, Dorota Vaňková z Lužan a Václav Hurych. Při svatbě 1803 zapsáno asi 20 let, skutečně by měla 25; zbývá vyloučit mladší Kateřinu z let 1781–1784.",
+  "zdroj": "70-20 sken 29 (s. 50)",
+  "predek": 435
+ },
+ "N618": {
+  "nadpis": "Dorota Křišpínová × Jan Klobouček",
+  "stav": "P",
+  "text": "nejspíš sestra Alžběty Křišpínové (869): manžel Jan Klobouček, chalupník, Robousy 15; syn Jan, křest 12. 4. 1781, kmotrem byl šenkýř Jiří Ždárský (868).",
+  "zdroj": "70-20 sken 44 (s. 80)",
+  "predek": 869
+ },
+ "N619": {
+  "nadpis": "Jiří Křišpín × Ludmila",
+  "stav": "P",
+  "text": "nejspíš bratr Alžběty Křišpínové (869): sedlák, Robousy 6, manželka Ludmila, dcera Václava Milického(?) z Dílců; dcera Anna, křest 30. 7. 1778.",
+  "zdroj": "70-20 sken 30 (s. 52)",
+  "predek": 869
+ },
+ "N621": {
+  "nadpis": "Jan Červený (446): křest a rodiče",
+  "stav": "P",
+  "text": "křest 18. 2. 1776 Lhota Bradlecká 27: otec Jan Červený mladší, matka Alžběta, poddaní královské komory; kmotr Jan Morávek, chalupník, svědci Václav Kozák a Kateřina Víková, všichni ze Lhoty. Jediný Jan Červený ve Lhotě mezi 8/1774 a 5/1776, věk sedí na 35 let při svatbě 12. 2. 1811. Zbývá potvrdit dům (svatba uvádí č. 32) a rodiče bratra Václava asi 1784. Pozor: v č. 27 je 13. 1. 1775 zapsán otec Josefa jako Václav Červený, také s Alžbětou.",
+  "zdroj": "187-2 sken 59 (list 54)",
+  "predek": 446
+ },
+ "N622": {
+  "nadpis": "Václav Mifek (216): křest a rodiče",
+  "stav": "P",
+  "text": "křest 22. 9. 1803 Milíčeves 21, otec Jan Mifek, baráčník, matka Anna rozená Krejzlarová z Nemyčevsi; kmotři Jan Rybář, chalupník, a Václav Mlejnek. Zápis příjmení (Myfek) potvrzuje křest bratra Jana 1799 v témž domě. Jediný Václav Mifek v rejstříku křtů Milíčevsi 1784 až asi 1811. Kmotr Václav Mlejnek je i u křtu Václava ml. (108) 1825. Chybí přímý doklad přechodu z č. 21 do č. 35 a svatba s Annou Ždárskou.",
+  "zdroj": "112-2 sken 100 (s. 45); 112-9 sken 36",
+  "predek": 216
+ },
+ "N623": {
+  "nadpis": "Jan Mifek (432)",
+  "stav": "P",
+  "text": "OPRAVA: jde o dva muže téhož jména. Jan ml. (432), narozen asi 1779 (při svatbě 19 let), syn zemřelého Jana Mifka, baráčníka v Milíčevsi 21. Svatba 9. 1. 1798 s Annou Krejzlarovou z Nemyčevsi, 18 let; svědkové František Buček, chalupník, a Václav Zikmund. Děti Jan 1799 a Václav 1803 (216). Muž z let 1792–1794 s manželkou Dorotou je jeho otec (864). Otcem Václava (216), platí-li křest 22. 9. 1803.",
+  "zdroj": "112-5 sken 18 (s. 10); 112-2 skeny 94, 100",
+  "predek": 432
+ },
+ "N624": {
+  "nadpis": "Anna Krejzlarová (433)",
+  "stav": "P",
+  "text": "dcera Jiřího Krejzlara, chalupníka v Nemyčevsi 50; provdána za Jana Mifka mezi 12/1794 a 8/1799",
+  "zdroj": "112-2 sken 94 (s. 32); jméno i sken 100",
+  "predek": 433
+ },
+ "N625": {
+  "nadpis": "Jiří Krejzlar (866)",
+  "stav": "P",
+  "text": "chalupník, Nemyčeves 50; otec Anny (433), roku 1799 není označen jako zemřelý",
+  "zdroj": "112-2 sken 94 (s. 32)",
+  "predek": 866
+ },
+ "N626": {
+  "nadpis": "Jan Mifek",
+  "stav": "P",
+  "text": "křest 28. 8. 1799 Milíčeves 21, rodiče Jan Mifek, baráčník, a Anna, dcera Jiřího Krejzlara; bratr Václava (216). Kmotři Jan Morávek, truhlář, a Anna, manželka Jiřího Gošky(?), chalupníka",
+  "zdroj": "112-2 sken 94 (s. 32)",
+  "predek": 216
+ },
+ "N627": {
+  "nadpis": "Barbora Mifková",
+  "stav": "P",
+  "text": "křest 4. 12. 1794 Milíčeves 21, otec Jan Mifek st. (864), baráčník, matka Dorota, dcera Františka Bučka, chalupníka z Nemyčevsi. OPRAVA: je nevlastní sestrou Jana ml. (432), tedy tetou Václava (216), ne jeho sestrou. Kmotr Jan Donát, rychtář v Milíčevsi",
+  "zdroj": "112-2 sken 86 (s. 16); 112-5 skeny 18 a 32",
+  "predek": 216
+ },
+ "N630": {
+  "nadpis": "Matěj Erban",
+  "stav": "D",
+  "text": "bratr Kateřiny (435): narozen 8. 2., křest 9. 2. 1783 Robousy 23, otec Josef Erban, sedlák, matka Alžběta rozená Regmanová; kmotři Václav Hurych, Jan Škruta a Kateřina, žena Jana Erbana",
+  "zdroj": "70-20 sken 51 (s. 95)",
+  "predek": 435
+ },
+ "N631": {
+  "nadpis": "Alžběta Regmanová (871): matka Kateřiny Erbanové",
+  "stav": "D",
+  "text": "manželka sedláka Josefa Erbana doložená křty dětí v Robousích 23 v letech 1773, 1778 i 1783. Kateřina (435) měla při svatbě v dubnu 1803 asi 20 let, narodila se tedy v tomto manželství, i kdyby nešlo přímo o křest z 7. 3. 1778. Dcera Jana Regmana (1742) z Robous.",
+  "zdroj": "70-20 skeny 11, 29 a 51",
+  "predek": 871
+ },
+ "N633": {
+  "nadpis": "Anna Ždárská",
+  "stav": "D",
+  "text": "sestra Jana (434): křest 3.(?) 7. 1783 Robousy 27, otec šenkýř Jiří Ždárský, matka Alžběta rozená Křišpínová, která tedy zemřela až po tomto datu; kmotra vdova Anna Rejmanová, svědkové Josef Kopecký a Anna, žena učitele Ignáce Frantze",
+  "zdroj": "70-20 sken 53 (s. 99)",
+  "predek": 434
+ },
+ "N634": {
+  "nadpis": "Jan Mifek st. (864)",
+  "stav": "P",
+  "text": "NOVÝ PŘEDEK (další generace). Narozen asi 1752 (při svatbě 1792 měl 40 let), baráčník, Milíčeves 21. Dne 29. 9. 1792 se jako vdovec oženil s Dorotou, 32 let, dcerou Františka Bučka, chalupníka; svědkové František Buček a mládenec Jan Kikal. S ní měl dceru Barboru, křest 4. 12. 1794. Zemřel mezi 3/1794 a 9. 1. 1798: při svatbě syna Jana (432) je veden jako zemřelý. Matkou syna Jana byla jeho dřívější žena, jméno neznáme.",
+  "zdroj": "112-5 sken 32 (s. 4) a sken 18 (s. 10); 112-2 sken 86",
+  "predek": 864
+ },
+ "N635": {
+  "nadpis": "Marie Novotná (417): křest potvrzen vyloučením",
+  "stav": "D",
+  "text": "Všechny křty farnosti Vysoké Veselí od února 1775 do září 1777 jsou přečtené. Jediná Marie, dcera sedláka Jiřího Novotného ze Sběře, je Marie Magdalena, křest 6. 4. 1777 Sběř 17, matka Kateřina. Při svatbě 3. 11. 1793 jí bylo 16 a půl roku, zapsáno 17. Kateřina (835) je tím doložena jako matka.",
+  "zdroj": "181-2 skeny 74–88, křest sken 86",
+  "predek": 417
+ },
+ "N636": {
+  "nadpis": "Anna Krejzlarová (433)",
+  "stav": "P",
+  "text": "narozena asi 1780 (při svatbě 9. 1. 1798 měla 18 let), dcera Jiřího Krejzlara, baráčníka či chalupníka v Nemyčevsi 50, a Anny. Svatba s Janem Mifkem ml. (432) v Nemyčevsi.",
+  "zdroj": "112-5 sken 18 (s. 10)",
+  "predek": 433
+ },
+ "N637": {
+  "nadpis": "Anna Junková(?) (867)",
+  "stav": "P",
+  "text": "NOVÝ PŘEDEK, manželka Jiřího Krejzlara (866), Nemyčeves 50, matka Anny (433). Křestní jméno uvádějí svatby dcer Anny 1798 a Doroty 1799, rodné příjmení (psáno Junkowi) svatba syna Jana 21. 4. 1799.",
+  "zdroj": "112-5 sken 18 (s. 10–11) a sken 19 (s. 12)",
+  "predek": 867
+ },
+ "N638": {
+  "nadpis": "Václav Krejzlar",
+  "stav": "P",
+  "text": "narozen asi 1772, bratr Anny (433), syn Jiřího, chalupníka, Nemyčeves 50. Svatba 29. 10. 1799 Milíčeves 23 s Kateřinou, 17 let, dcerou zemřelého Františka Regmana, baráčníka, a Kateřiny",
+  "zdroj": "112-5 sken 34 (s. 8)",
+  "predek": 433
+ },
+ "N639": {
+  "nadpis": "Dorota Krejzlarová",
+  "stav": "P",
+  "text": "narozena asi 1779, sestra Anny (433). Svatba 4. 2. 1799 Nemyčeves 50 s Františkem Pančíkem(?), 25 let, synem Jana, kováře ve Slatinách 49, a Barbory",
+  "zdroj": "112-5 sken 18 (s. 11)",
+  "predek": 433
+ },
+ "N640": {
+  "nadpis": "Jan Krejzlar",
+  "stav": "P",
+  "text": "narozen asi 1782, bratr Anny (433), syn Jiřího a Anny rozené Junkové(?), Nemyčeves 50. Svatba 21. 4. 1799 s Annou, 17 let, dcerou zemřelého Jiřího Girsy(?), mušketýra, ze zámku Milíčeves, a Doroty",
+  "zdroj": "112-5 sken 19 (s. 12)",
+  "predek": 433
+ },
+ "N641": {
+  "nadpis": "Hoškovi ve Smrkovicích 48",
+  "stav": "D",
+  "text": "Ferdinand Hošek, 1769 polovičník, od 1771 chalupník ve Smrkovicích 48, a Kateřina rozená Urlichová(?) (psáno Vrlychowy). Děti: Václav * 18. 1. 1769, Kateřina 4. 8. 1771, Tomáš 14. 12. 1773, Barbora 28. 1. 1776 (otec omylem Bernard), Anna 17. 5. 1778, Jan 3. 2. 1780. Podle rejstříku sem nejspíš patří i Magdalena 14. 7. 1781 (431), čeká na originál.",
+  "zdroj": "118-1 skeny 34, 43, 48, 54, 59, 64",
+  "predek": 431
+ },
+ "N642": {
+  "nadpis": "Jan Hošek (* 1785)",
+  "stav": "P",
+  "text": "křest 4. 1. 1785 Velké Smrkovice 48, otec Ferdinand Hošek, sedlák, matka Kateřina; nejspíš bratr Magdaleny (431). Starší Jan z února 1780 tedy nejspíš zemřel malý.",
+  "zdroj": "118-1 sken 80 (f. 75v)",
+  "predek": 431
+ },
+ "N643": {
+  "nadpis": "Matěj Erban, otec Josefa (870)",
+  "stav": "P",
+  "text": "Roku 1767 byl svědkem svatby Josef, syn Matěje Erbana z Robous. Je to nejspíš Josef Erban (870), jeho otcem by pak byl Matěj Erban (1740).",
+  "zdroj": "70-19 sken 100 (s. 49)",
+  "predek": 1740
+ },
+ "N644": {
+  "nadpis": "Magdalena Hošková (431)",
+  "stav": "P",
+  "text": "křest 14. 7. 1781 Smrkovice 48, otec Ferdinand Hošek, sedlák, matka Kateřina; kmotra Dorota, manželka Jana Koštiala, svědci Barbora Bidžovská a Jan Kalenský, všichni ze Smrkovic. Jediná Magdalena Hošková v rejstříku. P proto, že pozdější zápisy ji uvádějí ze Smrkovic 21, křest má č. 48.",
+  "zdroj": "118-1 sken 67 (f. 63v); 118-13 sken 17",
+  "predek": 431
+ },
+ "N645": {
+  "nadpis": "Ferdinand Hošek (862)",
+  "stav": "P",
+  "text": "NOVÝ PŘEDEK. 1769 polovičník, 1771–1780 chalupník, 1781 a 1785 sedlák, (Velké) Smrkovice 48, poddaný císařského panství Smrkovice. Doložen 1769–1785, r. 1791 se tamtéž narodil ještě Ferdinand (jen rejstřík).",
+  "zdroj": "118-1 skeny 34, 43, 48, 54, 59, 64, 67, 80; 118-13 sken 17",
+  "predek": 862
+ },
+ "N646": {
+  "nadpis": "Kateřina Urlichová(?) (863)",
+  "stav": "P",
+  "text": "NOVÁ PŘEDKYNĚ, manželka Ferdinanda Hoška (862), Smrkovice 48. Rodné příjmení (psáno Vrlychowy) jen u křtu nejstaršího syna Václava 18.–19. 1. 1769.",
+  "zdroj": "118-1 sken 34 (f. 30v)",
+  "predek": 863
+ },
+ "N647": {
+  "nadpis": "Josef Krejzlar",
+  "stav": "P",
+  "text": "bratr Anny (433), křest 15. 11. 1786 Nemyčeves 50, otec Jiří Krejzlar (psáno Geißlar), matka Anna; kmotři Jan Zajíc, švec, a Kateřina Zikmundová",
+  "zdroj": "112-2 sken 10 (s. 11)",
+  "predek": 433
+ },
+ "N648": {
+  "nadpis": "Barbora Hnízdová",
+  "stav": "P",
+  "text": "sestra Anny (447), křest 12. 9. 1787 Nemyčeves 61, otec Jan Hnízdo, matka Anna Kikalová; kmotry Barbora Antošová, kantorka, a Barbora Rančáková, selka. Další doklad matky Anny Kikalové (895).",
+  "zdroj": "112-2 sken 12 (s. 14)",
+  "predek": 447
+ },
+ "N649": {
+  "nadpis": "Jan Regman (1742): druhá svatba",
+  "stav": "P",
+  "text": "Dne 21. 1. 1769 se vdovec Jan Regman z Robous oženil v kapli Panny Marie Bolestné v Jičíně s Kateřinou, dcerou Josefa Novotného z Robouské Lhoty; svědkové Bernard Chudoba a Jan Vojtěch z Jičína a Dorota Hurychová z Robous. Je-li to otec Alžběty (871), která měla první dítě už 1773, je Alžběta z dřívějšího manželství a její matka zemřela před lednem 1769. V letech 1766–1768 opakovaně dosvědčoval ohlášky v Robousích.",
+  "zdroj": "70-19 sken 104 (s. 56), skeny 100–103",
+  "predek": 1742
+ },
+ "N651": {
+  "nadpis": "Matěj Erban (1740): úmrtí",
+  "stav": "P",
+  "text": "Zemřel mezi 28. 7. 1768, kdy byl svědkem na svatbě Jana Erbana, a 28. 1. 1770, kdy je svědkyní Dorota, dcera po Matěji Erbanovi z Robous. Platí, pokud jde o jednoho muže toho jména. Dorota je pak sestra Josefa Erbana (870).",
+  "zdroj": "70-19 sken 103 (s. 54), sken 106 (s. 60)",
+  "predek": 1740
+ },
+ "N652": {
+  "nadpis": "Jiří Křišpín (1738): Robousy 1748",
+  "stav": "P",
+  "text": "Dne 17. 11. 1748 zemřel v Robousích malý syn Jiřího Křišpína. Jiří tedy měl děti už v roce 1748, což odpovídá otci Alžběty (869).",
+  "zdroj": "70-19 sken 109 (s. 3)",
+  "predek": 1738
+ },
+ "N655": {
+  "nadpis": "Jiří Ždárský (868): první svatba 1766",
+  "stav": "P",
+  "text": "Dne 1. 6. 1766 si mládenec Jiří, vlastní syn Václava Ždárského z Podůlší, vzal v kostele sv. Jakuba v Jičíně Kateřinu, vdovu po Matěji Knapovi z Robous; ohlášky potvrdil administrátor v Železnici. Svědkové Antonín Jandourek z Kbelnice, Tomáš Forýt z Robous a Anna Sedláčková ze Studeňan. Je to nejspíš pozdější rychtář a šenkýř v Robousích: žádný jiný Jiří Ždárský tam není doložen, bylo by mu asi 24 let a do Robous se přiženil. Sňatek s Alžbětou Křišpínovou (před 10/1776) by pak byl druhý a s Dorotou Janouškovou 1795 třetí.",
+  "zdroj": "70-19 sken 99 (s. 46)",
+  "predek": 868
+ },
+ "N656": {
+  "nadpis": "Václav Ždárský (1736)",
+  "stav": "P",
+  "text": "nejspíš otec Jiřího (868); Podůlší, farnost Železnice, naživu 1. 6. 1766 (Jiří je uveden jako vlastní, nikoli pozůstalý syn).",
+  "zdroj": "70-19 sken 99 (s. 46)",
+  "predek": 1736
+ },
+ "N657": {
+  "nadpis": "Josef Erban (870): dva možní muži",
+  "stav": "P",
+  "text": "V Robousích žili současně aspoň dva Josefové Erbanové: syn Matěje (svědek 1767) a syn zemřelého Jana, který se 24. 11. 1765 oženil s Ludmilou Drbohlavovou z Robouské Lhoty. Sedlák z č. 23, manžel Alžběty Regmanové, je nejspíš syn Matějův, ale rozhodne až zápis o jejich svatbě (1771–1773, matrika 70-20).",
+  "zdroj": "70-19 skeny 97 a 100",
+  "predek": 870
+ },
+ "N660": {
+  "nadpis": "Dorota Regmanová (1743)",
+  "stav": "P",
+  "text": "manželka Jana Regmana (1742), matka Alžběty (871); naživu 13. 1. 1744, zemřela před 21. 1. 1769, kdy se Jan jako vdovec znovu oženil. Rodné příjmení neznámé.",
+  "zdroj": "70-19 sken 4 (s. 1), sken 104 (s. 56)",
+  "predek": 1743
+ },
+ "N662": {
+  "nadpis": "Josef Erban (870): krejčí a sedlák rozlišeni",
+  "stav": "P",
+  "text": "Krejčí Josef Erban se 12. 2. 1774 oženil jako vdovec s Kateřinou, dcerou Jana Erbana ze Lhoty; je to tedy nejspíš ženich z 24. 11. 1765, syn Jana. Sedlák Josef z č. 23, manžel Alžběty Regmanové, tak zbývá jako syn Matěje (1740).",
+  "zdroj": "70-20 sken 82 (s. 8), 70-19 skeny 97 a 100",
+  "predek": 870
+ },
+ "N663": {
+  "nadpis": "Alžběta Erbanová × Jiří Koutský",
+  "stav": "P",
+  "text": "nejspíš sestra Josefa (870): svatba 17. 1. 1780, Dílce 9, Jiří, syn Václava Koutského, a Alžběta, dcera zemřelého Matěje Erbana, poddaní panství Kumburk; svědkové Josef Pecháček, František Jandourek a Františka Marková. Dcera Anna * 9. 11. 1781 Dílce 9.",
+  "zdroj": "70-20 sken 90 (s. 25), sken 46 (s. 84–85)",
+  "predek": 870
+ },
+ "N665": {
+  "nadpis": "Josef Krejzlar (* 1782)",
+  "stav": "D",
+  "text": "bratr Anny (433): křest 24. 10. 1782 Nemyčeves 50, otec Jiří Keßlar (Krejzlar), čtvrtník (quadrantarius), matka Anna; kmotr Jiří Fiedler, svědkové Jakub Zigmund a Dorota, žena Jana Janáčka(?). Nejspíš zemřel malý, protože další Josef byl křtěn 15. 11. 1786. Křest samotné Anny asi 1780 rejstřík Slatin nemá, mohla se tedy narodit před rokem 1778, kdy Nemyčeves patřila jinam.",
+  "zdroj": "112A-1 sken 45 (s. 83), rejstřík 112A-3378 sken 45",
+  "predek": 866
+ },
+ "N666": {
+  "nadpis": "Ferdinand Hošek (862): druhá svatba",
+  "stav": "D",
+  "text": "Dne 26. 1. 1796 se ve Vohnišťanech č. 55 oženil jako vdovec, familiant ze Smrkovic 48, 51 let (* asi 1744–1745), s Ludmilou, 30 let, dcerou Karla Matějky z Vohnišťan. Svědkové Tomáš Rosůlek, familiant z Vohnišťan, a Matěj Vodvárka, baráčník ze Smrkovic. První žena Kateřina (863) tedy zemřela před lednem 1796.",
+  "zdroj": "118-7 sken 9 (s. 9–10)",
+  "predek": 862
+ },
+ "N667": {
+  "nadpis": "Tomáš Hošek (* 1773) × Kateřina Šperková(?)",
+  "stav": "D",
+  "text": "bratr Magdaleny (431), křest 14. 12. 1773 Smrkovice 48: 8. 9. 1801 Vohnišťany 78 jako vdovec, familiant ze Smrkovic 48, 28 let, × Kateřina, 17 let, dcera Jana Šperka(?), baráčníka z Vohnišťan; svědkové Jakub Jirák, smrkovický rychtář, a Jiří Bidžovský(?), familiant. První manželka zatím neznámá.",
+  "zdroj": "118-7 sken 13 (s. 17–18)",
+  "predek": 431
+ },
+ "N668": {
+  "nadpis": "Jan Erban (* 1746)",
+  "stav": "P",
+  "text": "nejspíš bratr Josefa (870): narozen 11. 3., křest 12. 3. 1746 Robousy, otec Matěj Erban, matka Kateřina; kmotr Tomáš Hurych, svědkové Václav Šmejda a Ludmila Poláková. Není jisté, zda jde o pozdějšího sedláka Jana Erbana z č. 21; tam žila rodina po sedláku Josefu Erbanovi, který měl také syna Jana (* 16. 6. 1746).",
+  "zdroj": "70-19 sken 10 (s. 12)",
+  "predek": 870
+ },
+ "N669": {
+  "nadpis": "Kateřina Erbanová (1741)",
+  "stav": "P",
+  "text": "manželka Matěje Erbana (1740), doložena jako matka při křtu Jana 12. 3. 1746 v Robousích; nejspíš i matka Josefa (870), jehož křest je starší nebo mladší. Rodné příjmení neznámé.",
+  "zdroj": "70-19 sken 10 (s. 12)",
+  "predek": 1741
+ },
+ "N671": {
+  "nadpis": "Jan Regman (1742): sedlák z č. 23, úmrtí",
+  "stav": "D",
+  "text": "Dne 11. 1. 1773 se Kateřina, vdova po Janu Regmanovi, sedláku (rusticus), Robousy 23, provdala za Tomáše Břízka z Kamenice(?). Jan tedy zemřel mezi 28. 1. 1770, kdy byl ještě svědkem, a lednem 1773. Hospodářství č. 23 pak drží Josef Erban s Alžbětou, dcerou Jana Regmana, takže jde o téhož muže; Kateřina je druhá žena, roz. Novotná (svatba 21. 1. 1769).",
+  "zdroj": "70-20 sken 80 (s. 5); 70-19 skeny 104 a 106",
+  "predek": 1742
+ },
+ "N672": {
+  "nadpis": "Alžběta Regmanová (871): původ z č. 23",
+  "stav": "D",
+  "text": "Dcera sedláka Jana Regmana z Robous 23; s manželem Josefem Erbanem převzali otcův statek. Křest 13. 1. 1744 (rodiče Jan a Dorota) jí nejspíš patří.",
+  "zdroj": "70-20 skeny 11, 51 a 80; 70-19 sken 4",
+  "predek": 871
+ },
+ "N673": {
+  "nadpis": "Magdalena Křišpínová (1739)",
+  "stav": "P",
+  "text": "manželka Jiřího Křišpína (1738), matka Doroty křtěné 24. 11. 1747 v Robousích, nejspíš i matka Alžběty (869). Rodné příjmení neznámé. Rodina byla poddaná panství Kumburk (Trauttmansdorff).",
+  "zdroj": "70-19 sken 14 (s. 21)",
+  "predek": 1739
+ },
+ "N674": {
+  "nadpis": "Dorota Křišpínová (* 1747)",
+  "stav": "P",
+  "text": "sestra Alžběty (869): křest 24. 11. 1747 Robousy, otec Jiří Křišpín, matka Magdalena; kmotra Alžběta Suvová(?) z Řehče, svědkové Jiří Rytíř a Dorota Erbanová. Později nejspíš manželka chalupníka Jana Kloboučka, Robousy 15 (syn Jan * 12. 4. 1781).",
+  "zdroj": "70-19 sken 14 (s. 21), 70-20 sken 44 (s. 80)",
+  "predek": 869
+ },
+ "N676": {
+  "nadpis": "Josef Erban (870): křest",
+  "stav": "P",
+  "text": "Narozen 14. 12., křest 15. 12. 1748 Robousy, otec Matěj Erban, matka Kateřina; kmotr Tomáš Hurych, svědkové Václav Šmejda a Dorota Erbanová. Tentýž kmotr a svědek byli u bratra Jana 1746. Jiní Josefové z Robous jsou synové Jana (* 1744 a * 1749), z nich pochází krejčí. Při narození prvního syna 1773 by mu bylo 24 let.",
+  "zdroj": "70-19 sken 17 (s. 26)",
+  "predek": 870
+ },
+ "N677": {
+  "nadpis": "Jan Křišpín (* 1750)",
+  "stav": "P",
+  "text": "bratr Alžběty (869): narozen 21. 1., křest 22. 1. 1750 Robousy, otec Jiří Křišpín, matka Magdalena; kmotr Jan Škruta, svědkové Jiří Hurych a Alžběta Suvová(?) z Řehče.",
+  "zdroj": "70-19 sken 19 (s. 30)",
+  "predek": 869
+ },
+ "N678": {
+  "nadpis": "Tomáš Erban (* 1750)",
+  "stav": "P",
+  "text": "bratr Josefa (870): narozen 5. 9., křest 6. 9. 1750 Robousy, otec Matěj Erban, matka Kateřina; kmotr Tomáš Hurych, svědkové Václav Šmejda a Anna Poláková z Moravčic.",
+  "zdroj": "70-19 sken 19 (s. 31)",
+  "predek": 870
+ },
+ "N679": {
+  "nadpis": "Anna Čendelínová (865)",
+  "stav": "P",
+  "text": "manželka Jana Mifka st. (864): při křtu dcery Anny 1. 6. 1784 v Milíčevsi 21 je otcem Jan Michek (jiný zápis jména Mifek, stejný dům) a matkou Anna Čendelínová. Nejspíš je i matkou Jana ml. (432, * asi 1779). Zemřela před 29. 9. 1792, kdy se Jan znovu oženil. V sousedství žili Eliáš Čendelín (č. 25) a Ludmila Čendelínová, provdaná Rejmanová (č. 23), snad její sourozenci.",
+  "zdroj": "112-2 sken 18 (s. 1), sken 19 (s. 3)",
+  "predek": 865
+ },
+ "N680": {
+  "nadpis": "Anna Mifková (* 1784)",
+  "stav": "P",
+  "text": "sestra Jana ml. (432): křest 1. 6. 1784 Milíčeves 21 (psána Michková), otec Jan Michek, matka Anna Čendelínová; kmotři Anna Sedláčková, chalupnice, a Jan Donát, zedník.",
+  "zdroj": "112-2 sken 18 (s. 1)",
+  "predek": 432
+ },
+ "N681": {
+  "nadpis": "Ludmila Ždárská (1737)",
+  "stav": "P",
+  "text": "manželka Václava Ždárského z Podůlší (1736), doložena jako kmotra 7. 1. 1751 v Dílcích; nejspíš matka Jiřího (868). Rodné příjmení neznámé.",
+  "zdroj": "70-19 sken 20 (s. 33)",
+  "predek": 1737
+ },
+ "N682": {
+  "nadpis": "Jiří Křišpín (* 1751)",
+  "stav": "P",
+  "text": "bratr Alžběty (869): křest 4. 10. 1751 Robousy, otec Jiří Křišpín, matka Magdalena; kmotr Jan Sova(?) z Řehče, svědkové Jiří Hurych a Anna Škrutová.",
+  "zdroj": "70-19 sken 22 (s. 37)",
+  "predek": 869
+ },
+ "N683": {
+  "nadpis": "Dorota Erbanová, provdaná Štolbová",
+  "stav": "P",
+  "text": "nejspíš sestra Josefa (870): 5. 10. 1776 se v Robousích provdala za Josefa Štolbu, mládence, syna tesaře Josefa Štolby z Dílců 17. Je psána jako dcera po zemřelém Matěji Erbanovi, krejčím. Pokud jde o téhož Matěje (1740), byl krejčím; jméno i to, že už nežil, souhlasí.",
+  "zdroj": "70-20 sken 85 (s. 14)",
+  "predek": 870
+ },
+ "N684": {
+  "nadpis": "Jiří Ždárský (868) × Alžběta Křišpínová (869): svatba",
+  "stav": "D",
+  "text": "18. 2. 1776 Robousy 27: vdovec Jiří Ždárský, rychtář a domkář, × Alžběta, svobodná dcera sedláka Jiřího Křišpína, oba z Robous, poddaní panství Kumburk-Úlibice. Svědkové Václav Ždárský, krejčí z Podůlší, Josef Forýt, krejčí z Robous, a Kateřina, dcera sedláka Matěje Hurycha. Jiří byl vdovec a svědčil mu Ždárský z Podůlší, takže jde opravdu o muže, který se 1. 6. 1766 poprvé oženil s Kateřinou, vdovou Knapovou.",
+  "zdroj": "70-20 sken 84 (s. 13)",
+  "predek": 868
+ },
+ "N685": {
+  "nadpis": "Václav Ždárský (1736): potvrzen",
+  "stav": "D",
+  "text": "Otec Jiřího (868). Vazbu na Podůlší potvrzuje druhá Jiřího svatba 18. 2. 1776, kde svědčí krejčí Václav Ždárský z Podůlší; může to být sám otec, nebo spíš bratr téhož jména.",
+  "zdroj": "70-20 sken 84 (s. 13); 70-19 svatba 1. 6. 1766",
+  "predek": 1736
+ },
+ "N686": {
+  "nadpis": "Jiří Křišpín (1738): sedlák",
+  "stav": "D",
+  "text": "při svatbě dcery Alžběty 18. 2. 1776 zapsán jako sedlák (rusticus) v Robousích, bez poznámky o úmrtí; hospodařil tedy nejspíš na č. 6, kde je roku 1778 sedlákem Jiří Křišpín s manželkou Ludmilou, nejspíš jeho syn (* 1751).",
+  "zdroj": "70-20 sken 84 (s. 13)",
+  "predek": 1738
+ },
+ "N688": {
+  "nadpis": "Anna Ždárská (* 1780)",
+  "stav": "D",
+  "text": "sestra Jana (434): narozena 1. 1., křest 2. 1. 1780 Robousy 27, otec Jiří Ždárský, šenkýř, matka Alžběta rozená Křišpínová; kmotra vdova Anna Hecková(?) z Jičína, svědkové Josef Šádek, domkář, a Anna, žena učitele Ignáce Frantze. Nejspíš zemřela malá, protože už 1783 byla křtěna další Anna.",
+  "zdroj": "70-20 sken 36 (s. 64)",
+  "predek": 434
+ },
+ "N689": {
+  "nadpis": "Dorota Erbanová (* 1753)",
+  "stav": "P",
+  "text": "sestra Josefa (870): křest 16. 1. 1753 Robousy, otec Matěj Erban, matka Kateřina; kmotra Dorota Víchová, svědkové Dorota, žena Václava Erbana, a Tomáš Hurych. Je to nejspíš Dorota, která se 5. 10. 1776 provdala za Josefa Štolbu z Dílců.",
+  "zdroj": "70-19 sken 25 (s. 42)",
+  "predek": 870
+ },
+ "N690": {
+  "nadpis": "Josef Klobouček (* 1780)",
+  "stav": "D",
+  "text": "syn Jana Kloboučka, domkáře, a Doroty Křišpínové, sestry Alžběty (869): narozen a křtěn 14. 1. 1780 Robousy 15; kmotr šenkýř Jiří Ždárský (868).",
+  "zdroj": "70-20 sken 36 (s. 65)",
+  "predek": 869
+ },
+ "N693": {
+  "nadpis": "Jan Křišpín mladší (* 1754)",
+  "stav": "P",
+  "text": "bratr Alžběty (869): křest 30. 4. 1754 Robousy, otec Jiří Křišpín, matka Magdalena; kmotr Josef Erban, svědkové Jiří Hurych a Alžběta Suvová(?). Starší Jan (* 1750) tedy nejspíš zemřel malý.",
+  "zdroj": "70-19 sken 27 (s. 47)",
+  "predek": 869
+ },
+ "N694": {
+  "nadpis": "Dorota Ždárská (* 1773)",
+  "stav": "D",
+  "text": "nevlastní sestra Jana (434): křest 7. 8. 1773 Robousy 27, otec Jiří Ždárský, šenkýř a rychtář, matka Kateřina, dcera Jiřího Rytíře z Robous. První Jiřího žena, vdova Knapová, tedy byla rozená Rytířová; žila ještě v říjnu 1773 a zemřela před 18. 2. 1776. Mezi svědky byl sedlák Jiří Křišpín, pozdější Jiřího tchán.",
+  "zdroj": "70-20 sken 12 (s. 16)",
+  "predek": 434
+ },
+ "N695": {
+  "nadpis": "Františka Ždárská (* 1771)",
+  "stav": "D",
+  "text": "nevlastní sestra Jana (434): křest na jaře 1771 (5. den v měsíci, nejspíš květen) Robousy 27, otec Jiří Ždárský, šenkýř, matka Kateřina, dcera Jiřího Rytíře z Robous; svědkem sedlák Jan Rytíř. Při svatbě 22. 11. 1795 jí tedy bylo 24 let, ne 20.",
+  "zdroj": "70-20 sken 7 (s. 6)",
+  "predek": 434
+ },
+ "N696": {
+  "nadpis": "Kateřina Regmanová (* 1771)",
+  "stav": "D",
+  "text": "nevlastní sestra Alžběty (871): narozena 29. 6., křest 30. 6. 1771 Robousy 23, otec sedlák Jan Regman, matka Kateřina, dcera Josefa Novotného. Jan Regman (1742) byl tedy naživu ještě v létě 1771 a zemřel mezi 30. 6. 1771 a 11. 1. 1773.",
+  "zdroj": "70-20 sken 7 (s. 7)",
+  "predek": 871
+ },
+ "N697": {
+  "nadpis": "Alžběta Erbanová (* 1755)",
+  "stav": "P",
+  "text": "nejspíš sestra Josefa (870), pozdější manželka Jiřího Koutského z Dílců 9 (svatba 17. 1. 1780): křest 26. 7. 1755 Robousy jako Alžběta Anna, otec Matěj Erban, matka Kateřina; kmotra Dorota Víchová, svědkové Dorota Erbanová a Tomáš Hurych.",
+  "zdroj": "70-19 sken 30 (s. 53)",
+  "predek": 870
+ },
+ "N698": {
+  "nadpis": "Josef Křišpín (* 1755)",
+  "stav": "P",
+  "text": "bratr Alžběty (869): křest 15. 11. 1755 Robousy, otec Jiří Křišpín, matka Magdalena; kmotr Josef Erban, svědkové Jiří Rytíř a Alžběta Suvová(?) z Řehče.",
+  "zdroj": "70-19 sken 31 (s. 55)",
+  "predek": 869
+ },
+ "N701": {
+  "nadpis": "Barbora Krejzlarová × Josef Feyfar",
+  "stav": "D",
+  "text": "neteř Anny Krejzlarové (433), dcera jejího bratra Jana, chalupníka v Nemyčevsi 62, a Anny, dcery baráčníka Jiřího Girsy: 3. 11. 1836 ve 36 letech (* asi 1800) × Josef Feyfar, podruh, 37 let, syn zemřelého baráčníka Jana Feyfara a Anny Zajíčkové. Potvrzuje čtení příjmení Girsová u Janovy manželky.",
+  "zdroj": "112-6 sken 13 (s. 18–19)",
+  "predek": 433
+ },
+ "N702": {
+  "nadpis": "Václav Mifek (* 1786)",
+  "stav": "P",
+  "text": "nejspíš bratr Jana ml. (432): křest 10. 9. 1786 Milíčeves 21, psán Witek, otec Jan, matka Anna, kmotr zedník Jan Donát, týž jako u dcery Anny 1784. Dům, křestní jména rodičů i kmotr souhlasí, příjmení je zřejmě zkomolené. Anna Čendelínová tedy žila ještě v září 1786.",
+  "zdroj": "112-2 sken 22 (s. 7)",
+  "predek": 432
+ },
+ "N703": {
+  "nadpis": "Alžběta Křišpínová (869): křest",
+  "stav": "D",
+  "text": "Křest 20. 7. 1758 Robousy, křtil jičínský děkan Jan Hubatius; otec Jiří Křišpín, matka Magdalena; kmotra Alžběta Suvová(?) z Řehče, svědkové Alžběta Hurychová(?) a Josef Erban. Jediná Alžběta tohoto otce v křtech Robous 1744–1758. Při svatbě 18. 2. 1776 jí bylo 17 let. Matka Magdalena (1739) je tím doložena přímo.",
+  "zdroj": "70-19 sken 38 (s. 69)",
+  "predek": 869
+ },
+ "N707": {
+  "nadpis": "Ludmila a Alžběta Ždárské (* 1785)",
+  "stav": "D",
+  "text": "dvojčata, sestry Jana (434): křest 7. 9. 1785 Robousy 27, otec Jiří Ždárský, matka Alžběta Křišpínová; kmotry ovdovělá pekařka Anna a selka Ludmila Blažejová, svědkem učitel Ignác (Hynek) Frantz. Matka tedy žila ještě v září 1785.",
+  "zdroj": "70-25 sken 6 (s. 7)",
+  "predek": 434
+ },
+ "N708": {
+  "nadpis": "Ludmila Erbanová (* 1785)",
+  "stav": "D",
+  "text": "sestra Kateřiny (435): křest 2. 8. 1785 Robousy 23, otec Josef Erban, matka Alžběta Rejmanová (Regmanová); kmotry Dorota Vaňková a selka Kateřina Erbanová.",
+  "zdroj": "70-25 sken 6 (s. 6)",
+  "predek": 435
+ },
+ "N709": {
+  "nadpis": "Josef Křišpín × Dorota Erbanová",
+  "stav": "P",
+  "text": "bratr Alžběty (869), křtěný 15. 11. 1755, nejspíš převzal statek Robousy 6: dcera Anna, křest 7. 12. 1786, matka Dorota Erbanová; kmotry selky Kateřina Hurychová a Kateřina Erbanová.",
+  "zdroj": "70-25 sken 8 (s. 11)",
+  "predek": 869
+ },
+ "N710": {
+  "nadpis": "Anna Kloboučková (* 1786)",
+  "stav": "P",
+  "text": "dcera Jana Kloboučka a Doroty Křišpínové, sestry Alžběty (869): křest 23. 10. 1786 Robousy.",
+  "zdroj": "70-25 sken 8 (s. 10)",
+  "predek": 869
+ },
+ "N713": {
+  "nadpis": "Václav Josef Mifek (* 1778)",
+  "stav": "P",
+  "text": "nejspíš bratr Jana ml. (432): křest 31. 3. 1778 Milíčeves 2, otec Jan Michek, švec (sutor), matka Anna; kmotr Josef Kozák, svědkové Václav Pejzek(?) a Dorota, žena Jana Pejzka(?). Jan Mifek st. (864) byl tedy nejspíš švec, v Milíčevsi bydlel nejdřív v č. 2 a do č. 21 přišel před červnem 1784; oženil se před rokem 1778. Křest Jana ml. v rejstříku 1777–1784 chybí: buď se narodil před rokem 1777 a věk 19 let při svatbě je nepřesný, nebo byl křtěn v jiné farnosti.",
+  "zdroj": "112A-1 sken 33 (s. 59)",
+  "predek": 432
+ },
+ "N715": {
+  "nadpis": "Alžběta (* 1788) a Dorota (* 1790) Ždárské",
+  "stav": "D",
+  "text": "sestry Jana (434): Alžběta, křest 11. 2. 1788 Robousy 27, kmotři Anna Rejmanová(?) z Jičína a učitel Hynek Frantz; Dorota, křest 5. 6. 1790 tamtéž, kmotři selka Dorota Křišpínová a jičínský pekař František Rejman. Otec Jiří Ždárský, matka Alžběta Křišpínová, která tedy zemřela až mezi 5. 6. 1790 a 24. 11. 1795. Starší Alžběta (* 1785) nejspíš zemřela malá.",
+  "zdroj": "70-25 skeny 10 (s. 15) a 14 (s. 23)",
+  "predek": 434
+ },
+ "N716": {
+  "nadpis": "Václav Erban (* 1788)",
+  "stav": "D",
+  "text": "bratr Kateřiny (435): křest 20. 10. 1788 Robousy 23, otec Josef Erban, matka Alžběta Regmanová; kmotři sedláci Václav Hurych a Josef Hakl.",
+  "zdroj": "70-25 sken 11 (s. 17)",
+  "predek": 435
+ },
+ "N717": {
+  "nadpis": "Kateřina Křišpínová (* 1790)",
+  "stav": "P",
+  "text": "dcera Josefa Křišpína, sedláka v Robousích 6, a Doroty Erbanové, neteř Alžběty (869): křest 18. 1. 1790, kmotry Anna Regmanová, pekařka z Jičína, a Jiří Ždárský. Potvrzuje, že statek č. 6 držel Josef.",
+  "zdroj": "70-25 sken 14 (s. 22)",
+  "predek": 869
+ },
+ "N718": {
+  "nadpis": "Jan Klobouček (* 1789)",
+  "stav": "P",
+  "text": "syn Jana Kloboučka, chalupníka, a Doroty Křišpínové, sestry Alžběty (869): křest 20. 1. 1789 Robousy 34.",
+  "zdroj": "70-25 sken 12 (s. 18)",
+  "predek": 869
+ },
+ "N721": {
+  "nadpis": "Václav (1736) a Ludmila (1737) Ždárští: kmotři 1759–1760",
+  "stav": "P",
+  "text": "Ludmila Ždárská z Podůlší je kmotrou či svědkyní 11. 7. 1759 a 15. 7. 1760, Václav Ždárský z Podůlší kmotrem 16. 7. 1759, vždy v Dílcích; Ludmila tedy žila ještě v červenci 1760. Ve stejné době (8/1759–4/1760) vystupují Václav a Ludmila Ždárští psaní 'z Lunáčku'. Může to být samota nebo hospoda a tíž manželé, doklad ale chybí.",
+  "zdroj": "70-19 skeny 40–43 (s. 72–79)",
+  "predek": 1737
+ },
+ "N722": {
+  "nadpis": "Jan Ždárský × Anna Soukupová",
+  "stav": "P",
+  "text": "nejspíš bratr Jiřího (868): 24. 1. 1768 v Železnici Jan, mládenec, syn Václava Ždárského z Podůlší, × Anna, vlastní dcera Matěje Soukupa(?) z Dolního Zámezí; svědčili Antonín Jandourek, Jakub Černý, Václav Ždárský z Podůlší a Veronika, dcera Jana Kazdy z Dílců. Otec Václav (1736) tedy nejspíš žil ještě v lednu 1768 a mohl být svědkem i on sám.",
+  "zdroj": "187-7 sken 60",
+  "predek": 868
+ },
+ "N723": {
+  "nadpis": "Jiří Křišpín (1738): úmrtí",
+  "stav": "D",
+  "text": "Zemřel (pohřben) 4. 7. 1786 v Robousích č. 6 ve věku 72 let, narodil se tedy asi 1714. Věk vylučuje syna téhož jména (* 1751); dům č. 6 potvrzuje statek Křišpínů.",
+  "zdroj": "70-25 sken 21 (s. 5)",
+  "predek": 1738
+ },
+ "N724": {
+  "nadpis": "Kateřina Erbanová (1741): možné úmrtí",
+  "stav": "P",
+  "text": "Dne 22. 2. 1786 zemřela v Robousích č. 22 Kateřina Erbanová, 60 let (* asi 1726). Věkem může být vdovou po Matěji Erbanovi (1740), zápis ale manžela neuvádí a v obci žily i jiné Kateřiny Erbanové.",
+  "zdroj": "70-25 sken 21 (s. 4)",
+  "predek": 1741
+ },
+ "N725": {
+  "nadpis": "Jan Erban (* 1746): úmrtí",
+  "stav": "P",
+  "text": "nejspíš bratr Josefa (870): 6. 2. 1785 zemřel v Robousích č. 20 Jan Erban, 38 let, na horkou nemoc; věk odpovídá Janovi, synu Matěje, křtěnému 12. 3. 1746. Zanechal těhotnou vdovu Kateřinu rozenou Jandourkovou, dcera Anna byla křtěna 28. 8. 1785 v č. 21 jako pohrobek.",
+  "zdroj": "70-25 skeny 20 (s. 2) a 6 (s. 6)",
+  "predek": 870
+ },
+ "N726": {
+  "nadpis": "Alžběta Ždárská (* 1785): úmrtí",
+  "stav": "P",
+  "text": "jedno z dvojčat, sestra Jana (434): zemřela 11. 9. 1785 ve věku 3 dnů na psotník; zápis uvádí č. 24 místo 27.",
+  "zdroj": "70-25 sken 21 (s. 4)",
+  "predek": 434
+ },
+ "N728": {
+  "nadpis": "Václav Erban (* 1788): úmrtí",
+  "stav": "D",
+  "text": "bratr Kateřiny (435): zemřel 27. 1. 1790 Robousy 23 ve věku 1 roku a 3 měsíců na psotník.",
+  "zdroj": "70-25 sken 23 (s. 9)",
+  "predek": 435
+ },
+ "N731": {
+  "nadpis": "Jan Ždárský, šenkýř v Podůlší",
+  "stav": "P",
+  "text": "V listopadu 1772 svědčí na svatbě v Podůlší šenkýř (caupo) Jan Ždárský. Nejspíš jde o bratra Jiřího (868), který byl sám šenkýřem v Robousích; hospody tedy zřejmě drželo více členů rodiny.",
+  "zdroj": "187-7 sken 73",
+  "predek": 868
+ },
+ "N733": {
+  "nadpis": "Václav Ždárský (1736), šenkýř v Podůlší 15; vdova Ludmila (1737)",
+  "stav": "P",
+  "text": "Dne 7. 1. 1772 se v Železnici provdala Ludmila, vdova po Václavu Ždárském, šenkýři (caupo) v Podůlší č. 15, za vdovce Jiřího Kazdu, sedláka z Kbelnice č. 1; svědkové tkadlec Jan Regcha z Podůlší a Jan Kazda z Dílců, poddaní hraběte Trauttmansdorffa. Václav tedy zemřel mezi 24. 1. 1768, kdy se ženil jeho syn Jan, a 7. 1. 1772. Hospodu po něm vedl nejspíš syn Jan (šenkýř 1772) a šenkýřem v Robousích byl i syn Jiří (868). V Podůlší žil i jiný Václav Ždárský s manželkou Dorotou (svatba 1752), jméno Ludmila ale odpovídá našemu páru.",
+  "zdroj": "187-7 sken 70",
+  "predek": 1736
+ },
+ "N738": {
+  "nadpis": "Alžběta Křišpínová (869): úmrtí",
+  "stav": "D",
+  "text": "Zemřela 28. 8. 1795 Robousy 27 (datum úmrtí či pohřbu) jako manželka šenkýře Jiřího Ždárského; věk 35 let, podle křtu 1758 jí bylo 37. Příčina je zapsána asi jako 'při malým', nejspíš následky porodu: syn Josef zemřel 15. 2. 1796 ve věku 25 týdnů, narodil se tedy koncem srpna 1795.",
+  "zdroj": "70-34 sken 92 (s. 6)",
+  "predek": 869
+ },
+ "N739": {
+  "nadpis": "Jiří Ždárský (868): úmrtí",
+  "stav": "D",
+  "text": "Zemřel 23. 8. 1818 Robousy 33, bývalý hospodský, nyní výměnkář, 75 let, na slabost; narodil se tedy asi 1742–1743 (při svatbě 24. 11. 1795 mu bylo 53 let). Totožnost potvrzuje svatba dcery Anny 1807, kde je psán jako bývalý šenkýř z Robous 33.",
+  "zdroj": "70-34 sken 105 (s. 32); 70-32 sken 73",
+  "predek": 868
+ },
+ "N740": {
+  "nadpis": "Josef Erban (870): úmrtí",
+  "stav": "D",
+  "text": "Dne 4. 4. 1808 zemřel v Robousích č. 26 sedlák Josef Erban, na vodnatelnost, v zápisu 70 let. Je to manžel Alžběty Regmanové z č. 23: mezi lety 1796 a 1807 se domy ve střední části vsi přečíslovaly o tři (sedlák Havel z č. 20 na 23, sedláci Erbanové z č. 21 na 24), takže někdejší č. 23 odpovídá č. 26. Tam zemřela i vdova Alžběta. Věk by dával narození asi 1738, křest z 15. 12. 1748 k němu nesedí; původ od Matěje Erbana (1740) tedy zůstává jen pravděpodobný.",
+  "zdroj": "70-34 sken 100 (s. 23); přečíslování skeny 90, 92, 100, 101 a 102",
+  "predek": 870
+ },
+ "N741": {
+  "nadpis": "Alžběta Regmanová (871): úmrtí",
+  "stav": "D",
+  "text": "Dne 7. 4. 1819 zemřela v Robousích č. 26 (dříve č. 23) Alžběta, vdova po sedláku Josefu Erbanovi, v zápisu 70 let; podle křtu 13. 1. 1744 by jí bylo 75. Úmrtní list byl vydán ještě v červnu 1870.",
+  "zdroj": "70-34 sken 105 (s. 33)",
+  "predek": 871
+ },
+ "N742": {
+  "nadpis": "Josef Ždárský (* 1795)",
+  "stav": "D",
+  "text": "bratr Jana (434): * asi koncem srpna 1795 Robousy 27, † 15. 2. 1796 Robousy 27, 25 týdnů, dítě šenkýře Jiřího Ždárského; matka Alžběta Křišpínová zemřela v době jeho narození.",
+  "zdroj": "70-34 sken 92 (s. 6)",
+  "predek": 434
+ },
+ "N743": {
+  "nadpis": "Kateřina Ždárská (* asi 1806)",
+  "stav": "P",
+  "text": "nejspíš dcera Jana (434) a Kateřiny (435), sestra Anny (217): † 24. 5. 1807 Robousy 43, půl roku, dítě baráčníka Jana Ždárského. Záznam 'Kateřina, list 22' v rejstříku úmrtí tedy nepatří předkyni 435.",
+  "zdroj": "70-34 sken 100 (s. 22)",
+  "predek": 217
+ },
+ "N745": {
+  "nadpis": "Josef Ždárský z Podůlší (* asi 1761)",
+  "stav": "P",
+  "text": "nejspíš bratr Jiřího (868): zemřel 29. 1. 1771 v Podůlší, asi 10 let (čtení věku není jisté), syn zemřelého šenkýře Václava Ždárského. Šenkýř Václav (1736) tedy zemřel už před 29. 1. 1771, dříve, než dokládá svatba vdovy Ludmily 7. 1. 1772.",
+  "zdroj": "187-7 sken 106",
+  "predek": 868
+ },
+ "N747": {
+  "nadpis": "Ludmila Křišpínová (* 1794)",
+  "stav": "D",
+  "text": "neteř Alžběty (869): † 7. 8. 1794 Robousy 6, 4 měsíce, dcera sedláka Josefa Křišpína.",
+  "zdroj": "70-34 sken 91 (s. 4)",
+  "predek": 869
+ },
+ "N748": {
+  "nadpis": "Kateřina Novotná, provdaná Regmanová a Břízková",
+  "stav": "P",
+  "text": "druhá žena a vdova Jana Regmana (1742): nejspíš ona zemřela 17. 2. 1798 v Robousích jako Kateřina, vdova po podruhovi Tomáši Břízkovi, asi 50 let. Za Tomáše Břízka se provdala 11. 1. 1773.",
+  "zdroj": "70-34 sken 93 (s. 9)",
+  "predek": 1742
+ },
+ "N750": {
+  "nadpis": "Děti Josefa Křišpína: Jan a Jan",
+  "stav": "D",
+  "text": "synovci Alžběty (869), synové sedláka Josefa Křišpína z Robous 6: Jan † 20. 11. 1796 (asi tři čtvrtě roku) a další Jan † 12. 10. 1797 (7 týdnů).",
+  "zdroj": "70-34 sken 93",
+  "predek": 869
+ },
+ "N751": {
+  "nadpis": "Josef Křišpín (* 1755): úmrtí",
+  "stav": "P",
+  "text": "bratr Alžběty (869): 8. 1. 1820 zemřel v Robousích č. 5 sedlák Josef Křišpín, 64 let; věk přesně odpovídá křtu 15. 11. 1755. Zápis uvádí jinou číslici domu než dříve (6).",
+  "zdroj": "70-34 sken 106 (s. 34)",
+  "predek": 869
+ },
+ "N755": {
+  "nadpis": "Václav Ždárský (1736): úmrtí",
+  "stav": "P",
+  "text": "Dne 26. 4. 1768 zemřel v Podůlší Václav Ždárský, zaopatřen svátostmi, 65 let, pohřben 28. 4.; narodil se tedy asi 1703. Je to jediný Václav Ždárský zemřelý v železnické farnosti mezi lednem 1768 a 29. 1. 1771, kdy byl šenkýř Václav už mrtvý, a odpovídá i svědkyně Anna, dcera zemřelého Václava, 3. 5. 1768. Zápis povolání ani příbuzné neuvádí, proto zůstává jen pravděpodobný.",
+  "zdroj": "187-7 sken 100; vyloučení skeny 99–106",
+  "predek": 1736
  }
 }

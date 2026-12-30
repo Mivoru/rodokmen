@@ -410,6 +410,23 @@
   "nalezy": []
  },
  {
+  "id": "a432-a433",
+  "otec": "a432",
+  "matka": "a433",
+  "svatba": {
+   "text": "9. 1. 1798 Nemyčeves",
+   "rok": 1798,
+   "typ": "přesně",
+   "datum": "1798-01-09",
+   "misto": "Nemyčeves"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N623",
+   "N636"
+  ]
+ },
+ {
   "id": "a434-a435",
   "otec": "a434",
   "matka": "a435",
@@ -623,16 +640,52 @@
   "nalezy": []
  },
  {
-  "id": "a868-a869",
-  "otec": "a868",
-  "matka": "a869",
+  "id": "a862-a863",
+  "otec": "a862",
+  "matka": "a863",
   "svatba": {
-   "text": "před 1775",
-   "rok": 1775,
+   "text": "před 1769",
+   "rok": 1769,
    "typ": "před"
   },
   "stav": "D",
   "nalezy": []
+ },
+ {
+  "id": "a864-a865",
+  "otec": "a864",
+  "matka": "a865",
+  "svatba": {
+   "text": "před 1778",
+   "rok": 1778,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a866-a867",
+  "otec": "a866",
+  "matka": "a867",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a868-a869",
+  "otec": "a868",
+  "matka": "a869",
+  "svatba": {
+   "text": "18. 2. 1776 Robousy 27",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-02-18",
+   "misto": "Robousy"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N684"
+  ]
  },
  {
   "id": "a870-a871",
@@ -669,6 +722,14 @@
    "datum": "1773-01-19",
    "misto": "Dymokury"
   },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a892-a893",
+  "otec": "a892",
+  "matka": "a893",
+  "svatba": null,
   "stav": "D",
   "nalezy": []
  },
@@ -883,18 +944,46 @@
   "nalezy": []
  },
  {
-  "id": "a1738-x",
-  "otec": "a1738",
-  "matka": null,
+  "id": "a1736-a1737",
+  "otec": "a1736",
+  "matka": "a1737",
   "svatba": null,
   "stav": "D",
   "nalezy": []
  },
  {
-  "id": "a1742-x",
+  "id": "a1738-a1739",
+  "otec": "a1738",
+  "matka": "a1739",
+  "svatba": {
+   "text": "před 24. 11. 1747",
+   "rok": 1747,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1740-a1741",
+  "otec": "a1740",
+  "matka": "a1741",
+  "svatba": {
+   "text": "před 12. 3. 1746",
+   "rok": 1746,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1742-a1743",
   "otec": "a1742",
-  "matka": null,
-  "svatba": null,
+  "matka": "a1743",
+  "svatba": {
+   "text": "před 13. 1. 1744",
+   "rok": 1744,
+   "typ": "před"
+  },
   "stav": "D",
   "nalezy": []
  },
@@ -2875,6 +2964,22 @@
   ]
  },
  {
+  "id": "a868-a868_1",
+  "otec": "a868",
+  "matka": "a868_1",
+  "svatba": {
+   "text": "1. 6. 1766 Jičín",
+   "rok": 1766,
+   "typ": "přesně",
+   "datum": "1766-06-01"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N655",
+   "N694"
+  ]
+ },
+ {
   "id": "zdfra_1-zdfra",
   "otec": "zdfra_1",
   "matka": "zdfra",
@@ -2906,9 +3011,9 @@
   ]
  },
  {
-  "id": "a868-a868_1",
+  "id": "a868-a868_2",
   "otec": "a868",
-  "matka": "a868_1",
+  "matka": "a868_2",
   "svatba": {
    "text": "24. 11. 1795 Robousy",
    "rok": 1795,
@@ -3132,6 +3237,245 @@
   "stav": "D",
   "nalezy": [
    "195"
+  ]
+ },
+ {
+  "id": "a1737_1-a1737",
+  "otec": "a1737_1",
+  "matka": "a1737",
+  "svatba": {
+   "text": "7. 1. 1772",
+   "rok": 1772,
+   "typ": "přesně",
+   "datum": "1772-01-07"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N733"
+  ]
+ },
+ {
+  "id": "zd1jan-zd1jan_1",
+  "otec": "zd1jan",
+  "matka": "zd1jan_1",
+  "svatba": {
+   "text": "24. 1. 1768 Železnice",
+   "rok": 1768,
+   "typ": "přesně",
+   "datum": "1768-01-24"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N722"
+  ]
+ },
+ {
+  "id": "krdor_1-krdor",
+  "otec": "krdor_1",
+  "matka": "krdor",
+  "svatba": {
+   "text": "před 14. 1. 1780",
+   "rok": 1780,
+   "typ": "před"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N618"
+  ]
+ },
+ {
+  "id": "krjir-krjir_1",
+  "otec": "krjir",
+  "matka": "krjir_1",
+  "svatba": {
+   "text": "před 30. 7. 1778",
+   "rok": 1778,
+   "typ": "před"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N619"
+  ]
+ },
+ {
+  "id": "krjos-krjos_1",
+  "otec": "krjos",
+  "matka": "krjos_1",
+  "svatba": {
+   "text": "před 7. 12. 1786",
+   "rok": 1786,
+   "typ": "před"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N709"
+  ]
+ },
+ {
+  "id": "er1jan-er1jan_1",
+  "otec": "er1jan",
+  "matka": "er1jan_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [
+   "N725"
+  ]
+ },
+ {
+  "id": "er1dor_1-er1dor",
+  "otec": "er1dor_1",
+  "matka": "er1dor",
+  "svatba": {
+   "text": "5. 10. 1776 Robousy",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-10-05",
+   "misto": "Robousy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N683"
+  ]
+ },
+ {
+  "id": "er1alz_1-er1alz",
+  "otec": "er1alz_1",
+  "matka": "er1alz",
+  "svatba": {
+   "text": "17. 1. 1780 Dílce 9",
+   "rok": 1780,
+   "typ": "přesně",
+   "datum": "1780-01-17"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N663"
+  ]
+ },
+ {
+  "id": "a1742-a1742_1",
+  "otec": "a1742",
+  "matka": "a1742_1",
+  "svatba": {
+   "text": "21. 1. 1769 Jičín",
+   "rok": 1769,
+   "typ": "přesně",
+   "datum": "1769-01-21"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N649",
+   "N671",
+   "N748"
+  ]
+ },
+ {
+  "id": "a864-a864_1",
+  "otec": "a864",
+  "matka": "a864_1",
+  "svatba": {
+   "text": "29. 9. 1792",
+   "rok": 1792,
+   "typ": "přesně",
+   "datum": "1792-09-29"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N634"
+  ]
+ },
+ {
+  "id": "kzvac-kzvac_1",
+  "otec": "kzvac",
+  "matka": "kzvac_1",
+  "svatba": {
+   "text": "29. 10. 1799 Milíčeves 23",
+   "rok": 1799,
+   "typ": "přesně",
+   "datum": "1799-10-29",
+   "misto": "Milíčeves"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N638"
+  ]
+ },
+ {
+  "id": "kzdor_1-kzdor",
+  "otec": "kzdor_1",
+  "matka": "kzdor",
+  "svatba": {
+   "text": "4. 2. 1799 Nemyčeves 50",
+   "rok": 1799,
+   "typ": "přesně",
+   "datum": "1799-02-04",
+   "misto": "Nemyčeves"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N639"
+  ]
+ },
+ {
+  "id": "kzjan-kzjan_1",
+  "otec": "kzjan",
+  "matka": "kzjan_1",
+  "svatba": {
+   "text": "21. 4. 1799",
+   "rok": 1799,
+   "typ": "přesně",
+   "datum": "1799-04-21"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N640",
+   "N701"
+  ]
+ },
+ {
+  "id": "kzbar_1-kzbar",
+  "otec": "kzbar_1",
+  "matka": "kzbar",
+  "svatba": {
+   "text": "3. 11. 1836 Nemyčeves",
+   "rok": 1836,
+   "typ": "přesně",
+   "datum": "1836-11-03",
+   "misto": "Nemyčeves"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N701"
+  ]
+ },
+ {
+  "id": "hsktom-hsktom_1",
+  "otec": "hsktom",
+  "matka": "hsktom_1",
+  "svatba": {
+   "text": "8. 9. 1801 Vohnišťany 78",
+   "rok": 1801,
+   "typ": "přesně",
+   "datum": "1801-09-08"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N667"
+  ]
+ },
+ {
+  "id": "a862-a862_1",
+  "otec": "a862",
+  "matka": "a862_1",
+  "svatba": {
+   "text": "26. 1. 1796 Vohnišťany 55",
+   "rok": 1796,
+   "typ": "přesně",
+   "datum": "1796-01-26"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N666"
   ]
  },
  {
