@@ -2333,18 +2333,21 @@
    "rok": 1845,
    "typ": "před"
   },
-  "popis": "vejminkář, Kněžice 59",
+  "popis": "baráčník, později vejminkář, Kněžice 59",
   "stav": "D",
-  "prameny": "12984/136",
+  "prameny": "12984/136; křty dětí Kněžice 03 skeny 34 a 43 (eBadatelna, ID 6603)",
   "nalezy": [
-   "192"
+   "192",
+   "N846"
   ],
-  "povolani": [],
+  "povolani": [
+   "baráčník"
+  ],
   "mista": [
    "Kněžice"
   ],
   "prijmeni": "Rančák",
-  "rokRazeni": 1785,
+  "rokRazeni": 1781,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -2360,16 +2363,14 @@
   "vetev": 27,
   "narozeni": null,
   "umrti": null,
-  "popis": "z Králova Městce; nejspíš původem z Opočnice",
+  "popis": "z Městce Králové 106",
   "stav": "D",
-  "prameny": "původ psaný v zápisech různě; 190-5 sken 132",
+  "prameny": "190-5 sken 132; křty dětí Kněžice 03 skeny 34 a 43 (eBadatelna, ID 6603); dřívější údaj o Opočnici neplatí",
   "nalezy": [],
   "povolani": [],
-  "mista": [
-   "Králův Městec"
-  ],
+  "mista": [],
   "prijmeni": "Kršňáková",
-  "rokRazeni": 1785,
+  "rokRazeni": 1781,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -3692,6 +3693,31 @@
   ],
   "prijmeni": "Regmanová",
   "rokRazeni": 1744,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a882",
+  "jmeno": "Jiří Kršňák",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 882,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "soused, Městec Králové 106",
+  "stav": "D",
+  "prameny": "křest vnuka 15. 8. 1810, Kněžice 03 sken 43 (eBadatelna, ID 6603)",
+  "nalezy": [
+   "N844"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kršňák",
+  "rokRazeni": 1753,
+  "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -21600,6 +21626,37 @@
   "jistota": "dolozeno"
  },
  {
+  "id": "ra3kat",
+  "jmeno": "Kateřina Rančáková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 10. 6. 1807 Kněžice 59",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-06-10",
+   "misto": "Kněžice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N845"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kněžice"
+  ],
+  "prijmeni": "Rančáková",
+  "rokRazeni": 1807,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
   "id": "ra3vac",
   "jmeno": "Václav Rančák",
   "pohlavi": "M",
@@ -21607,7 +21664,13 @@
   "generace": 7,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "křest 15. 8. 1810 Kněžice 59",
+   "rok": 1810,
+   "typ": "přesně",
+   "datum": "1810-08-15",
+   "misto": "Kněžice"
+  },
   "umrti": {
    "text": "po 22. 7. 1838",
    "rok": 1838,
@@ -21617,18 +21680,18 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "80"
+   "80",
+   "N845"
   ],
   "povolani": [
    "podruh"
   ],
   "mista": [
-   "Velké Kozojedy",
-   "Kněžice"
+   "Kněžice",
+   "Velké Kozojedy"
   ],
   "prijmeni": "Rančák",
-  "rokRazeni": 1813,
-  "rokOdhad": true,
+  "rokRazeni": 1810,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -21652,7 +21715,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Chmelařová",
-  "rokRazeni": 1813,
+  "rokRazeni": 1810,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"

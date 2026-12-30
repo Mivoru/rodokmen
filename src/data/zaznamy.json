@@ -3169,5 +3169,26 @@
   "text": "zemřel 13. 5. 1765 v Podůlší, zapsaný věk 98 let (* asi 1667), zaopatřen svátostmi. Věkem mohl být otcem Václava Ždárského (1736, * asi 1703) i Jana Ždárského († 1762, * asi 1689); příbuzenství zápis neuvádí. Křty z doby kolem roku 1703 je nutné hledat v 187-1.",
   "zdroj": "187-7 sken 93",
   "predek": 1736
+ },
+ "N844": {
+  "nadpis": "Jiří Kršňák (882), otec Anny Kršňákové (441)",
+  "stav": "D",
+  "text": "Soused v Městci Králové č. 106. Dokládá ho křest vnuka Václava Rančáka 15. 8. 1810 v Kněžicích 59: matka Anna, „dcera Jiříka Kršňáka z Králové Městce, souseda, N. 106“ (připsáno světlejším inkoustem). Dům 106 uvádí už křest vnučky Kateřiny 10. 6. 1807. Anna tedy pocházela z Městce Králové, ne z Opočnice.",
+  "zdroj": "eBadatelna, Kněžice 03 (ID 6603), sken 43; sken 34 vpravo (list 32)",
+  "predek": 441
+ },
+ "N845": {
+  "nadpis": "Kateřina a Václav Rančákovi",
+  "stav": "D",
+  "text": "sourozenci Matěje (220), Kněžice 59, rodiče baráčník Matěj Rančák a Anna roz. Kršňáková z Městce č. 106: Kateřina, křest 10. 6. 1807; Václav, křest 15. 8. 1810, později podruh ve Velkých Kozojedech.",
+  "zdroj": "eBadatelna, Kněžice 03 (ID 6603), skeny 34 a 43",
+  "predek": 220
+ },
+ "N846": {
+  "nadpis": "Matěj Rančák st. (440) × Anna Kršňáková (441): svatba nenalezena",
+  "stav": "D",
+  "text": "Svatba není v Kněžicích 10/1789–8/1807, v Městci Králové 1/1796–6/1807 ani v rejstříku svateb Činěves 1780–1912. Byla nejspíš před 10. 6. 1807; zbývají Dymokury, Chotěšice, Běrunice a Žehuň. V Kněžicích se 19. 7. 1803 oženil dvacetiletý Jan Rančák, baráčník, s Kateřinou, dcerou Matěje Rygla. Matěj Rygl byl roku 1810 kmotrem Václava, Jan tedy mohl být Matějův příbuzný; zápis to neuvádí.",
+  "zdroj": "eBadatelna: Kněžice 06 (ID 6606), Městec Králové 13 a 30, Činěves 22",
+  "predek": 440
  }
 }

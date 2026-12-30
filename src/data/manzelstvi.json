@@ -460,7 +460,11 @@
   "id": "a440-a441",
   "otec": "a440",
   "matka": "a441",
-  "svatba": null,
+  "svatba": {
+   "text": "nejspíš před 10. 6. 1807",
+   "rok": 1807,
+   "typ": "před"
+  },
   "stav": "D",
   "nalezy": []
  },
@@ -706,6 +710,14 @@
   "nalezy": [
    "N777"
   ]
+ },
+ {
+  "id": "a882-x",
+  "otec": "a882",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
  },
  {
   "id": "a884-a885",

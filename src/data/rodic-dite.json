@@ -551,12 +551,17 @@
  },
  {
   "rodina": "a440-a441",
-  "dite": "a220",
+  "dite": "ra3kat",
   "stav": "D"
  },
  {
   "rodina": "a440-a441",
   "dite": "ra3vac",
+  "stav": "D"
+ },
+ {
+  "rodina": "a440-a441",
+  "dite": "a220",
   "stav": "D"
  },
  {
@@ -1112,6 +1117,11 @@
  {
   "rodina": "a870-a871",
   "dite": "ervac",
+  "stav": "D"
+ },
+ {
+  "rodina": "a882-x",
+  "dite": "a441",
   "stav": "D"
  },
  {
