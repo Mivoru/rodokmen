@@ -13,7 +13,7 @@ const snimek = n => p.screenshot({ path: `${S}${vw}-${n}.png` }); const text = (
 const cisla = async () => { await jdi(''); const c = await p.$$eval('.cisla b', l => l.map(x => +x.textContent)); await jdi('hledat'); return [...c, parseInt(await p.locator('main p[role=status]').innerText())]; };
 await p.goto(base + '#/'); await p.evaluate(() => document.fonts.ready); const pred = await cisla();
 await jdi('rodina'); await p.fill('#heslo', 'spatne'); await p.keyboard.press('Enter'); await p.waitForFunction(() => document.querySelector('#heslo-stav').textContent.length > 5);
-await p.fill('#heslo', process.env.RODINA_HESLO); await p.keyboard.press('Enter'); await p.waitForSelector('.rodina-graf'); await snimek('rodina');
+await p.fill('#heslo', process.env.RODINA_HESLO); await p.keyboard.press('Enter'); await p.waitForSelector('.rodina-graf'); await p.screenshot({ path: `${S}${vw}-rodina.png`, fullPage: true });
 const zive = await p.$$eval('.r-uzel a', l => l.map(a => ({ id: a.getAttribute('href').split('/').pop(), jm: a.querySelector('.r-jm').textContent }))).then(l => l.filter(x => !/^a1[2-5]$/.test(x.id)));
 const po = await cisla(); console.log(vw, 'před', pred.join(' '), '| po', po.join(' '), '| dnešních', zive.length);
 if (po[5] - pred[5] !== zive.length || po[0] + po[1] - pred[0] - pred[1] !== zive.length) err.push('nesouhlasí počty');

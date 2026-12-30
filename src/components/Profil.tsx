@@ -15,7 +15,7 @@ const male = (o: Osoba) => { const v = vek(o.narozeni, o.umrti); return v !== nu
 function medailon(o: Osoba) {
   const v: string[] = []; const d = deti(o.id).map(x => O.get(x)!); const r = rodinyOsoby(o.id).filter(x => !x.bezSvatby && partner(x, o.id)); const s = sourozenci(o.id);
   const l = linie.find(x => x.id === o.linie)!;
-  if (o.zijici) { v.push(`${o.jmeno} patří k dnešní rodině, rod ${l.nazev}.`); if (o.pozn) v.push(`${o.pozn[0].toUpperCase()}${o.pozn.slice(1)}.`); return v; }
+  if (o.zijici) { v.push(`${o.jmeno} patří k dnešní rodině, rod ${l.nazev}.`); if (o.pozn) v.push(`${o.pozn[0].toUpperCase()}${o.pozn.slice(1)}.`); if (o.popis) v.push(o.popis); return v; }
   v.push(o.predek ? `${o.jmeno} patří k přímým předkům, je to ${nazevGenerace(o.generace)} na straně rodu ${l.nazev}.` : o.prizeny ? `${o.jmeno} ${f(o, 'patřil', 'patřila')} k rodině sňatkem nebo společným dítětem.` : `${o.jmeno} ${f(o, 'patřil', 'patřila')} k vedlejší větvi rodu ${l.nazev}.`);
   if (o.omezeno) v.push('Z ohledu na žijící příbuzné uvádíme jen roky života.');
   if (o.popis) v.push(`V zápisech: ${o.popis}.`);
