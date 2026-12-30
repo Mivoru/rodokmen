@@ -3804,22 +3804,26 @@
   "generace": 9,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš před 1751 (P)",
+   "rok": 1751,
+   "typ": "před"
+  },
   "umrti": null,
   "popis": "Lhota Bradlecká 27 (1776)",
   "stav": "P",
   "prameny": "187-2 sken 59, otec při křtu Jana; platí, je-li to křest Jana (446)",
   "nalezy": [
    "N762",
-   "N776"
+   "N776",
+   "N785"
   ],
   "povolani": [],
   "mista": [
    "Lhota Bradlecká"
   ],
   "prijmeni": "Červený",
-  "rokRazeni": 1748,
-  "rokOdhad": true,
+  "rokRazeni": 1751,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -3843,7 +3847,7 @@
    "Lhota Bradlecká"
   ],
   "prijmeni": "Alžběta",
-  "rokRazeni": 1748,
+  "rokRazeni": 1751,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -4967,7 +4971,9 @@
    "N760",
    "N763",
    "N755",
-   "N768"
+   "N768",
+   "N784",
+   "N790"
   ],
   "povolani": [
    "šenkýř"
@@ -5153,7 +5159,8 @@
   "prameny": "OPRAVENO 30. 12. 2026 (dříve Kateřina), rodné příjmení neznámé; 70-19 skeny 10, 18, 26 a 60; 70-34 sken 92 (s. 7)",
   "nalezy": [
    "N744",
-   "N779"
+   "N779",
+   "N789"
   ],
   "povolani": [],
   "mista": [
@@ -5184,7 +5191,8 @@
   "prameny": "70-20 skeny 11 a 29, otec Alžběty (871); 70-20 skeny 7 a 80; 70-19 sken 104 (s. 56)",
   "nalezy": [
    "N649",
-   "N671"
+   "N671",
+   "N788"
   ],
   "povolani": [
    "sedlák"
@@ -5345,7 +5353,9 @@
   "popis": "Dymokury",
   "stav": "D",
   "prameny": "křest Městec Králové 01 sken 250; svatba Městec Králové 12 sken 6",
-  "nalezy": [],
+  "nalezy": [
+   "N781"
+  ],
   "povolani": [],
   "mista": [
    "Dymokury"
@@ -20340,6 +20350,43 @@
   "jistota": "dolozeno"
  },
  {
+  "id": "erkt0",
+  "jmeno": "Kateřina Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 9. 1. 1765 Robousy",
+   "rok": 1765,
+   "typ": "přesně",
+   "datum": "1765-01-09",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "10. 2. 1765 Robousy",
+   "rok": 1765,
+   "typ": "přesně",
+   "datum": "1765-02-10",
+   "misto": "Robousy"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N786"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1765,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
   "id": "erjos",
   "jmeno": "Josef Erban",
   "pohlavi": "M",
@@ -21829,7 +21876,9 @@
   "popis": "",
   "stav": "D",
   "prameny": "",
-  "nalezy": [],
+  "nalezy": [
+   "N782"
+  ],
   "povolani": [],
   "mista": [
    "Dymokury"
@@ -22722,6 +22771,90 @@
   "jistota": "pravdepodobne"
  },
  {
+  "id": "zd1kat",
+  "jmeno": "Kateřina Ždárská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "7. 2. 1753 Podůlší",
+   "rok": 1753,
+   "typ": "přesně",
+   "datum": "1753-02-07"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N783"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Ždárská",
+  "rokRazeni": 1753,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "zd1do1",
+  "jmeno": "Dorota Ždárská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "28. 4. 1755 Podůlší",
+   "rok": 1755,
+   "typ": "přesně",
+   "datum": "1755-04-28"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N783"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Ždárská",
+  "rokRazeni": 1755,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "zd1js1",
+  "jmeno": "Josef Ždárský",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "29. 4. 1757 Podůlší",
+   "rok": 1757,
+   "typ": "přesně",
+   "datum": "1757-04-29"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N783"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Ždárský",
+  "rokRazeni": 1757,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
   "id": "zd1do2",
   "jmeno": "Dorota Ždárská",
   "pohlavi": "F",
@@ -23105,9 +23238,9 @@
   "linie": "pribyl",
   "vetev": 27,
   "narozeni": {
-   "text": "asi 12. 5. 1765 Robousy",
+   "text": "křest 12. 5. 1765 Robousy",
    "rok": 1765,
-   "typ": "asi",
+   "typ": "přesně",
    "datum": "1765-05-12",
    "misto": "Robousy"
   },
@@ -23122,7 +23255,8 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N771"
+   "N771",
+   "N787"
   ],
   "povolani": [],
   "mista": [
@@ -23130,6 +23264,37 @@
   ],
   "prijmeni": "Křišpínová",
   "rokRazeni": 1765,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "krvac7",
+  "jmeno": "Václav Křišpín",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 25. 3. 1766 Robousy",
+   "rok": 1766,
+   "typ": "přesně",
+   "datum": "1766-03-25",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N787"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpín",
+  "rokRazeni": 1766,
   "pres": [],
   "jistota": "dolozeno"
  },
