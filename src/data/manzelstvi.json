@@ -1,0 +1,3209 @@
+[
+ {
+  "id": "x-a25",
+  "otec": null,
+  "matka": "a25",
+  "svatba": {
+   "text": "1. 5. 1911 Mlékosrby s Václavem Šandou",
+   "rok": 1911,
+   "typ": "přesně",
+   "datum": "1911-05-01",
+   "misto": "Mlékosrby"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "x-a51",
+  "otec": null,
+  "matka": "a51",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a102-a103",
+  "otec": "a102",
+  "matka": "a103",
+  "svatba": {
+   "text": "9. 2. 1858 Bělá",
+   "rok": 1858,
+   "typ": "přesně",
+   "datum": "1858-02-09",
+   "misto": "Bělá"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a204-a205",
+  "otec": "a204",
+  "matka": "a205",
+  "svatba": {
+   "text": "15. 2. 1829 Osičky 28",
+   "rok": 1829,
+   "typ": "přesně",
+   "datum": "1829-02-15",
+   "misto": "Osičky"
+  },
+  "stav": "D",
+  "nalezy": [
+   "37"
+  ]
+ },
+ {
+  "id": "x-a207",
+  "otec": null,
+  "matka": "a207",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a408-a409",
+  "otec": "a408",
+  "matka": "a409",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a410-a411",
+  "otec": "a410",
+  "matka": "a411",
+  "svatba": {
+   "text": "20. 1. 1789 Osičky",
+   "rok": 1789,
+   "typ": "přesně",
+   "datum": "1789-01-20",
+   "misto": "Osičky"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a414-a415",
+  "otec": "a414",
+  "matka": "a415",
+  "svatba": {
+   "text": "20. 11. 1798 Bělá",
+   "rok": 1798,
+   "typ": "přesně",
+   "datum": "1798-11-20",
+   "misto": "Bělá"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a820-x",
+  "otec": "a820",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a822-x",
+  "otec": "a822",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a828-a829",
+  "otec": "a828",
+  "matka": "a829",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a830-a831",
+  "otec": "a830",
+  "matka": "a831",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a26-a27",
+  "otec": "a26",
+  "matka": "a27",
+  "svatba": {
+   "text": "29. 6. 1921 (čtení ověřit)",
+   "rok": 1921,
+   "typ": "přesně",
+   "datum": "1921-06-29"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a52-a53",
+  "otec": "a52",
+  "matka": "a53",
+  "svatba": {
+   "text": "9. 2. 1897",
+   "rok": 1897,
+   "typ": "přesně",
+   "datum": "1897-02-09"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a54-a55",
+  "otec": "a54",
+  "matka": "a55",
+  "svatba": {
+   "text": "1895 Žlunice",
+   "rok": 1895,
+   "typ": "přesně",
+   "misto": "Žlunice"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a104-a105",
+  "otec": "a104",
+  "matka": "a105",
+  "svatba": {
+   "text": "6. 2. 1871 Chotělice",
+   "rok": 1871,
+   "typ": "přesně",
+   "datum": "1871-02-06",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a106-a107",
+  "otec": "a106",
+  "matka": "a107",
+  "svatba": {
+   "text": "16. 1. 1872 Chotělice",
+   "rok": 1872,
+   "typ": "přesně",
+   "datum": "1872-01-16",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a108-a109",
+  "otec": "a108",
+  "matka": "a109",
+  "svatba": {
+   "text": "asi červen 1853 (P)",
+   "rok": 1853,
+   "typ": "asi"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a110-a111",
+  "otec": "a110",
+  "matka": "a111",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a208-a209",
+  "otec": "a208",
+  "matka": "a209",
+  "svatba": {
+   "text": "23. 11. 1857 Sběř",
+   "rok": 1857,
+   "typ": "přesně",
+   "datum": "1857-11-23",
+   "misto": "Sběř"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a210-a211",
+  "otec": "a210",
+  "matka": "a211",
+  "svatba": {
+   "text": "nejspíš 26. 1. 1824 Chotělice 57 (P)",
+   "rok": 1824,
+   "typ": "asi",
+   "datum": "1824-01-26",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a212-a213",
+  "otec": "a212",
+  "matka": "a213",
+  "svatba": {
+   "text": "19. 10. 1857",
+   "rok": 1857,
+   "typ": "přesně",
+   "datum": "1857-10-19"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a214-a215",
+  "otec": "a214",
+  "matka": "a215",
+  "svatba": {
+   "text": "1. 4. 1845 Smidary",
+   "rok": 1845,
+   "typ": "přesně",
+   "datum": "1845-04-01",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a216-a217",
+  "otec": "a216",
+  "matka": "a217",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a218-a219",
+  "otec": "a218",
+  "matka": "a219",
+  "svatba": {
+   "text": "30. 7. 1816 Dvořiště 1",
+   "rok": 1816,
+   "typ": "přesně",
+   "datum": "1816-07-30",
+   "misto": "Dvořiště"
+  },
+  "stav": "D",
+  "nalezy": [
+   "78"
+  ]
+ },
+ {
+  "id": "a220-a221",
+  "otec": "a220",
+  "matka": "a221",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "x-a223",
+  "otec": null,
+  "matka": "a223",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a416-a417",
+  "otec": "a416",
+  "matka": "a417",
+  "svatba": {
+   "text": "3. 11. 1793 Hradišťko",
+   "rok": 1793,
+   "typ": "přesně",
+   "datum": "1793-11-03",
+   "misto": "Hradišťko"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a418-a419",
+  "otec": "a418",
+  "matka": "a419",
+  "svatba": {
+   "text": "31. 10. 1805 Stříbrnice",
+   "rok": 1805,
+   "typ": "přesně",
+   "datum": "1805-10-31",
+   "misto": "Stříbrnice"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a420-a421",
+  "otec": "a420",
+  "matka": "a421",
+  "svatba": {
+   "text": "18. 1. 1783 Smidary",
+   "rok": 1783,
+   "typ": "přesně",
+   "datum": "1783-01-18",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a422-a423",
+  "otec": "a422",
+  "matka": "a423",
+  "svatba": {
+   "text": "2. 7. 1800 Velké Hlušice 44",
+   "rok": 1800,
+   "typ": "přesně",
+   "datum": "1800-07-02",
+   "misto": "Velké Hlušice 44"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a424-a425",
+  "otec": "a424",
+  "matka": "a425",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a426-a427",
+  "otec": "a426",
+  "matka": "a427",
+  "svatba": {
+   "text": "25. 1. 1829 Smidary",
+   "rok": 1829,
+   "typ": "přesně",
+   "datum": "1829-01-25",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a428-a429",
+  "otec": "a428",
+  "matka": "a429",
+  "svatba": {
+   "text": "2. 6. 1795 Osek 32",
+   "rok": 1795,
+   "typ": "přesně",
+   "datum": "1795-06-02",
+   "misto": "Osek 32"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a430-a431",
+  "otec": "a430",
+  "matka": "a431",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a434-a435",
+  "otec": "a434",
+  "matka": "a435",
+  "svatba": {
+   "text": "20. 4. 1803 Robousy 27",
+   "rok": 1803,
+   "typ": "přesně",
+   "datum": "1803-04-20",
+   "misto": "Robousy"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a436-x",
+  "otec": "a436",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a438-a439",
+  "otec": "a438",
+  "matka": "a439",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a440-a441",
+  "otec": "a440",
+  "matka": "a441",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a442-a443",
+  "otec": "a442",
+  "matka": "a443",
+  "svatba": {
+   "text": "9. 2. 1803 Dymokury",
+   "rok": 1803,
+   "typ": "přesně",
+   "datum": "1803-02-09",
+   "misto": "Dymokury"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a446-a447",
+  "otec": "a446",
+  "matka": "a447",
+  "svatba": {
+   "text": "nejspíš 12. 2. 1811 Nemyčeves 74",
+   "rok": 1811,
+   "typ": "asi",
+   "datum": "1811-02-12",
+   "misto": "Nemyčeves"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a836-a837",
+  "otec": "a836",
+  "matka": "a837",
+  "svatba": {
+   "text": "30. 1. 1763 Hradišťko",
+   "rok": 1763,
+   "typ": "přesně",
+   "datum": "1763-01-30",
+   "misto": "Hradišťko"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a834-a835",
+  "otec": "a834",
+  "matka": "a835",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a838-a839",
+  "otec": "a838",
+  "matka": "a839",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a840-a841",
+  "otec": "a840",
+  "matka": "a841",
+  "svatba": {
+   "text": "27. 2. 1753 Smidary",
+   "rok": 1753,
+   "typ": "přesně",
+   "datum": "1753-02-27",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a842-a843",
+  "otec": "a842",
+  "matka": "a843",
+  "svatba": {
+   "text": "31. 1. 1753 Smidary",
+   "rok": 1753,
+   "typ": "přesně",
+   "datum": "1753-01-31",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a844-a845",
+  "otec": "a844",
+  "matka": "a845",
+  "svatba": {
+   "text": "nejpozději začátkem 1762",
+   "rok": 1762,
+   "typ": "přesně"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a846-a847",
+  "otec": "a846",
+  "matka": "a847",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a852-a853",
+  "otec": "a852",
+  "matka": "a853",
+  "svatba": {
+   "text": "3. 2. 1796 Chotělice 13",
+   "rok": 1796,
+   "typ": "přesně",
+   "datum": "1796-02-03",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "229"
+  ]
+ },
+ {
+  "id": "a854-a855",
+  "otec": "a854",
+  "matka": "a855",
+  "svatba": {
+   "text": "před 27. 1. 1802",
+   "rok": 1802,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a856-a857",
+  "otec": "a856",
+  "matka": "a857",
+  "svatba": {
+   "text": "5. 5. 1766 Smidary",
+   "rok": 1766,
+   "typ": "přesně",
+   "datum": "1766-05-05",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a858-a859",
+  "otec": "a858",
+  "matka": "a859",
+  "svatba": {
+   "text": "22. 8. 1775",
+   "rok": 1775,
+   "typ": "přesně",
+   "datum": "1775-08-22"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a860-a861",
+  "otec": "a860",
+  "matka": "a861",
+  "svatba": {
+   "text": "27. 5. 1776 Smidary",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-05-27",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a868-a869",
+  "otec": "a868",
+  "matka": "a869",
+  "svatba": {
+   "text": "před 1775",
+   "rok": 1775,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a870-a871",
+  "otec": "a870",
+  "matka": "a871",
+  "svatba": {
+   "text": "před květnem 1773",
+   "rok": 1773,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a884-a885",
+  "otec": "a884",
+  "matka": "a885",
+  "svatba": {
+   "text": "před dubnem 1771",
+   "rok": 1771,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a886-a887",
+  "otec": "a886",
+  "matka": "a887",
+  "svatba": {
+   "text": "19. 1. 1773 Dymokury",
+   "rok": 1773,
+   "typ": "přesně",
+   "datum": "1773-01-19",
+   "misto": "Dymokury"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a894-a895",
+  "otec": "a894",
+  "matka": "a895",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1672-x",
+  "otec": "a1672",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1674-x",
+  "otec": "a1674",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1676-a1677",
+  "otec": "a1676",
+  "matka": "a1677",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1678-a1679",
+  "otec": "a1678",
+  "matka": "a1679",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1680-a1681",
+  "otec": "a1680",
+  "matka": "a1681",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1682-a1683",
+  "otec": "a1682",
+  "matka": "a1683",
+  "svatba": {
+   "text": "20. 2. 1718 Smidary",
+   "rok": 1718,
+   "typ": "přesně",
+   "datum": "1718-02-20",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1684-a1685",
+  "otec": "a1684",
+  "matka": "a1685",
+  "svatba": {
+   "text": "nejspíš před květnem 1720",
+   "rok": 1720,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1686-a1687",
+  "otec": "a1686",
+  "matka": "a1687",
+  "svatba": {
+   "text": "nejspíš před listopadem 1734",
+   "rok": 1734,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1692-a1693",
+  "otec": "a1692",
+  "matka": "a1693",
+  "svatba": {
+   "text": "18. 10. 1744 Hlušice",
+   "rok": 1744,
+   "typ": "přesně",
+   "datum": "1744-10-18",
+   "misto": "Hlušice"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1706-a1707",
+  "otec": "a1706",
+  "matka": "a1707",
+  "svatba": {
+   "text": "21. 2. 1775 Smidary",
+   "rok": 1775,
+   "typ": "přesně",
+   "datum": "1775-02-21",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1708-a1709",
+  "otec": "a1708",
+  "matka": "a1709",
+  "svatba": {
+   "text": "29. 1. 1771 Smidary",
+   "rok": 1771,
+   "typ": "přesně",
+   "datum": "1771-01-29",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1710-x",
+  "otec": "a1710",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1712-a1713",
+  "otec": "a1712",
+  "matka": "a1713",
+  "svatba": {
+   "text": "28. 6. 1733 Smidary",
+   "rok": 1733,
+   "typ": "přesně",
+   "datum": "1733-06-28",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1714-a1715",
+  "otec": "a1714",
+  "matka": "a1715",
+  "svatba": {
+   "text": "nejspíš před říjnem 1758",
+   "rok": 1758,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1716-a1717",
+  "otec": "a1716",
+  "matka": "a1717",
+  "svatba": {
+   "text": "před prosincem 1752",
+   "rok": 1752,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1718-a1719",
+  "otec": "a1718",
+  "matka": "a1719",
+  "svatba": {
+   "text": "7. 5. 1743 Chroustov",
+   "rok": 1743,
+   "typ": "přesně",
+   "datum": "1743-05-07",
+   "misto": "Chroustov"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1720-x",
+  "otec": "a1720",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1722-a1723",
+  "otec": "a1722",
+  "matka": "a1723",
+  "svatba": {
+   "text": "nejspíš 23. 1. 1752 Starý Bydžov (P)",
+   "rok": 1752,
+   "typ": "asi",
+   "datum": "1752-01-23",
+   "misto": "Starý Bydžov"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1738-x",
+  "otec": "a1738",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1742-x",
+  "otec": "a1742",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1768-a1769",
+  "otec": "a1768",
+  "matka": "a1769",
+  "svatba": {
+   "text": "26. 8. 1732 Velké Kozojedy",
+   "rok": 1732,
+   "typ": "přesně",
+   "datum": "1732-08-26",
+   "misto": "Velké Kozojedy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "311"
+  ]
+ },
+ {
+  "id": "a1772-a1773",
+  "otec": "a1772",
+  "matka": "a1773",
+  "svatba": {
+   "text": "10. 11. 1743 Dymokury",
+   "rok": 1743,
+   "typ": "přesně",
+   "datum": "1743-11-10",
+   "misto": "Dymokury"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1774-a1775",
+  "otec": "a1774",
+  "matka": "a1775",
+  "svatba": {
+   "text": "před listopadem 1753",
+   "rok": 1753,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3364-a3365",
+  "otec": "a3364",
+  "matka": "a3365",
+  "svatba": {
+   "text": "3. 6. 1685 Červeněves",
+   "rok": 1685,
+   "typ": "přesně",
+   "datum": "1685-06-03",
+   "misto": "Červeněves"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a3366-a3367",
+  "otec": "a3366",
+  "matka": "a3367",
+  "svatba": {
+   "text": "27. 1. 1697 Starý Bydžov",
+   "rok": 1697,
+   "typ": "přesně",
+   "datum": "1697-01-27",
+   "misto": "Starý Bydžov"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a3384-x",
+  "otec": "a3384",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3386-a3387",
+  "otec": "a3386",
+  "matka": "a3387",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3412-x",
+  "otec": "a3412",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3414-x",
+  "otec": "a3414",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3416-x",
+  "otec": "a3416",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3418-a3419",
+  "otec": "a3418",
+  "matka": "a3419",
+  "svatba": {
+   "text": "nejspíš 13. 6. 1728",
+   "rok": 1728,
+   "typ": "asi",
+   "datum": "1728-06-13"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a3424-a3425",
+  "otec": "a3424",
+  "matka": "a3425",
+  "svatba": {
+   "text": "15. 6. 1698 Petrovice",
+   "rok": 1698,
+   "typ": "přesně",
+   "datum": "1698-06-15",
+   "misto": "Petrovice"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3426-a3427",
+  "otec": "a3426",
+  "matka": "a3427",
+  "svatba": {
+   "text": "nejspíš před prosincem 1707",
+   "rok": 1707,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3438-a3439",
+  "otec": "a3438",
+  "matka": "a3439",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3544-a3545",
+  "otec": "a3544",
+  "matka": "a3545",
+  "svatba": {
+   "text": "před říjnem 1716",
+   "rok": 1716,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3546-a3547",
+  "otec": "a3546",
+  "matka": "a3547",
+  "svatba": {
+   "text": "před prosincem 1718",
+   "rok": 1718,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a6732-x",
+  "otec": "a6732",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a6734-a6735",
+  "otec": "a6734",
+  "matka": "a6735",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a6836-a6837",
+  "otec": "a6836",
+  "matka": "a6837",
+  "svatba": {
+   "text": "9. 10. 1689 Smidary",
+   "rok": 1689,
+   "typ": "přesně",
+   "datum": "1689-10-09",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a6838-a6839",
+  "otec": "a6838",
+  "matka": "a6839",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a6848-a6849",
+  "otec": "a6848",
+  "matka": "a6849",
+  "svatba": {
+   "text": "nejspíš 15. 9. 1669",
+   "rok": 1669,
+   "typ": "asi",
+   "datum": "1669-09-15"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a6850-a6851",
+  "otec": "a6850",
+  "matka": "a6851",
+  "svatba": {
+   "text": "nejspíš 15. 1. 1673 Petrovice",
+   "rok": 1673,
+   "typ": "asi",
+   "datum": "1673-01-15",
+   "misto": "Petrovice"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a13672-a13673",
+  "otec": "a13672",
+  "matka": "a13673",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a13674-x",
+  "otec": "a13674",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a13696-x",
+  "otec": "a13696",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a13698-x",
+  "otec": "a13698",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a28-a29",
+  "otec": "a28",
+  "matka": "a29",
+  "svatba": {
+   "text": "2. 9. 1907 Mešno",
+   "rok": 1907,
+   "typ": "přesně",
+   "datum": "1907-09-02",
+   "misto": "Mešno"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a56-a57",
+  "otec": "a56",
+  "matka": "a57",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a58-a59",
+  "otec": "a58",
+  "matka": "a59",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a112-a113",
+  "otec": "a112",
+  "matka": "a113",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a114-a115",
+  "otec": "a114",
+  "matka": "a115",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a224-a225",
+  "otec": "a224",
+  "matka": "a225",
+  "svatba": {
+   "text": "mezi 26. 8. 1801 a 20. 12. 1807",
+   "rok": 1801,
+   "typ": "mezi"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a226-a227",
+  "otec": "a226",
+  "matka": "a227",
+  "svatba": {
+   "text": "11. 1. 1803 Veselá",
+   "rok": 1803,
+   "typ": "přesně",
+   "datum": "1803-01-11",
+   "misto": "Veselá"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a448-a449",
+  "otec": "a448",
+  "matka": "a449",
+  "svatba": {
+   "text": "před 1757",
+   "rok": 1757,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a450-a451",
+  "otec": "a450",
+  "matka": "a451",
+  "svatba": {
+   "text": "nejspíš 3. 2. 1782 (P)",
+   "rok": 1782,
+   "typ": "asi",
+   "datum": "1782-02-03"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a452-a453",
+  "otec": "a452",
+  "matka": "a453",
+  "svatba": {
+   "text": "nejspíš 23. 11. 1749 Veselá",
+   "rok": 1749,
+   "typ": "asi",
+   "datum": "1749-11-23",
+   "misto": "Veselá"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a454-a455",
+  "otec": "a454",
+  "matka": "a455",
+  "svatba": {
+   "text": "asi 28. 6. 1767 Rokycany",
+   "rok": 1767,
+   "typ": "asi",
+   "datum": "1767-06-28",
+   "misto": "Rokycany"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a900-x",
+  "otec": "a900",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a902-a903",
+  "otec": "a902",
+  "matka": "a903",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a904-x",
+  "otec": "a904",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a906-x",
+  "otec": "a906",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a908-x",
+  "otec": "a908",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a910-a911",
+  "otec": "a910",
+  "matka": "a911",
+  "svatba": {
+   "text": "27. 10. 1743 Rokycany",
+   "rok": 1743,
+   "typ": "přesně",
+   "datum": "1743-10-27",
+   "misto": "Rokycany"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a30-a31",
+  "otec": "a30",
+  "matka": "a31",
+  "svatba": {
+   "text": "10. 12. 1922 Liběchov",
+   "rok": 1922,
+   "typ": "přesně",
+   "datum": "1922-12-10",
+   "misto": "Liběchov"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a60-a61",
+  "otec": "a60",
+  "matka": "a61",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a62-a63",
+  "otec": "a62",
+  "matka": "a63",
+  "svatba": {
+   "text": "31. 1. 1888",
+   "rok": 1888,
+   "typ": "přesně",
+   "datum": "1888-01-31"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a120-a121",
+  "otec": "a120",
+  "matka": "a121",
+  "svatba": {
+   "text": "24. 1. 1837",
+   "rok": 1837,
+   "typ": "přesně",
+   "datum": "1837-01-24"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a122-a123",
+  "otec": "a122",
+  "matka": "a123",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a124-a125",
+  "otec": "a124",
+  "matka": "a125",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a126-a127",
+  "otec": "a126",
+  "matka": "a127",
+  "svatba": {
+   "text": "10. 2. 1863",
+   "rok": 1863,
+   "typ": "přesně",
+   "datum": "1863-02-10"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a240-a241",
+  "otec": "a240",
+  "matka": "a241",
+  "svatba": {
+   "text": "21. 4. 1812",
+   "rok": 1812,
+   "typ": "přesně",
+   "datum": "1812-04-21"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a242-a243",
+  "otec": "a242",
+  "matka": "a243",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a248-a249",
+  "otec": "a248",
+  "matka": "a249",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a250-a251",
+  "otec": "a250",
+  "matka": "a251",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a252-x",
+  "otec": "a252",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a254-a255",
+  "otec": "a254",
+  "matka": "a255",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a480-a481",
+  "otec": "a480",
+  "matka": "a481",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a482-a483",
+  "otec": "a482",
+  "matka": "a483",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a484-a485",
+  "otec": "a484",
+  "matka": "a485",
+  "svatba": {
+   "text": "16. 11. 1783",
+   "rok": 1783,
+   "typ": "přesně",
+   "datum": "1783-11-16"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a486-a487",
+  "otec": "a486",
+  "matka": "a487",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a960-a961",
+  "otec": "a960",
+  "matka": "a961",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a964-a965",
+  "otec": "a964",
+  "matka": "a965",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a968-a969",
+  "otec": "a968",
+  "matka": "a969",
+  "svatba": {
+   "text": "2.: 10. 2. 1756 Alžběta Wurpsová",
+   "rok": 1756,
+   "typ": "přesně",
+   "datum": "1756-02-10"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a970-a971",
+  "otec": "a970",
+  "matka": "a971",
+  "svatba": {
+   "text": "16. 2. 1744",
+   "rok": 1744,
+   "typ": "přesně",
+   "datum": "1744-02-16"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a12-a13",
+  "otec": "a12",
+  "matka": "a13",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "soukrome": true
+ },
+ {
+  "id": "a14-a15",
+  "otec": "a14",
+  "matka": "a15",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "soukrome": true
+ },
+ {
+  "id": "a25_1-a25",
+  "otec": "a25_1",
+  "matka": "a25",
+  "svatba": {
+   "text": "1. 5. 1911 Mlékosrby",
+   "rok": 1911,
+   "typ": "přesně",
+   "datum": "1911-05-01",
+   "misto": "Mlékosrby"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "x-a205",
+  "otec": null,
+  "matka": "a205",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a408-a408_1",
+  "otec": "a408",
+  "matka": "a408_1",
+  "svatba": {
+   "text": "26. 11. 1811 Staré Ždánice 4",
+   "rok": 1811,
+   "typ": "přesně",
+   "datum": "1811-11-26",
+   "misto": "Staré Ždánice 4"
+  },
+  "stav": "D",
+  "nalezy": [
+   "94",
+   "95"
+  ]
+ },
+ {
+  "id": "skkat_1-skkat",
+  "otec": "skkat_1",
+  "matka": "skkat",
+  "svatba": {
+   "text": "15. 9. 1789 Osičky 21",
+   "rok": 1789,
+   "typ": "přesně",
+   "datum": "1789-09-15",
+   "misto": "Osičky"
+  },
+  "stav": "P",
+  "nalezy": [
+   "96"
+  ]
+ },
+ {
+  "id": "kjak-kjak_1",
+  "otec": "kjak",
+  "matka": "kjak_1",
+  "svatba": {
+   "text": "25. 4. 1790 Žeretice 10",
+   "rok": 1790,
+   "typ": "přesně",
+   "datum": "1790-04-25",
+   "misto": "Žeretice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "208"
+  ]
+ },
+ {
+  "id": "pran_1-pran",
+  "otec": "pran_1",
+  "matka": "pran",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "13"
+  ]
+ },
+ {
+  "id": "buva-buva_1",
+  "otec": "buva",
+  "matka": "buva_1",
+  "svatba": {
+   "text": "27. 1. 1874 Chotělice 14",
+   "rok": 1874,
+   "typ": "přesně",
+   "datum": "1874-01-27",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "12"
+  ]
+ },
+ {
+  "id": "x-p4an",
+  "otec": null,
+  "matka": "p4an",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "p5dor_1-p5dor",
+  "otec": "p5dor_1",
+  "matka": "p5dor",
+  "svatba": {
+   "text": "3. 2. 1850 Chotělice 37",
+   "rok": 1850,
+   "typ": "přesně",
+   "datum": "1850-02-03",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "46"
+  ]
+ },
+ {
+  "id": "x-p5dor",
+  "otec": null,
+  "matka": "p5dor",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "p4jan-p4jan_1",
+  "otec": "p4jan",
+  "matka": "p4jan_1",
+  "svatba": {
+   "text": "12. 1. 1824 Chotělice 37",
+   "rok": 1824,
+   "typ": "přesně",
+   "datum": "1824-01-12",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "41"
+  ]
+ },
+ {
+  "id": "pjbar_1-pjbar",
+  "otec": "pjbar_1",
+  "matka": "pjbar",
+  "svatba": {
+   "text": "11. 1. 1842 Chotělice",
+   "rok": 1842,
+   "typ": "přesně",
+   "datum": "1842-01-11",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "42"
+  ]
+ },
+ {
+  "id": "kaann_1-kaann",
+  "otec": "kaann_1",
+  "matka": "kaann",
+  "svatba": {
+   "text": "16. 11. 1869 Chotělice 36",
+   "rok": 1869,
+   "typ": "přesně",
+   "datum": "1869-11-16",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "55"
+  ]
+ },
+ {
+  "id": "kamar_1-kamar",
+  "otec": "kamar_1",
+  "matka": "kamar",
+  "svatba": {
+   "text": "20. 1. 1874 Chotělice 36",
+   "rok": 1874,
+   "typ": "přesně",
+   "datum": "1874-01-20",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "56"
+  ]
+ },
+ {
+  "id": "pjan2_1-pjan2",
+  "otec": "pjan2_1",
+  "matka": "pjan2",
+  "svatba": {
+   "text": "26. 6. 1849 Chotělice",
+   "rok": 1849,
+   "typ": "přesně",
+   "datum": "1849-06-26",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "45"
+  ]
+ },
+ {
+  "id": "duann_1-duann",
+  "otec": "duann_1",
+  "matka": "duann",
+  "svatba": {
+   "text": "18. 5. 1875 Chotělice 57",
+   "rok": 1875,
+   "typ": "přesně",
+   "datum": "1875-05-18",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "57"
+  ]
+ },
+ {
+  "id": "p4fr-p4fr_1",
+  "otec": "p4fr",
+  "matka": "p4fr_1",
+  "svatba": {
+   "text": "23. 11. 1828 Chotělice 26",
+   "rok": 1828,
+   "typ": "přesně",
+   "datum": "1828-11-23",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "39"
+  ]
+ },
+ {
+  "id": "a420-a420_1",
+  "otec": "a420",
+  "matka": "a420_1",
+  "svatba": {
+   "text": "9. 5. 1815 Chotělice 57",
+   "rok": 1815,
+   "typ": "přesně",
+   "datum": "1815-05-09",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "108",
+   "109"
+  ]
+ },
+ {
+  "id": "a840-a840_1",
+  "otec": "a840",
+  "matka": "a840_1",
+  "svatba": {
+   "text": "17. 11. 1772 Smidary",
+   "rok": 1772,
+   "typ": "přesně",
+   "datum": "1772-11-17",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "211"
+  ]
+ },
+ {
+  "id": "sedor_1-sedor",
+  "otec": "sedor_1",
+  "matka": "sedor",
+  "svatba": {
+   "text": "20. 10. 1737 Smidary",
+   "rok": 1737,
+   "typ": "přesně",
+   "datum": "1737-10-20",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "214"
+  ]
+ },
+ {
+  "id": "seann_1-seann",
+  "otec": "seann_1",
+  "matka": "seann",
+  "svatba": {
+   "text": "4. 6. 1741 Smidary",
+   "rok": 1741,
+   "typ": "přesně",
+   "datum": "1741-06-04",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "215"
+  ]
+ },
+ {
+  "id": "sejan-sejan_1",
+  "otec": "sejan",
+  "matka": "sejan_1",
+  "svatba": {
+   "text": "7. 11. 1762 Smidary",
+   "rok": 1762,
+   "typ": "přesně",
+   "datum": "1762-11-07",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "216"
+  ]
+ },
+ {
+  "id": "s3tob-s3tob_1",
+  "otec": "s3tob",
+  "matka": "s3tob_1",
+  "svatba": {
+   "text": "22. 11. 1722 Smidary",
+   "rok": 1722,
+   "typ": "přesně",
+   "datum": "1722-11-22",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "286"
+  ]
+ },
+ {
+  "id": "s3jan-s3jan_1",
+  "otec": "s3jan",
+  "matka": "s3jan_1",
+  "svatba": {
+   "text": "11. 11. 1721 Smidary",
+   "rok": 1721,
+   "typ": "přesně",
+   "datum": "1721-11-11",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "287"
+  ]
+ },
+ {
+  "id": "s3ro2_1-s3ro2",
+  "otec": "s3ro2_1",
+  "matka": "s3ro2",
+  "svatba": {
+   "text": "21. 5. 1732",
+   "rok": 1732,
+   "typ": "přesně",
+   "datum": "1732-05-21"
+  },
+  "stav": "P",
+  "nalezy": [
+   "287"
+  ]
+ },
+ {
+  "id": "h2fil-h2fil_1",
+  "otec": "h2fil",
+  "matka": "h2fil_1",
+  "svatba": {
+   "text": "28. 1. 1755 Smidary",
+   "rok": 1755,
+   "typ": "přesně",
+   "datum": "1755-01-28",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "219"
+  ]
+ },
+ {
+  "id": "a1684-a1684_1",
+  "otec": "a1684",
+  "matka": "a1684_1",
+  "svatba": {
+   "text": "25. 9. 1732",
+   "rok": 1732,
+   "typ": "přesně",
+   "datum": "1732-09-25"
+  },
+  "stav": "D",
+  "nalezy": [
+   "222"
+  ]
+ },
+ {
+  "id": "a1684-x",
+  "otec": "a1684",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "h2bar_1-h2bar",
+  "otec": "h2bar_1",
+  "matka": "h2bar",
+  "svatba": {
+   "text": "25. 8. 1744 Smidary",
+   "rok": 1744,
+   "typ": "přesně",
+   "datum": "1744-08-25",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "218"
+  ]
+ },
+ {
+  "id": "kojan-kojan_1",
+  "otec": "kojan",
+  "matka": "kojan_1",
+  "svatba": {
+   "text": "30. 1. 1844 Chotělice 18",
+   "rok": 1844,
+   "typ": "přesně",
+   "datum": "1844-01-30",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "60"
+  ]
+ },
+ {
+  "id": "kojos-kojos_1",
+  "otec": "kojos",
+  "matka": "kojos_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "59"
+  ]
+ },
+ {
+  "id": "k8bar_1-k8bar",
+  "otec": "k8bar_1",
+  "matka": "k8bar",
+  "svatba": {
+   "text": "10. 11. 1801",
+   "rok": 1801,
+   "typ": "přesně",
+   "datum": "1801-11-10"
+  },
+  "stav": "P",
+  "nalezy": [
+   "121",
+   "125"
+  ]
+ },
+ {
+  "id": "hlan_1-hlan",
+  "otec": "hlan_1",
+  "matka": "hlan",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [
+   "125"
+  ]
+ },
+ {
+  "id": "k8an2_1-k8an2",
+  "otec": "k8an2_1",
+  "matka": "k8an2",
+  "svatba": {
+   "text": "30. 3. 1818 Chotělice 24",
+   "rok": 1818,
+   "typ": "přesně",
+   "datum": "1818-03-30",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "122"
+  ]
+ },
+ {
+  "id": "a845_1-a845",
+  "otec": "a845_1",
+  "matka": "a845",
+  "svatba": {
+   "text": "17. 10. 1780 Chotělice 30",
+   "rok": 1780,
+   "typ": "přesně",
+   "datum": "1780-10-17",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "223",
+   "225"
+  ]
+ },
+ {
+  "id": "x-v8ann",
+  "otec": null,
+  "matka": "v8ann",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "v8ann_1-v8ann",
+  "otec": "v8ann_1",
+  "matka": "v8ann",
+  "svatba": {
+   "text": "15. 5. 1832 Chotělice",
+   "rok": 1832,
+   "typ": "přesně",
+   "datum": "1832-05-15",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "130"
+  ]
+ },
+ {
+  "id": "v8bar_1-v8bar",
+  "otec": "v8bar_1",
+  "matka": "v8bar",
+  "svatba": {
+   "text": "9. 5. 1837",
+   "rok": 1837,
+   "typ": "přesně",
+   "datum": "1837-05-09"
+  },
+  "stav": "D",
+  "nalezy": [
+   "128"
+  ]
+ },
+ {
+  "id": "v8dor_1-v8dor",
+  "otec": "v8dor_1",
+  "matka": "v8dor",
+  "svatba": {
+   "text": "26. 1. 1836 Chotělice 8",
+   "rok": 1836,
+   "typ": "přesně",
+   "datum": "1836-01-26",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "131"
+  ]
+ },
+ {
+  "id": "zean_1-zean",
+  "otec": "zean_1",
+  "matka": "zean",
+  "svatba": {
+   "text": "5. 10. 1858",
+   "rok": 1858,
+   "typ": "přesně",
+   "datum": "1858-10-05"
+  },
+  "stav": "D",
+  "nalezy": [
+   "139"
+  ]
+ },
+ {
+  "id": "v8jos-v8jos_1",
+  "otec": "v8jos",
+  "matka": "v8jos_1",
+  "svatba": {
+   "text": "16. 2. 1840 Chotělice 8",
+   "rok": 1840,
+   "typ": "přesně",
+   "datum": "1840-02-16",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "132"
+  ]
+ },
+ {
+  "id": "vjfra_1-vjfra",
+  "otec": "vjfra_1",
+  "matka": "vjfra",
+  "svatba": {
+   "text": "25. 1. 1869 Chotělice 8",
+   "rok": 1869,
+   "typ": "přesně",
+   "datum": "1869-01-25",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "142"
+  ]
+ },
+ {
+  "id": "vjfrt-vjfrt_1",
+  "otec": "vjfrt",
+  "matka": "vjfrt_1",
+  "svatba": {
+   "text": "25. 1. 1870 Smidary",
+   "rok": 1870,
+   "typ": "přesně",
+   "datum": "1870-01-25",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "134"
+  ]
+ },
+ {
+  "id": "vjann_1-vjann",
+  "otec": "vjann_1",
+  "matka": "vjann",
+  "svatba": {
+   "text": "3. 8. 1875 Chotělice 8",
+   "rok": 1875,
+   "typ": "přesně",
+   "datum": "1875-08-03",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "143"
+  ]
+ },
+ {
+  "id": "vjbar_1-vjbar",
+  "otec": "vjbar_1",
+  "matka": "vjbar",
+  "svatba": {
+   "text": "21. 1. 1879 Chotělice 8",
+   "rok": 1879,
+   "typ": "přesně",
+   "datum": "1879-01-21",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "144"
+  ]
+ },
+ {
+  "id": "w1fra_1-w1fra",
+  "otec": "w1fra_1",
+  "matka": "w1fra",
+  "svatba": {
+   "text": "nejspíš srpen 1867",
+   "rok": 1867,
+   "typ": "asi"
+  },
+  "stav": "D",
+  "nalezy": [
+   "65"
+  ]
+ },
+ {
+  "id": "w1fra_2-w1fra",
+  "otec": "w1fra_2",
+  "matka": "w1fra",
+  "svatba": {
+   "text": "9. 5. 1871 Chotělice 47",
+   "rok": 1871,
+   "typ": "přesně",
+   "datum": "1871-05-09",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "65"
+  ]
+ },
+ {
+  "id": "w1ant_1-w1ant",
+  "otec": "w1ant_1",
+  "matka": "w1ant",
+  "svatba": {
+   "text": "29. 10. 1872 Chotělice 56",
+   "rok": 1872,
+   "typ": "přesně",
+   "datum": "1872-10-29",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "66"
+  ]
+ },
+ {
+  "id": "w1ant_1-w1kat",
+  "otec": "w1ant_1",
+  "matka": "w1kat",
+  "svatba": {
+   "text": "27. 11. 1875 Chotělice 56",
+   "rok": 1875,
+   "typ": "přesně",
+   "datum": "1875-11-27",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "67"
+  ]
+ },
+ {
+  "id": "u1bar_1-u1bar",
+  "otec": "u1bar_1",
+  "matka": "u1bar",
+  "svatba": {
+   "text": "30. 10. 1826 Chotělice 56",
+   "rok": 1826,
+   "typ": "přesně",
+   "datum": "1826-10-30",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "147"
+  ]
+ },
+ {
+  "id": "a854-a854_1",
+  "otec": "a854",
+  "matka": "a854_1",
+  "svatba": {
+   "text": "16. 7. 1812",
+   "rok": 1812,
+   "typ": "přesně",
+   "datum": "1812-07-16"
+  },
+  "stav": "D",
+  "nalezy": [
+   "233",
+   "148"
+  ]
+ },
+ {
+  "id": "a854-a854_2",
+  "otec": "a854",
+  "matka": "a854_2",
+  "svatba": {
+   "text": "2. 2. 1824 Chotělice 56",
+   "rok": 1824,
+   "typ": "přesně",
+   "datum": "1824-02-02",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "237"
+  ]
+ },
+ {
+  "id": "a1708-a1708_1",
+  "otec": "a1708",
+  "matka": "a1708_1",
+  "svatba": {
+   "text": "25. 1. 1746 Smidary",
+   "rok": 1746,
+   "typ": "přesně",
+   "datum": "1746-01-25",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "239"
+  ]
+ },
+ {
+  "id": "a1708-x",
+  "otec": "a1708",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "u4mar_1-u4mar",
+  "otec": "u4mar_1",
+  "matka": "u4mar",
+  "svatba": {
+   "text": "16. 9. 1777",
+   "rok": 1777,
+   "typ": "přesně",
+   "datum": "1777-09-16"
+  },
+  "stav": "P",
+  "nalezy": [
+   "240"
+  ]
+ },
+ {
+  "id": "u4kat_1-u4kat",
+  "otec": "u4kat_1",
+  "matka": "u4kat",
+  "svatba": {
+   "text": "11. 2. 1765 Smidary",
+   "rok": 1765,
+   "typ": "přesně",
+   "datum": "1765-02-11",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "240",
+   "241"
+  ]
+ },
+ {
+  "id": "u4jan-u4jan_1",
+  "otec": "u4jan",
+  "matka": "u4jan_1",
+  "svatba": {
+   "text": "16. 6. 1789 Smidary",
+   "rok": 1789,
+   "typ": "přesně",
+   "datum": "1789-06-16",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "242"
+  ]
+ },
+ {
+  "id": "a6836-s3ann",
+  "otec": "a6836",
+  "matka": "s3ann",
+  "svatba": {
+   "text": "asi červen 1716",
+   "rok": 1716,
+   "typ": "asi"
+  },
+  "stav": "P",
+  "nalezy": [
+   "323"
+  ]
+ },
+ {
+  "id": "k3alz_1-k3alz",
+  "otec": "k3alz_1",
+  "matka": "k3alz",
+  "svatba": {
+   "text": "15. 5. 1735",
+   "rok": 1735,
+   "typ": "přesně",
+   "datum": "1735-05-15"
+  },
+  "stav": "P",
+  "nalezy": [
+   "317"
+  ]
+ },
+ {
+  "id": "a6838-a6838_1",
+  "otec": "a6838",
+  "matka": "a6838_1",
+  "svatba": {
+   "text": "17. 7. 1689 Petrovice",
+   "rok": 1689,
+   "typ": "přesně",
+   "datum": "1689-07-17",
+   "misto": "Petrovice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "324",
+   "325",
+   "326"
+  ]
+ },
+ {
+  "id": "k3jir-k3jir_1",
+  "otec": "k3jir",
+  "matka": "k3jir_1",
+  "svatba": {
+   "text": "29. 5. 1718 Chotělice",
+   "rok": 1718,
+   "typ": "přesně",
+   "datum": "1718-05-29",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "324"
+  ]
+ },
+ {
+  "id": "a3366-a3366_1",
+  "otec": "a3366",
+  "matka": "a3366_1",
+  "svatba": {
+   "text": "nejspíš 7. 2. 1679",
+   "rok": 1679,
+   "typ": "asi",
+   "datum": "1679-02-07"
+  },
+  "stav": "P",
+  "nalezy": [
+   "312",
+   "313"
+  ]
+ },
+ {
+  "id": "ro1jir-ro1jir_1",
+  "otec": "ro1jir",
+  "matka": "ro1jir_1",
+  "svatba": {
+   "text": "5. 10. 1698",
+   "rok": 1698,
+   "typ": "přesně",
+   "datum": "1698-10-05"
+  },
+  "stav": "P",
+  "nalezy": [
+   "314"
+  ]
+ },
+ {
+  "id": "ro1jan-ro1jan_1",
+  "otec": "ro1jan",
+  "matka": "ro1jan_1",
+  "svatba": {
+   "text": "7. 10. 1697",
+   "rok": 1697,
+   "typ": "přesně",
+   "datum": "1697-10-07"
+  },
+  "stav": "P",
+  "nalezy": [
+   "314"
+  ]
+ },
+ {
+  "id": "a215_1-a215",
+  "otec": "a215_1",
+  "matka": "a215",
+  "svatba": {
+   "text": "22. 1. 1837",
+   "rok": 1837,
+   "typ": "přesně",
+   "datum": "1837-01-22"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "c2vac-c2vac_1",
+  "otec": "c2vac",
+  "matka": "c2vac_1",
+  "svatba": {
+   "text": "9. 10. 1838 Chotělice 19",
+   "rok": 1838,
+   "typ": "přesně",
+   "datum": "1838-10-09",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "69"
+  ]
+ },
+ {
+  "id": "c4bar_1-c4bar",
+  "otec": "c4bar_1",
+  "matka": "c4bar",
+  "svatba": {
+   "text": "27. 1. 1795 Chotělice",
+   "rok": 1795,
+   "typ": "přesně",
+   "datum": "1795-01-27",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "157",
+   "182"
+  ]
+ },
+ {
+  "id": "c4jan-c4jan_1",
+  "otec": "c4jan",
+  "matka": "c4jan_1",
+  "svatba": {
+   "text": "16. 1. 1804 Osek",
+   "rok": 1804,
+   "typ": "přesně",
+   "datum": "1804-01-16",
+   "misto": "Osek"
+  },
+  "stav": "D",
+  "nalezy": [
+   "152",
+   "155",
+   "170"
+  ]
+ },
+ {
+  "id": "c4jan-a420_1",
+  "otec": "c4jan",
+  "matka": "a420_1",
+  "svatba": {
+   "text": "24. 1. 1831 Chotělice",
+   "rok": 1831,
+   "typ": "přesně",
+   "datum": "1831-01-24",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "155",
+   "109"
+  ]
+ },
+ {
+  "id": "c5jos-c5jos_1",
+  "otec": "c5jos",
+  "matka": "c5jos_1",
+  "svatba": {
+   "text": "24. 7. 1825",
+   "rok": 1825,
+   "typ": "přesně",
+   "datum": "1825-07-24"
+  },
+  "stav": "D",
+  "nalezy": [
+   "156",
+   "169"
+  ]
+ },
+ {
+  "id": "c5jos-c5jos_2",
+  "otec": "c5jos",
+  "matka": "c5jos_2",
+  "svatba": {
+   "text": "asi 1832",
+   "rok": 1832,
+   "typ": "asi"
+  },
+  "stav": "D",
+  "nalezy": [
+   "176",
+   "177"
+  ]
+ },
+ {
+  "id": "c5ann_1-c5ann",
+  "otec": "c5ann_1",
+  "matka": "c5ann",
+  "svatba": {
+   "text": "3. 2. 1828 Chotělice 17",
+   "rok": 1828,
+   "typ": "přesně",
+   "datum": "1828-02-03",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "158",
+   "173"
+  ]
+ },
+ {
+  "id": "c5fra-c5fra_1",
+  "otec": "c5fra",
+  "matka": "c5fra_1",
+  "svatba": {
+   "text": "22. 1. 1833 Chotělice 23",
+   "rok": 1833,
+   "typ": "přesně",
+   "datum": "1833-01-22",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "159"
+  ]
+ },
+ {
+  "id": "a3424-a3424_1",
+  "otec": "a3424",
+  "matka": "a3424_1",
+  "svatba": {
+   "text": "15. 7. 1742",
+   "rok": 1742,
+   "typ": "přesně",
+   "datum": "1742-07-15"
+  },
+  "stav": "P",
+  "nalezy": [
+   "318"
+  ]
+ },
+ {
+  "id": "c9ann_1-c9ann",
+  "otec": "c9ann_1",
+  "matka": "c9ann",
+  "svatba": {
+   "text": "asi 3. 2. 1709 Petrovice",
+   "rok": 1709,
+   "typ": "asi",
+   "datum": "1709-02-03",
+   "misto": "Petrovice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "327"
+  ]
+ },
+ {
+  "id": "sk1mag_1-sk1mag",
+  "otec": "sk1mag_1",
+  "matka": "sk1mag",
+  "svatba": {
+   "text": "16. 9. 1703",
+   "rok": 1703,
+   "typ": "přesně",
+   "datum": "1703-09-16"
+  },
+  "stav": "P",
+  "nalezy": [
+   "319"
+  ]
+ },
+ {
+  "id": "a1715_1-a1715",
+  "otec": "a1715_1",
+  "matka": "a1715",
+  "svatba": {
+   "text": "17. 8. 1763 Smidary",
+   "rok": 1763,
+   "typ": "přesně",
+   "datum": "1763-08-17",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "266",
+   "268"
+  ]
+ },
+ {
+  "id": "ci1vac-ci1vac_1",
+  "otec": "ci1vac",
+  "matka": "ci1vac_1",
+  "svatba": {
+   "text": "23. 11. 1802 Osek",
+   "rok": 1802,
+   "typ": "přesně",
+   "datum": "1802-11-23",
+   "misto": "Osek"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "ci1mar_1-ci1mar",
+  "otec": "ci1mar_1",
+  "matka": "ci1mar",
+  "svatba": {
+   "text": "10. 9. 1803 Osek",
+   "rok": 1803,
+   "typ": "přesně",
+   "datum": "1803-09-10",
+   "misto": "Osek"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "ha1alz_1-ha1alz",
+  "otec": "ha1alz_1",
+  "matka": "ha1alz",
+  "svatba": {
+   "text": "7. 2. 1730",
+   "rok": 1730,
+   "typ": "přesně",
+   "datum": "1730-02-07"
+  },
+  "stav": "D",
+  "nalezy": [
+   "306"
+  ]
+ },
+ {
+  "id": "rsdor_1-rsdor",
+  "otec": "rsdor_1",
+  "matka": "rsdor",
+  "svatba": {
+   "text": "2. 2. 1835 Chotělice 46",
+   "rok": 1835,
+   "typ": "přesně",
+   "datum": "1835-02-02",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "72"
+  ]
+ },
+ {
+  "id": "rsann_1-rsann",
+  "otec": "rsann_1",
+  "matka": "rsann",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "73",
+   "74"
+  ]
+ },
+ {
+  "id": "x-flfra",
+  "otec": null,
+  "matka": "flfra",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "fljan-fljan_1",
+  "otec": "fljan",
+  "matka": "fljan_1",
+  "svatba": {
+   "text": "17. 5. 1877 Chotělice 54",
+   "rok": 1877,
+   "typ": "přesně",
+   "datum": "1877-05-17",
+   "misto": "Chotělice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "75"
+  ]
+ },
+ {
+  "id": "x-rsbar",
+  "otec": null,
+  "matka": "rsbar",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "rsfr_1-rsfr",
+  "otec": "rsfr_1",
+  "matka": "rsfr",
+  "svatba": {
+   "text": "11. 9. 1849 Chotělice 14",
+   "rok": 1849,
+   "typ": "přesně",
+   "datum": "1849-09-11",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "184"
+  ]
+ },
+ {
+  "id": "rsbar_1-rsbar",
+  "otec": "rsbar_1",
+  "matka": "rsbar",
+  "svatba": {
+   "text": "9. 11. 1828 Chotělice 41",
+   "rok": 1828,
+   "typ": "přesně",
+   "datum": "1828-11-09",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "183"
+  ]
+ },
+ {
+  "id": "zdfra_1-zdfra",
+  "otec": "zdfra_1",
+  "matka": "zdfra",
+  "svatba": {
+   "text": "22. 11. 1795 Robousy 27",
+   "rok": 1795,
+   "typ": "přesně",
+   "datum": "1795-11-22",
+   "misto": "Robousy"
+  },
+  "stav": "D",
+  "nalezy": [
+   "187"
+  ]
+ },
+ {
+  "id": "zdann_1-zdann",
+  "otec": "zdann_1",
+  "matka": "zdann",
+  "svatba": {
+   "text": "24. 10. 1807",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-10-24"
+  },
+  "stav": "P",
+  "nalezy": [
+   "186"
+  ]
+ },
+ {
+  "id": "a868-a868_1",
+  "otec": "a868",
+  "matka": "a868_1",
+  "svatba": {
+   "text": "24. 11. 1795 Robousy",
+   "rok": 1795,
+   "typ": "přesně",
+   "datum": "1795-11-24",
+   "misto": "Robousy"
+  },
+  "stav": "D",
+  "nalezy": [
+   "187"
+  ]
+ },
+ {
+  "id": "erjos-zdkat",
+  "otec": "erjos",
+  "matka": "zdkat",
+  "svatba": {
+   "text": "19. 11. 1799 Robousy 23",
+   "rok": 1799,
+   "typ": "přesně",
+   "datum": "1799-11-19",
+   "misto": "Robousy"
+  },
+  "stav": "D",
+  "nalezy": [
+   "190"
+  ]
+ },
+ {
+  "id": "erjan-erjan_1",
+  "otec": "erjan",
+  "matka": "erjan_1",
+  "svatba": {
+   "text": "20. 11. 1803 Robousy 23",
+   "rok": 1803,
+   "typ": "přesně",
+   "datum": "1803-11-20",
+   "misto": "Robousy"
+  },
+  "stav": "D",
+  "nalezy": [
+   "189"
+  ]
+ },
+ {
+  "id": "pa1vac-pa1vac_1",
+  "otec": "pa1vac",
+  "matka": "pa1vac_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "20"
+  ]
+ },
+ {
+  "id": "jakat_1-jakat",
+  "otec": "jakat_1",
+  "matka": "jakat",
+  "svatba": {
+   "text": "22. 10. 1826 Dvořiště 17",
+   "rok": 1826,
+   "typ": "přesně",
+   "datum": "1826-10-22",
+   "misto": "Dvořiště"
+  },
+  "stav": "D",
+  "nalezy": [
+   "79"
+  ]
+ },
+ {
+  "id": "ra3vac-ra3vac_1",
+  "otec": "ra3vac",
+  "matka": "ra3vac_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "80"
+  ]
+ },
+ {
+  "id": "br1jan-br1jan_1",
+  "otec": "br1jan",
+  "matka": "br1jan_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "81"
+  ]
+ },
+ {
+  "id": "a884-a884_1",
+  "otec": "a884",
+  "matka": "a884_1",
+  "svatba": {
+   "text": "9. 9. 1778 Velké Kozojedy",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-09-09",
+   "misto": "Velké Kozojedy"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "br4dor_1-br4dor",
+  "otec": "br4dor_1",
+  "matka": "br4dor",
+  "svatba": {
+   "text": "27. 11. 1815",
+   "rok": 1815,
+   "typ": "přesně",
+   "datum": "1815-11-27"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "mr2mat-ci2ann",
+  "otec": "mr2mat",
+  "matka": "ci2ann",
+  "svatba": {
+   "text": "5. 5. 1772 Dymokury",
+   "rok": 1772,
+   "typ": "přesně",
+   "datum": "1772-05-05",
+   "misto": "Dymokury"
+  },
+  "stav": "D",
+  "nalezy": [
+   "269"
+  ]
+ },
+ {
+  "id": "mr2mat-mr2mat_1",
+  "otec": "mr2mat",
+  "matka": "mr2mat_1",
+  "svatba": {
+   "text": "únor 1775 Dymokury 23",
+   "rok": 1775,
+   "typ": "přesně",
+   "misto": "Dymokury"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "mr2vac-mr2vac_1",
+  "otec": "mr2vac",
+  "matka": "mr2vac_1",
+  "svatba": {
+   "text": "2. 2. 1773 Dymokury 90",
+   "rok": 1773,
+   "typ": "přesně",
+   "datum": "1773-02-02",
+   "misto": "Dymokury"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "mr2dor_1-mr2dor",
+  "otec": "mr2dor_1",
+  "matka": "mr2dor",
+  "svatba": {
+   "text": "30. 10. 1780 Dymokury",
+   "rok": 1780,
+   "typ": "přesně",
+   "datum": "1780-10-30",
+   "misto": "Dymokury"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "x-ce1ann",
+  "otec": null,
+  "matka": "ce1ann",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "ce1jan-ce1jan_1",
+  "otec": "ce1jan",
+  "matka": "ce1jan_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "87"
+  ]
+ },
+ {
+  "id": "hn1vac-hn1vac_1",
+  "otec": "hn1vac",
+  "matka": "hn1vac_1",
+  "svatba": {
+   "text": "15. 10. 1811 Nemyčeves 74",
+   "rok": 1811,
+   "typ": "přesně",
+   "datum": "1811-10-15",
+   "misto": "Nemyčeves"
+  },
+  "stav": "P",
+  "nalezy": [
+   "197",
+   "N603"
+  ]
+ },
+ {
+  "id": "hn1dor_1-hn1dor",
+  "otec": "hn1dor_1",
+  "matka": "hn1dor",
+  "svatba": {
+   "text": "9. 7. 1811 Nemyčeves 74",
+   "rok": 1811,
+   "typ": "přesně",
+   "datum": "1811-07-09",
+   "misto": "Nemyčeves"
+  },
+  "stav": "D",
+  "nalezy": [
+   "195"
+  ]
+ },
+ {
+  "id": "a224-a224_1",
+  "otec": "a224",
+  "matka": "a224_1",
+  "svatba": {
+   "text": "18. 7. 1780",
+   "rok": 1780,
+   "typ": "přesně",
+   "datum": "1780-07-18"
+  },
+  "stav": "D",
+  "nalezy": [
+   "88"
+  ]
+ },
+ {
+  "id": "sp2fra-sp2fra_1",
+  "otec": "sp2fra",
+  "matka": "sp2fra_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "33"
+  ]
+ },
+ {
+  "id": "su1mar-x",
+  "otec": "su1mar",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "su1bar_1-su1bar",
+  "otec": "su1bar_1",
+  "matka": "su1bar",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "36"
+  ],
+  "bezSvatby": true
+ },
+ {
+  "id": "a454-a454_1",
+  "otec": "a454",
+  "matka": "a454_1",
+  "svatba": {
+   "text": "27. 5. 1764 Rokycany",
+   "rok": 1764,
+   "typ": "přesně",
+   "datum": "1764-05-27",
+   "misto": "Rokycany"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a968-a968_1",
+  "otec": "a968",
+  "matka": "a968_1",
+  "svatba": {
+   "text": "10. 2. 1756 Liběchov",
+   "rok": 1756,
+   "typ": "přesně",
+   "datum": "1756-02-10",
+   "misto": "Liběchov"
+  },
+  "stav": "P",
+  "nalezy": []
+ }
+]

@@ -1,0 +1,13 @@
+{"linie":[
+{"id":"macela","nazev":"Macelovi","barva":"#9C3421","kraj":"Bělá u Přelouče, Osičky a Pravy","koren":12,"text":"Podruzi, dělníci a baráčníci z Pardubicka. Příjmení se dříve psalo Mačela."},
+{"id":"pribyl","nazev":"Přibylovi","barva":"#5B8C2A","kraj":"Chotělice, Smidary, Velké Kozojedy a Dymokury","koren":13,"text":"Nejpodrobněji prozkoumaná část rodokmenu. Vede od baráčníků a řemeslníků na Smidarsku až do 17. století."},
+{"id":"spachman","nazev":"Špachmanovi","barva":"#28589C","kraj":"Veselá, Raková a Kakejcov na Rokycansku","koren":14,"text":"Rod zámečníků a kovářů z Veselé. Zámečníka Jana matrika opakovaně označuje jako osobně svobodného."},
+{"id":"ksir","nazev":"Kšírovi","barva":"#D29A1C","kraj":"Želízy, Boží Voda a Liběchovsko","koren":15,"text":"Domkáři a řemeslníci z Liběchovska s převážně německými zápisy. Kschier se postupně změnil v Kšír."}],
+"vetve":[
+{"cislo":25,"nazev":"Macelova","linie":"macela","barva":"#9C3421"},
+{"cislo":26,"nazev":"Přibylova","linie":"pribyl","barva":"#5B8C2A"},
+{"cislo":27,"nazev":"Miffkova","linie":"pribyl","barva":"#2F6148"},
+{"cislo":28,"nazev":"Špachmanova","linie":"spachman","barva":"#28589C"},
+{"cislo":29,"nazev":"Smolíkova","linie":"spachman","barva":"#6A93C8"},
+{"cislo":30,"nazev":"Kšírova","linie":"ksir","barva":"#D29A1C"},
+{"cislo":31,"nazev":"Steinzova","linie":"ksir","barva":"#94651A"}]}
