@@ -1885,6 +1885,76 @@
   "stav": "P"
  },
  {
+  "rodina": "a6840-a6841",
+  "dite": "sl3v1",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6840-a6841",
+  "dite": "sl3j1",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6840-a6841",
+  "dite": "sl3ji",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6840-a6841",
+  "dite": "a3420",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6840-a6841",
+  "dite": "sl3j2",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6840-a6841",
+  "dite": "sl3kr",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6840-a6841",
+  "dite": "sl3mi",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6842-a6843",
+  "dite": "dr1an",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6842-a6843",
+  "dite": "dr1ma",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6842-a6843",
+  "dite": "dr1ka",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6842-a6843",
+  "dite": "a3421",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6842-a6843",
+  "dite": "dr1al",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6842-a6843",
+  "dite": "dr1lu",
+  "stav": "P"
+ },
+ {
+  "rodina": "a6842-a6843",
+  "dite": "dr1ro",
+  "stav": "P"
+ },
+ {
   "rodina": "a6848-a6849",
   "dite": "c9mag",
   "stav": "P"
@@ -1947,6 +2017,21 @@
  {
   "rodina": "a13674-x",
   "dite": "a6837",
+  "stav": "P"
+ },
+ {
+  "rodina": "a13680-x",
+  "dite": "a6840",
+  "stav": "P"
+ },
+ {
+  "rodina": "a13680-x",
+  "dite": "sl4ka",
+  "stav": "P"
+ },
+ {
+  "rodina": "a13682-x",
+  "dite": "a6841",
   "stav": "P"
  },
  {

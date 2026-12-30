@@ -3106,5 +3106,68 @@
   "text": "Rejstřík 153A-5846 uvádí úmrtí Sládků ve Starém Bydžově na s. 7, 30, 37 a 38. Strana 30 je už z let 1806–1807, před 27. 1. 1802 tedy zemřel jediný Sládek zapsaný v rejstříku, a to na s. 7: Jan z č. 34, 12. 7. 1791. Podporuje nález 822. Omezení: rejstřík sám může mít mezeru a kniha začíná rokem 1788.",
   "zdroj": "153A-5846 sken 37; 153A-3553 skeny 6 a 18",
   "predek": 1710
+ },
+ "N835": {
+  "nadpis": "Dorota Ždárská (* 1761): úmrtí",
+  "stav": "P",
+  "text": "dcera Václava Ždárského (1736) a Ludmily, jedno z dvojčat křtěných 27. 4. 1761: zemřela 31. 7. 1761 v Podůlší, zapsáno 12 neděl.",
+  "zdroj": "187-7 sken 82",
+  "predek": 1736
+ },
+ "N836": {
+  "nadpis": "Jan Ždárský z Podůlší: úmrtí 1762",
+  "stav": "P",
+  "text": "zemřel 25. 3. 1762 v Podůlší, 73 let (* asi 1689), pohřben 26. 3. Nejspíš vdovec, který se 28. 6. 1761 znovu oženil s Alžbětou Vítovou; jeho žena Ludmila zemřela 27. 4. 1761 (věk čten 42 nebo 72 let). Dcera Jana Ždárského Ludmila zemřela 9. 12. 1762 jako půlroční, otcem může být i mladší Jan. Věkem mohl být Jan starším bratrem Václava (1736), doklad chybí.",
+  "zdroj": "187-7 skeny 82, 83 a 85",
+  "predek": 1736
+ },
+ "N837": {
+  "nadpis": "Ludmila Ždárská (* 1761): úmrtí",
+  "stav": "P",
+  "text": "dcera Václava Ždárského (1736) a Ludmily, druhé z dvojčat křtěných 27. 4. 1761: zemřela 7. 9. 1763 v Podůlší, zapsána 2 léta. Obě dvojčata tedy zemřela v dětství.",
+  "zdroj": "187-7 sken 88",
+  "predek": 1736
+ },
+ "N838": {
+  "nadpis": "Václav Sládek (3420) × Kateřina Drobná (3421): svatba 1743",
+  "stav": "D",
+  "text": "10. 2. 1743 Starý Bydžov: mládenec Václav Sládek × Kateřina, vlastní dcera Matěje Drobného (6842), oba ze Starého Bydžova; svědek Jan Štěpánek ze Starého Bydžova. První dítě Jiří bylo křtěno 7. 5. 1744, Jan (1710) nejspíš 6. 8. 1750. Rejstřík 148-19 uvádí mylně rok 1734.",
+  "zdroj": "148-10 sken 175 (s. 223); 148-19 sken 67",
+  "predek": 3421
+ },
+ "N839": {
+  "nadpis": "Anna Štěpánová (1711): kandidátky křtu",
+  "stav": "P",
+  "text": "Ve farnosti jsou dva možné křty dcer Václava Štěpána a Marie (Marie Anny) z Hlušic: Anna Marie 21. 8. 1742 a Anna Anežka 18. 4. 1757. Svatba 1776 ale uvádí Hlušičky, tedy sousední ves; mezi křty z Hlušiček v letech 1735–1764 žádný Štěpán není. Rozhodne věk při Annině úmrtí. Další děti páru z Hlušic: František Václav 1741, Josef Henrich 1744, Jan Dominik 1747, Jan Michal 1748, Antonín 1750, Prokop Antonín a Terezie Marie 1753, Dorota 1759.",
+  "zdroj": "148-3 skeny 46–50; 148-4 skeny 52 a 53 (rejstříky)",
+  "predek": 1711
+ },
+ "N840": {
+  "nadpis": "Václav Sládek (3420): křest a rodiče",
+  "stav": "P",
+  "text": "Nejspíš Václav Štěpán, křest 4. 3. 1721 Starý Bydžov, rodiče Jan Sládek (6840) a Anna (6841). Ve farnosti je to jediná rodina ze Starého Bydžova, jejíž syn Václav měl při svatbě 1743 vhodný věk; starší Václav (křest 27. 7. 1713) nejspíš zemřel malý, protože se jméno opakuje, a Václav, syn Tobiáše, se narodil až 1729. Sourozenci: Jan 25. 9. 1715, Jiří 1. 2. 1718, Jan 4. 7. 1723, Kryštof 31. 5. 1725, Mikoláš 30. 11. 1727. Rodiče jsou nejspíš Jan, syn po † Janu Sládkovi, a Anna, dcera Jana Slavíka, svatba 1. 2. 1711 Starý Bydžov.",
+  "zdroj": "148-2 skeny 86–88 (rejstřík křtů); 148-12 sken 69 (rejstřík nevěst, svatba 148-10 s. 36)",
+  "predek": 3420
+ },
+ "N841": {
+  "nadpis": "Jan Sládek (6840) × Anna Slavíková (6841): svatba 1711",
+  "stav": "D",
+  "text": "1. 2. 1711 Starý Bydžov: Jan, syn po Janu Sládkovi (13680), × Anna, dcera Jana Slavíka (13682), všichni ze Starého Bydžova; družba Pavel Čeřich, družička Dorota, dcera Václava Štejnara. O tři dny dřív, 29. 1. 1711, se vdala Janova sestra Kateřina za Martina Karáska a družičkou jí byla právě Anna Slavíková. Zápis je jistý; že jde o rodiče Václava (3420), je pravděpodobné podle křtů.",
+  "zdroj": "148-10 sken 81 (s. 36)",
+  "predek": 6840
+ },
+ "N842": {
+  "nadpis": "Kateřina Drobná (3421): křest a matka",
+  "stav": "P",
+  "text": "křest 27. 6. 1723 Starý Bydžov, rodiče Matěj Drobný (6842) a Dorota (6843); při svatbě 1743 jí bylo 19 let. O rok starší Kateřina Anna (14. 6. 1722, otec psán Martin, matka Dorota) nejspíš patří témuž páru a zemřela malá. Sourozenci: Anna 7. 4. 1718, Matěj 18. 2. 1720, Alžběta 5. 6. 1725, Ludmila 23. 2. 1727, Rozina 21. 12. 1728.",
+  "zdroj": "148-2 skeny 15–17 (rejstřík)",
+  "predek": 3421
+ },
+ "N843": {
+  "nadpis": "Jan Ždárský z Podůlší, 98 let",
+  "stav": "P",
+  "text": "zemřel 13. 5. 1765 v Podůlší, zapsaný věk 98 let (* asi 1667), zaopatřen svátostmi. Věkem mohl být otcem Václava Ždárského (1736, * asi 1703) i Jana Ždárského († 1762, * asi 1689); příbuzenství zápis neuvádí. Křty z doby kolem roku 1703 je nutné hledat v 187-1.",
+  "zdroj": "187-7 sken 93",
+  "predek": 1736
  }
 }

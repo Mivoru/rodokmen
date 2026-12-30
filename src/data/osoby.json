@@ -4653,7 +4653,9 @@
   "popis": "z Hlušiček",
   "stav": "D",
   "prameny": "148-11 sken 122 (s. 237); matka při křtu Kateřiny, 148-5 sken 66 (s. 77)",
-  "nalezy": [],
+  "nalezy": [
+   "N839"
+  ],
   "povolani": [],
   "mista": [
    "Starý Bydžov"
@@ -5052,7 +5054,9 @@
    "N790",
    "N795",
    "N807",
-   "N808"
+   "N808",
+   "N836",
+   "N843"
   ],
   "povolani": [
    "šenkýř"
@@ -5881,7 +5885,13 @@
   "generace": 11,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš křest 4. 3. 1721 Starý Bydžov (P)",
+   "rok": 1721,
+   "typ": "asi",
+   "datum": "1721-03-04",
+   "misto": "Starý Bydžov"
+  },
   "umrti": {
    "text": "před 6. 2. 1776",
    "rok": 1776,
@@ -5889,40 +5899,47 @@
   },
   "popis": "Starý Bydžov",
   "stav": "D",
-  "prameny": "148-11 sken 122 (s. 237), zemřelý otec ženicha Jana; křty dětí rejstřík 148-3 skeny 44 a 45 (P)",
+  "prameny": "148-11 sken 122 (s. 237), zemřelý otec ženicha Jana; křty dětí rejstřík 148-3 skeny 44 a 45 (P); svatba 148-10 sken 175 (s. 223); křest rejstřík 148-2 sken 87",
   "nalezy": [],
   "povolani": [],
   "mista": [
    "Starý Bydžov"
   ],
   "prijmeni": "Sládek",
-  "rokRazeni": 1718,
-  "rokOdhad": true,
+  "rokRazeni": 1721,
   "pres": [],
   "jistota": "dolozeno"
  },
  {
   "id": "a3421",
-  "jmeno": "Kateřina",
+  "jmeno": "Kateřina Drobná",
   "pohlavi": "F",
   "predek": true,
   "cislo": 3421,
   "generace": 11,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš křest 27. 6. 1723 Starý Bydžov (P)",
+   "rok": 1723,
+   "typ": "asi",
+   "datum": "1723-06-27",
+   "misto": "Starý Bydžov"
+  },
   "umrti": null,
   "popis": "Starý Bydžov",
   "stav": "P",
-  "prameny": ", rodné příjmení neznámé; matka při křtech dětí 1744–1754, rejstřík 148-3 skeny 44 a 45",
-  "nalezy": [],
+  "prameny": "svatba 148-10 sken 175 (s. 223); křest rejstřík 148-2 sken 16; matka při křtech dětí 1744–1754, rejstřík 148-3 skeny 44 a 45",
+  "nalezy": [
+   "N838",
+   "N842"
+  ],
   "povolani": [],
   "mista": [
    "Starý Bydžov"
   ],
-  "prijmeni": "Kateřina",
-  "rokRazeni": 1718,
-  "rokOdhad": true,
+  "prijmeni": "Drobná",
+  "rokRazeni": 1723,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -6523,6 +6540,112 @@
   "jistota": "hypoteza"
  },
  {
+  "id": "a6840",
+  "jmeno": "Jan Sládek",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 6840,
+  "generace": 12,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Starý Bydžov",
+  "stav": "P",
+  "prameny": "svatba 148-10 sken 81 (s. 36); otec při křtu Václava 1721, rejstřík 148-2 sken 87",
+  "nalezy": [
+   "N841"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1685,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a6841",
+  "jmeno": "Anna Slavíková",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 6841,
+  "generace": 12,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Starý Bydžov",
+  "stav": "P",
+  "prameny": "svatba 148-10 sken 81 (s. 36)",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Slavíková",
+  "rokRazeni": 1685,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a6842",
+  "jmeno": "Matěj Drobný",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 6842,
+  "generace": 12,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Starý Bydžov",
+  "stav": "P",
+  "prameny": "svatba dcery 148-10 sken 175 (s. 223); křty dětí rejstřík 148-2 skeny 15–17",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Drobný",
+  "rokRazeni": 1692,
+  "rokOdhad": true,
+  "pres": [
+   "a3421"
+  ],
+  "jistota": "hypoteza"
+ },
+ {
+  "id": "a6843",
+  "jmeno": "Dorota",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 6843,
+  "generace": 12,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Starý Bydžov",
+  "stav": "P",
+  "prameny": ", rodné příjmení neznámé; matka při křtech 1718–1728, rejstřík 148-2 skeny 15–17",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Dorota",
+  "rokRazeni": 1692,
+  "rokOdhad": true,
+  "pres": [
+   "a3421"
+  ],
+  "jistota": "hypoteza"
+ },
+ {
   "id": "a6848",
   "jmeno": "Jan Čapek",
   "pohlavi": "M",
@@ -6736,6 +6859,64 @@
    "a6837",
    "a3418",
    "a1709"
+  ],
+  "jistota": "hypoteza"
+ },
+ {
+  "id": "a13680",
+  "jmeno": "Jan Sládek starší",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 13680,
+  "generace": 13,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 29. 1. 1711",
+   "rok": 1711,
+   "typ": "před"
+  },
+  "popis": "Starý Bydžov",
+  "stav": "P",
+  "prameny": "svatby syna a dcery 1711, 148-10 sken 81 (s. 36)",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1657,
+  "rokOdhad": true,
+  "pres": [
+   "a6840"
+  ],
+  "jistota": "hypoteza"
+ },
+ {
+  "id": "a13682",
+  "jmeno": "Jan Slavík",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 13682,
+  "generace": 13,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Starý Bydžov",
+  "stav": "P",
+  "prameny": "svatba dcery Anny 1711, 148-10 sken 81 (s. 36)",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Slavík",
+  "rokRazeni": 1657,
+  "rokOdhad": true,
+  "pres": [
+   "a6841"
   ],
   "jistota": "hypoteza"
  },
@@ -23291,12 +23472,18 @@
    "typ": "přesně",
    "datum": "1761-04-27"
   },
-  "umrti": null,
-  "popis": "dvojče",
+  "umrti": {
+   "text": "31. 7. 1761 Podůlší",
+   "rok": 1761,
+   "typ": "přesně",
+   "datum": "1761-07-31"
+  },
+  "popis": "dvojče; zemřela ve věku tří měsíců",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N774"
+   "N774",
+   "N835"
   ],
   "povolani": [],
   "mista": [],
@@ -23319,12 +23506,18 @@
    "typ": "přesně",
    "datum": "1761-04-27"
   },
-  "umrti": null,
-  "popis": "dvojče",
+  "umrti": {
+   "text": "7. 9. 1763 Podůlší",
+   "rok": 1763,
+   "typ": "přesně",
+   "datum": "1763-09-07"
+  },
+  "popis": "dvojče; zemřela ve dvou letech",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N774"
+   "N774",
+   "N837"
   ],
   "povolani": [],
   "mista": [],
@@ -26730,6 +26923,435 @@
   ],
   "prijmeni": "Sládek",
   "rokRazeni": 1754,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl3v1",
+  "jmeno": "Václav Sládek starší",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 27. 7. 1713 Starý Bydžov",
+   "rok": 1713,
+   "typ": "přesně",
+   "datum": "1713-07-27",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "nejspíš zemřel malý",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N840"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1713,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl3j1",
+  "jmeno": "Jan Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 25. 9. 1715 Starý Bydžov",
+   "rok": 1715,
+   "typ": "přesně",
+   "datum": "1715-09-25",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "nejspíš zemřel malý",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N840"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1715,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl3ji",
+  "jmeno": "Jiří Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 1. 2. 1718 Starý Bydžov",
+   "rok": 1718,
+   "typ": "přesně",
+   "datum": "1718-02-01",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N840"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1718,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl3j2",
+  "jmeno": "Jan Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 4. 7. 1723 Starý Bydžov",
+   "rok": 1723,
+   "typ": "přesně",
+   "datum": "1723-07-04",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N840"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1723,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl3kr",
+  "jmeno": "Kryštof Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 31. 5. 1725 Starý Bydžov",
+   "rok": 1725,
+   "typ": "přesně",
+   "datum": "1725-05-31",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N840"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1725,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl3mi",
+  "jmeno": "Mikoláš Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 30. 11. 1727 Starý Bydžov",
+   "rok": 1727,
+   "typ": "přesně",
+   "datum": "1727-11-30",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N840"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1727,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "dr1an",
+  "jmeno": "Anna Drobná",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 7. 4. 1718 Starý Bydžov",
+   "rok": 1718,
+   "typ": "přesně",
+   "datum": "1718-04-07",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N842"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Drobná",
+  "rokRazeni": 1718,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "dr1ma",
+  "jmeno": "Matěj Drobný",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 18. 2. 1720 Starý Bydžov",
+   "rok": 1720,
+   "typ": "přesně",
+   "datum": "1720-02-18",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N842"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Drobný",
+  "rokRazeni": 1720,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "dr1ka",
+  "jmeno": "Kateřina Anna Drobná",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 14. 6. 1722 Starý Bydžov",
+   "rok": 1722,
+   "typ": "přesně",
+   "datum": "1722-06-14",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "nejspíš zemřela malá; otec v rejstříku psán Martin",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N842"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Drobná",
+  "rokRazeni": 1722,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "dr1al",
+  "jmeno": "Alžběta Drobná",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 5. 6. 1725 Starý Bydžov",
+   "rok": 1725,
+   "typ": "přesně",
+   "datum": "1725-06-05",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N842"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Drobná",
+  "rokRazeni": 1725,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "dr1lu",
+  "jmeno": "Ludmila Drobná",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 23. 2. 1727 Starý Bydžov",
+   "rok": 1727,
+   "typ": "přesně",
+   "datum": "1727-02-23",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N842"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Drobná",
+  "rokRazeni": 1727,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "dr1ro",
+  "jmeno": "Rozina Drobná",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 21. 12. 1728 Starý Bydžov",
+   "rok": 1728,
+   "typ": "přesně",
+   "datum": "1728-12-21",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N842"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Drobná",
+  "rokRazeni": 1728,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl4ka",
+  "jmeno": "Kateřina Sládková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 12,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": {
+   "text": "po 29. 1. 1711",
+   "rok": 1711,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N841"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládková",
+  "rokRazeni": 1685,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl4ka_1",
+  "jmeno": "Martin Karásek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 12,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "syn zemřelého Jana Karáska, Starý Bydžov",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N841"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Karásek",
+  "rokRazeni": 1685,
+  "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
  }

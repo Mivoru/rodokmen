@@ -1133,9 +1133,11 @@
   "otec": "a3420",
   "matka": "a3421",
   "svatba": {
-   "text": "před 7. 5. 1744",
-   "rok": 1744,
-   "typ": "před"
+   "text": "10. 2. 1743 Starý Bydžov",
+   "rok": 1743,
+   "typ": "přesně",
+   "datum": "1743-02-10",
+   "misto": "Starý Bydžov"
   },
   "stav": "D",
   "nalezy": []
@@ -1257,6 +1259,32 @@
   "nalezy": []
  },
  {
+  "id": "a6840-a6841",
+  "otec": "a6840",
+  "matka": "a6841",
+  "svatba": {
+   "text": "1. 2. 1711 Starý Bydžov",
+   "rok": 1711,
+   "typ": "přesně",
+   "datum": "1711-02-01",
+   "misto": "Starý Bydžov"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a6842-a6843",
+  "otec": "a6842",
+  "matka": "a6843",
+  "svatba": {
+   "text": "nejspíš před 7. 4. 1718",
+   "rok": 1718,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
   "id": "a6848-a6849",
   "otec": "a6848",
   "matka": "a6849",
@@ -1294,6 +1322,22 @@
  {
   "id": "a13674-x",
   "otec": "a13674",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a13680-x",
+  "otec": "a13680",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a13682-x",
+  "otec": "a13682",
   "matka": null,
   "svatba": null,
   "stav": "D",
@@ -3662,5 +3706,21 @@
   },
   "stav": "P",
   "nalezy": []
+ },
+ {
+  "id": "sl4ka_1-sl4ka",
+  "otec": "sl4ka_1",
+  "matka": "sl4ka",
+  "svatba": {
+   "text": "29. 1. 1711 Starý Bydžov",
+   "rok": 1711,
+   "typ": "přesně",
+   "datum": "1711-01-29",
+   "misto": "Starý Bydžov"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N841"
+  ]
  }
 ]
