@@ -16,7 +16,7 @@ export type Osoba = {
 };
 export type Rodina = {
   id: string; otec: string | null; matka: string | null; svatba: Udaj; stav: string; nalezy: string[];
-  soukrome?: boolean; bezSvatby?: boolean; deti: { id: string; stav: string }[];
+  soukrome?: boolean; bezSvatby?: boolean; pozn?: string; deti: { id: string; stav: string }[];
 };
 export type Zaznam = { nadpis: string; stav: string; text: string; zdroj: string; predek: number };
 export type Pribeh = { id: string; titul: string; obdobi: string; tema: string; osoby: string[]; jistota: Jistota; text: string[]; nevime: string };
@@ -152,8 +152,8 @@ export const vsechnyUdalosti: Udalost[] = [
 ].sort((a, b) => a.datum.localeCompare(b.datum));
 
 // Dnešní rodina. Po zadání hesla se přidá k veřejným datům jen v paměti otevřené stránky, po zamčení zase zmizí.
-export type Clen = { id: string; verejna?: string; jmeno?: string; pohlavi?: string; linie?: string; s: number; r: number; pozn?: string };
-export type DnesniRodina = { osoby: Clen[]; rodiny: { rodice: string[]; deti: string[]; bezSvatby?: boolean }[]; linie: typeof linie; vetve: typeof vetve };
+export type Clen = { id: string; verejna?: string; jmeno?: string; pohlavi?: string; linie?: string; s: number; r: number; pozn?: string; prizeny?: boolean };
+export type DnesniRodina = { osoby: Clen[]; rodiny: { rodice: string[]; deti: string[]; bezSvatby?: boolean; pozn?: string }[]; linie: typeof linie; vetve: typeof vetve };
 let dnesni: DnesniRodina | null = null; let verze = 0; let vrat: (() => void)[] = []; const posluchaci = new Set<() => void>();
 export const dnesniRodina = () => dnesni;
 export const verzeDat = () => verze;
@@ -167,14 +167,14 @@ export function odemkniRodinu(d: DnesniRodina) {
   const lide = d.osoby.filter(c => !c.verejna).map((c): Osoba => {
     const cislo = /^\d+$/.test(c.id) ? +c.id : undefined;
     return { id: idClena(c), jmeno: c.jmeno!, prijmeni: c.jmeno!.split(' ').pop()!, pohlavi: c.pohlavi!, predek: !!cislo, cislo, generace: c.s, linie: c.linie!, vetev: d.vetve.find(v => v.linie === c.linie)?.cislo ?? null,
-      narozeni: null, umrti: null, popis: '', stav: 'D', prameny: '', nalezy: [], povolani: [], mista: [], rokRazeni: 2060 - 30 * c.s, pres: [], jistota: 'dolozeno', zijici: true, pozn: c.pozn }; // rokRazeni slouží jen k řazení
+      narozeni: null, umrti: null, popis: '', stav: 'D', prameny: '', nalezy: [], povolani: [], mista: [], rokRazeni: 2060 - 30 * c.s, pres: [], jistota: 'dolozeno', zijici: true, pozn: c.pozn, prizeny: c.prizeny }; // rokRazeni slouží jen k řazení
   });
   pridej(osoby, lide); for (const o of lide) { O.set(o.id, o); vrat.push(() => { O.delete(o.id); puvod.delete(o.id); manz.delete(o.id); }); }
   for (const x of d.rodiny) {
     const p = x.rodice.map(k => id.get(k)!), deti = x.deti.map(k => ({ id: id.get(k)!, stav: 'D' })); const kdo = (z: string) => p.find(k => O.get(k)!.pohlavi === z) ?? null;
     const otec = kdo('M'), matka = kdo('F'); const je = rodiny.find(r => p.length && r.otec === otec && r.matka === matka);
     if (je) { const byly = je.deti, skryte = je.soukrome; je.deti = [...byly, ...deti]; je.soukrome = false; vrat.push(() => { je.deti = byly; je.soukrome = skryte; }); zapoj(je); }
-    else { const r: Rodina = { id: `${otec ?? 'x'}-${matka ?? 'x'}-${deti[0].id}`, otec, matka, svatba: null, stav: 'D', nalezy: [], deti, bezSvatby: x.bezSvatby }; pridej(rodiny, [r]); R.set(r.id, r); vrat.push(() => { R.delete(r.id); }); zapoj(r); }
+    else { const r: Rodina = { id: `${otec ?? 'x'}-${matka ?? 'x'}-${deti[0]?.id ?? ''}`, otec, matka, svatba: null, stav: 'D', nalezy: [], deti, bezSvatby: x.bezSvatby, pozn: x.pozn }; pridej(rodiny, [r]); R.set(r.id, r); vrat.push(() => { R.delete(r.id); }); zapoj(r); }
   }
   const g = [...new Set(lide.map(o => o.generace))].filter(x => !generaceCisla.includes(x)).sort((a, b) => a - b);
   generaceCisla.unshift(...g); vrat.push(() => { generaceCisla.splice(0, g.length); });

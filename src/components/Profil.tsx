@@ -82,7 +82,7 @@ export default function Profil({ id }: { id: string }) {
           <section><h2>Rodina</h2>
             <h3>Rodiče</h3>{rod.length ? <><Karty ids={rod} />{puv && !o.zijici && (!puv.otec || !puv.matka) && <p className="tiche">{puv.otec ? 'Matku zápis neuvádí, nebo ji zatím neznáme.' : 'Otce zápis neuvádí, nebo ho zatím neznáme.'}</p>}{puv?.deti.find(d => d.id === id)?.stav === 'P' && <p className="tiche">Vazba na rodiče je pravděpodobná, ne dokázaná.</p>}</> : <p className="tiche">{o.zijici ? 'Rodiče zatím nejsou doplnění.' : 'Rodiče zatím neznáme.'}</p>}
             {r.map(x => { const p = partner(x, id); return (
-              <div key={x.id} className="rodina"><h3>{x.bezSvatby ? 'Děti s' : p ? 'Manželství' : o.zijici ? 'Děti' : 'Děti, druhý rodič neuveden'}{!x.bezSvatby && p && x.svatba && <span className="tiche"> {x.svatba.text}</span>}</h3>
+              <div key={x.id} className="rodina"><h3>{x.bezSvatby ? 'Děti s' : p ? 'Manželství' : o.zijici ? 'Děti' : 'Děti, druhý rodič neuveden'}{!x.bezSvatby && p && x.svatba && <span className="tiche"> {x.svatba.text}</span>}{x.pozn && <span className="tiche"> {x.pozn}</span>}</h3>
                 {p && <Karty ids={[p]} />}{x.soukrome ? <p className="tiche">Údaje o dětech nezveřejňujeme.</p> : x.deti.length > 0 && <><h4>{cz(x.deti.length, 'dítě', 'děti', 'dětí')}</h4><Karty ids={x.deti.map(d => d.id)} pozn={c => (c.predek && o.predek && !c.zijici ? 'vede k dnešní rodině' : undefined)} /></>}
               </div>); })}
             {s.vlastni.length > 0 && <><h3>Sourozenci</h3><Karty ids={s.vlastni} /></>}{s.polorodi.length > 0 && <><h3>Polorodí sourozenci</h3><Karty ids={s.polorodi} /></>}

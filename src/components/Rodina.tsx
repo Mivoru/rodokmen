@@ -19,9 +19,10 @@ function Graf({ d }: { d: Data }) {
     <div className="rodina-graf" tabIndex={0} role="region" aria-label="Strom dnešní rodiny, lze posouvat do stran">
       <svg viewBox={`-4 ${y0} ${w + 8} ${y1 - y0}`} role="group" aria-label="Strom dnešní rodiny">
         {d.rodiny.map((r, i) => {
-          const p = r.rodice.map(k => m.get(k)!), k = r.deti.map(z => m.get(z)!); const xd = x(k[0]) + W, xs = xd + (SX - W) / 2; const v = [...p, ...k].map(y);
+          const p = r.rodice.map(k => m.get(k)!), k = r.deti.map(z => m.get(z)!); const xs = k.length ? x(k[0]) + W + (SX - W) / 2 : x(p[0]) - (SX - W) / 2, xd = xs - (SX - W) / 2; const v = [...p, ...k].map(y);
           return <g key={i} fill="none" stroke={b(p[0] ?? k[0])} strokeWidth={3} strokeDasharray={p.length ? undefined : '6 5'}>
             <path d={`M${xs} ${Math.min(...v)}V${Math.max(...v)}${p.map(o => `M${x(o)} ${y(o)}H${xs}`).join('')}${k.map(o => `M${xs} ${y(o)}H${xd}`).join('')}`} />
+            {r.pozn && <text x={x(p[0]) + W / 2} y={(y(p[0]) + y(p[1])) / 2 + 4} textAnchor="middle" className="r-pozn" stroke="none">{r.pozn}</text>}
             {!p.length && <text x={xs + 12} y={(Math.min(...v) + Math.max(...v)) / 2 + 5} className="r-pozn" stroke="none">rodiče zatím nedoplněni</text>}
           </g>;
         })}

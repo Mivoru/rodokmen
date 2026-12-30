@@ -2,6 +2,8 @@
 // Použití: RODINA_HESLO=… node scripts/rodina.mjs ADRESA ŠÍŘKA VÝŠKA. Jména bere až z odemčené stránky.
 import { chromium } from 'playwright-core';
 import os from 'node:os';
+import fs from 'node:fs';
+const verejna = new Set(JSON.parse(fs.readFileSync('src/data/osoby.json', 'utf8')).map(o => o.jmeno));
 const [, , base, vw, vh] = process.argv, mob = +vw < 800, S = os.tmpdir() + '/rodokmen-rodina-', err = [];
 const b = await chromium.launch({ channel: 'chrome' }), p = await (await b.newContext({ viewport: { width: +vw, height: +vh }, isMobile: mob, hasTouch: mob, reducedMotion: 'reduce' })).newPage();
 p.on('pageerror', e => err.push(e.message)); p.on('console', m => m.type() === 'error' && err.push(m.text()));
@@ -24,5 +26,5 @@ for (const z of zive) { await jdi('strom?osoba=' + z.id); await p.waitForTimeout
 await snimek('strom-osoba'); if (!mob) { await p.getByRole('button', { name: 'Předci', exact: true }).click(); await p.waitForTimeout(300); await snimek('predci'); await jdi('strom'); }
 if (await p.locator('.panel .zavri').count()) await p.locator('.panel .zavri').click(); await p.getByRole('button', { name: 'Všichni příbuzní' }).click(); await p.getByRole('button', { name: 'Celý strom' }).click(); await p.waitForTimeout(700); console.log(vw, 've stromu', zakl, 'a rozbalených', await karty('všichni')); await snimek('vse');
 await jdi('rodina'); await p.getByRole('button', { name: 'Zamknout' }).first().click(); const zpet = await cisla(); if (zpet.join() !== pred.join()) err.push('po zamčení jiné počty ' + zpet);
-for (const h of ['', 'strom', 'generace', 'hledat', 'osoba/a12', 'osoba/' + zive[0].id, 'rodina']) { await jdi(h); const t = await p.content(); for (const z of zive) if (z.jm !== 'Václav Macela' && z.jm !== 'Hana Macelová' && t.includes(z.jm)) err.push(`únik na ${h}: ${z.id}`); }
+for (const h of ['', 'strom', 'generace', 'hledat', 'osoba/a12', 'osoba/' + zive[0].id, 'rodina']) { await jdi(h); const t = await p.content(); for (const z of zive) if (!verejna.has(z.jm) && t.includes(z.jm)) err.push(`únik na ${h}: ${z.id}`); }
 console.log(vw, err.length ? err.join('\n') : 'dnešní rodina v pořádku'); await b.close(); process.exit(err.length ? 1 : 0);

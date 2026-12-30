@@ -33,7 +33,7 @@ export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez,
           if (!vidno(s.g, Math.min(...ys) - VYSKA, Math.max(...ys) + VYSKA)) return null;
           const prvni = p[0] ?? d[0].u; const b = barva(O.get(prvni.id)!); const vid = jas([prvni.id]); const hl = d.find(z => z.u.predek);
           const yr = s.hlavni && hl ? hl.u.y : p.length > 1 ? (p[0].y + p[1].y) / 2 : prvni.y; const jist = (st: string) => (st === 'D' ? undefined : '6 5');
-          const popis = r.svatba ? `Svatba: ${r.svatba.text}` : r.bezSvatby ? 'Rodiče dítěte, svatba neuvedena' : 'Datum svatby neznáme';
+          const popis = (r.svatba ? `Svatba: ${r.svatba.text}` : r.bezSvatby ? 'Rodiče dítěte, svatba neuvedena' : 'Datum svatby neznáme') + (r.pozn ? `, ${r.pozn}` : '');
           return (
             <g key={s.klic} className={(s.hlavni ? 'hlavni' : 'vedlejsi') + (vid ? '' : ' ztlum')} stroke={b}>
               <path d={`M${x} ${Math.min(...ys)}V${Math.max(...ys)}`} strokeDasharray={!p.length || (p.length > 1 && r.stav === 'P' && !s.hlavni) ? '6 5' : undefined} className={jas([prvni.id]) ? '' : 'ztlum'} />
@@ -85,7 +85,7 @@ type Rezim = { typ: 'predci' | 'potomci' | 'cesta'; id: string; cil?: string } |
 
 export default function Strom({ q }: { q: URLSearchParams }) {
   const pz = usePanZoom(0.045, 2.2); const { t, ref } = pz;
-  const [rozb, setRozb] = useState<Set<number>>(() => new Set(dnesniRodina() ? [1, 2, 3] : [])); const [sbal, setSbal] = useState<Set<number>>(new Set());
+  const [rozb, setRozb] = useState<Set<number>>(() => new Set(dnesniRodina() ? [1, 2, 3, 7] : [])); const [sbal, setSbal] = useState<Set<number>>(new Set());
   const [vyb, setVyb] = useState<string | null>(null); const [rezim, setRezim] = useState<Rezim>(null); const [linieF, setLinieF] = useState(q.get('linie') ?? '');
   const [cil, setCil] = useState<{ id: string; k?: number } | null>(null); const [legenda, setLegenda] = useState(false); const [hledaCestu, setHledaCestu] = useState(false);
   const L = useMemo(() => rozloz(rozb, sbal), [rozb, sbal]);
@@ -208,7 +208,7 @@ export default function Strom({ q }: { q: URLSearchParams }) {
           {o.popis && <p>{o.popis}</p>}
           <dl>
             {rodice(o.id).length > 0 && <><dt>Rodiče</dt><dd>{rodice(o.id).map(x => <button key={x} className="text" onClick={() => ukaz(x)}>{O.get(x)!.jmeno}</button>)}</dd></>}
-            {rodinyOsoby(o.id).map(r => { const p = partner(r, o.id); return p && <div key={r.id}><dt>{r.bezSvatby ? 'Rodič dítěte' : 'Manželství'}</dt><dd><button className="text" onClick={() => ukaz(p)}>{O.get(p)!.jmeno}</button>{r.svatba && <span className="tiche"> {kratce(r.svatba)}</span>}</dd></div>; })}
+            {rodinyOsoby(o.id).map(r => { const p = partner(r, o.id); return p && <div key={r.id}><dt>{r.bezSvatby ? 'Rodič dítěte' : 'Manželství'}</dt><dd><button className="text" onClick={() => ukaz(p)}>{O.get(p)!.jmeno}</button>{r.svatba && <span className="tiche"> {kratce(r.svatba)}</span>}{r.pozn && <span className="tiche"> {r.pozn}</span>}</dd></div>; })}
             {deti(o.id).length > 0 && <><dt>Děti</dt><dd>{deti(o.id).map(x => <button key={x} className="text" onClick={() => ukaz(x)}>{O.get(x)!.jmeno}</button>)}</dd></>}
           </dl>
           <div className="akce">
