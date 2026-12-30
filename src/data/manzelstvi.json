@@ -3286,6 +3286,21 @@
   ]
  },
  {
+  "id": "zd1vac-zd1vac_1",
+  "otec": "zd1vac",
+  "matka": "zd1vac_1",
+  "svatba": {
+   "text": "13. 2. 1765 Železnice",
+   "rok": 1765,
+   "typ": "přesně",
+   "datum": "1765-02-13"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N761"
+  ]
+ },
+ {
   "id": "krdor_1-krdor",
   "otec": "krdor_1",
   "matka": "krdor",

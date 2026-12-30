@@ -3804,7 +3804,9 @@
   "popis": "Lhota Bradlecká 27 (1776)",
   "stav": "P",
   "prameny": "187-2 sken 59, otec při křtu Jana; platí, je-li to křest Jana (446)",
-  "nalezy": [],
+  "nalezy": [
+   "N762"
+  ],
   "povolani": [],
   "mista": [
    "Lhota Bradlecká"
@@ -4957,6 +4959,7 @@
    "N733",
    "N745",
    "N760",
+   "N763",
    "N755"
   ],
   "povolani": [
@@ -22661,6 +22664,34 @@
   "jistota": "pravdepodobne"
  },
  {
+  "id": "zd1vac",
+  "jmeno": "Václav Ždárský ml.",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "po 13. 2. 1765",
+   "rok": 1765,
+   "typ": "po"
+  },
+  "popis": "Podůlší",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N761"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Ždárský",
+  "rokRazeni": 1731,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
   "id": "a1737_1",
   "jmeno": "Jiří Kazda",
   "pohlavi": "M",
@@ -22733,6 +22764,31 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Kopecký",
+  "rokRazeni": 1731,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "zd1vac_1",
+  "jmeno": "Anna Pospíšilová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "dcera Jana Pospíšila z Podůlší",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N761"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Pospíšilová",
   "rokRazeni": 1731,
   "rokOdhad": true,
   "pres": [],
