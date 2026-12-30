@@ -59,7 +59,7 @@ export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez,
               {detail > 0 && <>
                 <rect x={5} y={-15} width={27} height={30} rx={o.pohlavi === 'F' ? 13.5 : 4} className="cislo" /><text x={18.5} y={5.5} textAnchor="middle" className="cislo-t">{o.generace}</text>
                 <text x={39} y={detail === 1 ? 7 : -3} className="jm">{u.kopie ? '↗ ' : ''}{zkrat(o.jmeno, (detail === 1 ? 16 : 23) - (u.kopie ? 2 : 0))}</text>
-                {detail === 2 && <text x={39} y={13} className="roky">{leta(o)}</text>}
+                {detail === 2 && <text x={39} y={13} className="roky" {...(leta(o).length > 28 ? { textLength: 153, lengthAdjust: 'spacingAndGlyphs' as const } : {})}>{leta(o)}</text>}
               </>}
             </g>
             {detail === 2 && u.skupina && (u.pocet ?? 0) > 0 && !u.sbaleno && (
