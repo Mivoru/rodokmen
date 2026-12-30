@@ -596,12 +596,17 @@
  },
  {
   "rodina": "a446-a447",
-  "dite": "a223",
+  "dite": "ce1ann",
   "stav": "D"
  },
  {
   "rodina": "a446-a447",
-  "dite": "ce1ann",
+  "dite": "ce1kat",
+  "stav": "D"
+ },
+ {
+  "rodina": "a446-a447",
+  "dite": "a223",
   "stav": "D"
  },
  {
@@ -927,6 +932,21 @@
  {
   "rodina": "a860-a861",
   "dite": "ru5",
+  "stav": "P"
+ },
+ {
+  "rodina": "a860-a861",
+  "dite": "ru6",
+  "stav": "P"
+ },
+ {
+  "rodina": "a860-a861",
+  "dite": "ru7",
+  "stav": "P"
+ },
+ {
+  "rodina": "a860-a861",
+  "dite": "ru8",
   "stav": "P"
  },
  {
@@ -1705,9 +1725,64 @@
   "stav": "P"
  },
  {
-  "rodina": "a3422-x",
+  "rodina": "a3422-a3423",
+  "dite": "st1fr",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3422-a3423",
+  "dite": "st1am",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3422-a3423",
+  "dite": "st1jo",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3422-a3423",
+  "dite": "st1al",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3422-a3423",
+  "dite": "st1jd",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3422-a3423",
+  "dite": "st1jm",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3422-a3423",
+  "dite": "st1an",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3422-a3423",
+  "dite": "st1pr",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3422-a3423",
+  "dite": "st1te",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3422-a3423",
+  "dite": "st1ma",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3422-a3423",
   "dite": "a1711",
-  "stav": "D"
+  "stav": "P"
+ },
+ {
+  "rodina": "a3422-a3423",
+  "dite": "st1do",
+  "stav": "P"
  },
  {
   "rodina": "a3424-a3425",
@@ -2526,26 +2601,31 @@
  },
  {
   "rodina": "a854-a854_1",
+  "dite": "u0jos",
+  "stav": "D"
+ },
+ {
+  "rodina": "a854-a854_2",
   "dite": "u2d1",
   "stav": "D"
  },
  {
-  "rodina": "a854-a854_1",
+  "rodina": "a854-a854_2",
   "dite": "u2s1",
   "stav": "D"
  },
  {
-  "rodina": "a854-a854_1",
+  "rodina": "a854-a854_2",
   "dite": "u2d2",
   "stav": "D"
  },
  {
-  "rodina": "a854-a854_1",
+  "rodina": "a854-a854_2",
   "dite": "u2jos",
   "stav": "D"
  },
  {
-  "rodina": "a854-a854_1",
+  "rodina": "a854-a854_2",
   "dite": "u2mar",
   "stav": "D"
  },

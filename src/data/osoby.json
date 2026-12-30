@@ -1947,11 +1947,19 @@
    "datum": "1808-01-22",
    "misto": "Chotělice"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "nejspíš 17. 8. 1867 Chotělice, 61 let (P)",
+   "rok": 1867,
+   "typ": "asi",
+   "datum": "1867-08-17",
+   "misto": "Chotělice"
+  },
   "popis": "",
   "stav": "D",
-  "prameny": "10376/062; svatba 148-12 sken 161; „matka Anna“ v pozdějších zápisech je nejspíš třetí žena otce",
-  "nalezy": [],
+  "prameny": "10376/062; svatba 148-12 sken 161; „matka Anna“ v pozdějších zápisech je nejspíš třetí žena otce; úmrtí 148-3630 sken 125 (s. 245)",
+  "nalezy": [
+   "N853"
+  ],
   "povolani": [],
   "mista": [
    "Chotělice",
@@ -2054,8 +2062,10 @@
   },
   "popis": "Chotělice 31",
   "stav": "D",
-  "prameny": "křest 148-5 sken 40 (jméno matky v něm není); 148-12 sken 160",
-  "nalezy": [],
+  "prameny": "křest 148-5 sken 40 (jméno matky v něm není); 148-12 sken 160; křest 1777 je pochybný, viz 860; při svatbě dcery 1845 je psán jako domkář z Nevratic",
+  "nalezy": [
+   "N854"
+  ],
   "povolani": [],
   "mista": [
    "Chotělice"
@@ -3065,7 +3075,7 @@
   },
   "popis": "baráčník, Chotělice 7, 36, 53, 56",
   "stav": "D",
-  "prameny": "148-12 sken 159; křest v originálu 148-4 sken 295 (s. 451); věk 48 let při svatbě 1824 sedí; svatba 1801: 153A-3547 sken 9 (s. 12), skoták; úmrtí 148-16 sken 132 (s. 328)",
+  "prameny": "148-12 sken 159; křest v originálu 148-4 sken 295 (s. 451); věk 48 let při svatbě 1824 sedí; svatba 1801: 153A-3547 sken 9 (s. 12), skoták; úmrtí 148-16 sken 132 (s. 328); 1. svatba 153A-3547 sken 7 (s. 8)",
   "nalezy": [
    "N828"
   ],
@@ -3266,20 +3276,31 @@
   "generace": 9,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
-  "umrti": null,
+  "narozeni": {
+   "text": "asi 1751 (věk při úmrtí, P)",
+   "rok": 1751,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "nejspíš 11. 7. 1813 Starý Bydžov 63, 62 let (P)",
+   "rok": 1813,
+   "typ": "asi",
+   "datum": "1813-07-11",
+   "misto": "Starý Bydžov 63"
+  },
   "popis": "Starý Bydžov 36",
   "stav": "P",
-  "prameny": "148-11 sken 123 (dům 36 souhlasí); 10374/017; ve smidarské farnosti nekřtěn",
-  "nalezy": [],
+  "prameny": "148-11 sken 123 (dům 36 souhlasí); 10374/017; ve smidarské farnosti nekřtěn; úmrtí 153A-3553 sken 20 (s. 35); POCHYBNÉ: v č. 36 zemřeli 1789 a 1790 dva malí synové Václavové, předek 430 tedy nemusí být jeho syn",
+  "nalezy": [
+   "N851"
+  ],
   "povolani": [],
   "mista": [
    "Starý Bydžov",
    "Smidary"
   ],
   "prijmeni": "Rosůlek",
-  "rokRazeni": 1754,
-  "rokOdhad": true,
+  "rokRazeni": 1751,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -3302,7 +3323,7 @@
   "umrti": null,
   "popis": "Starý Bydžov 36",
   "stav": "P",
-  "prameny": "r. 1781 matka psaná Magdalena; 148-11 sken 123; křest rejstřík 148-3 sken 29; originál křtu 148-3 sken 264 (s. 405)",
+  "prameny": "r. 1781 matka psaná Magdalena; 148-11 sken 123; křest rejstřík 148-3 sken 29; originál křtu 148-3 sken 264 (s. 405); rodičovství k 430 je pochybné, viz 860",
   "nalezy": [
    "270"
   ],
@@ -3932,8 +3953,8 @@
    "typ": "před"
   },
   "popis": "sedlák, Nemyčeves 74; r. 1790 č. 61 (přečíslováno)",
-  "stav": "P",
-  "prameny": "112-5 sken 26; vnoučata udávají dům 21; 112-2 sken 46",
+  "stav": "D",
+  "prameny": "112-5 sken 26; vnoučata udávají dům 21; 112-2 sken 46; otec Anny (447) výslovně při křtu vnučky Kateřiny 21. 3. 1818, 187-4 sken 111 (s. 211)",
   "nalezy": [],
   "povolani": [
    "sedlák"
@@ -3945,7 +3966,7 @@
   "rokRazeni": 1752,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a895",
@@ -4674,21 +4695,31 @@
   "generace": 10,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
-  "umrti": null,
+  "narozeni": {
+   "text": "nejspíš křest 18. 4. 1757 Hlušice (P)",
+   "rok": 1757,
+   "typ": "asi",
+   "datum": "1757-04-18",
+   "misto": "Hlušice"
+  },
+  "umrti": {
+   "text": "po 28. 9. 1791",
+   "rok": 1791,
+   "typ": "po"
+  },
   "popis": "z Hlušiček",
   "stav": "D",
-  "prameny": "148-11 sken 122 (s. 237); matka při křtu Kateřiny, 148-5 sken 66 (s. 77)",
+  "prameny": "148-11 sken 122 (s. 237); matka při křtu Kateřiny, 148-5 sken 66 (s. 77); 2. svatba 153A-3547 sken 4 (s. 3); křest rejstřík 148-4 sken 52",
   "nalezy": [
    "N839"
   ],
   "povolani": [],
   "mista": [
+   "Hlušice",
    "Starý Bydžov"
   ],
   "prijmeni": "Štěpánová",
-  "rokRazeni": 1750,
-  "rokOdhad": true,
+  "rokRazeni": 1757,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -4975,7 +5006,7 @@
    "Starý Bydžov"
   ],
   "prijmeni": "Rosůlek",
-  "rokRazeni": 1726,
+  "rokRazeni": 1723,
   "rokOdhad": true,
   "pres": [
    "a860"
@@ -5984,19 +6015,45 @@
    "rok": 1776,
    "typ": "po"
   },
-  "popis": "Hlušičky (Malé Hlušice)",
+  "popis": "Hlušičky (Malé Hlušice), nejspíš dříve Hlušice",
   "stav": "D",
   "prameny": "148-11 sken 122 (s. 237), otec nevěsty Anny",
   "nalezy": [],
   "povolani": [],
   "mista": [
-   "Malé Hlušice"
+   "Malé Hlušice",
+   "Hlušice"
   ],
   "prijmeni": "Štěpán",
-  "rokRazeni": 1722,
+  "rokRazeni": 1715,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
+ },
+ {
+  "id": "a3423",
+  "jmeno": "Marie Anna",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 3423,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Hlušice",
+  "stav": "P",
+  "prameny": ", rodné příjmení neznámé; matka při křtu Anny Anežky 1757, rejstřík 148-4 sken 52",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Anna",
+  "rokRazeni": 1715,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a3424",
@@ -15019,6 +15076,77 @@
  },
  {
   "id": "a854_1",
+  "jmeno": "Anna Rodrová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1775",
+   "rok": 1775,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "23. 10. 1800 Starý Bydžov 2",
+   "rok": 1800,
+   "typ": "přesně",
+   "datum": "1800-10-23",
+   "misto": "Starý Bydžov 2"
+  },
+  "popis": "dcera zemřelého Jana Rodra ze Starého Bydžova; zemřela náhle na mrtvici",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N849"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Rodrová",
+  "rokRazeni": 1775,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "u0jos",
+  "jmeno": "Josef Sušír",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi únor 1797",
+   "rok": 1797,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "9. 6. 1797 Starý Bydžov 2",
+   "rok": 1797,
+   "typ": "přesně",
+   "datum": "1797-06-09",
+   "misto": "Starý Bydžov 2"
+  },
+  "popis": "zemřel v 17 týdnech",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N849"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sušír",
+  "rokRazeni": 1797,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a854_2",
   "jmeno": "Dorota Zdeňková",
   "pohlavi": "F",
   "predek": false,
@@ -15227,7 +15355,7 @@
   "jistota": "dolozeno"
  },
  {
-  "id": "a854_2",
+  "id": "a854_3",
   "jmeno": "Anna Vovsová",
   "pohlavi": "F",
   "predek": false,
@@ -20187,6 +20315,117 @@
   "jistota": "pravdepodobne"
  },
  {
+  "id": "ru6",
+  "jmeno": "Václav Rosůlek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 30. 5. 1789 Starý Bydžov 36",
+   "rok": 1789,
+   "typ": "asi",
+   "datum": "1789-05-30",
+   "misto": "Starý Bydžov 36"
+  },
+  "umrti": {
+   "text": "20. 6. 1789 Starý Bydžov 36",
+   "rok": 1789,
+   "typ": "přesně",
+   "datum": "1789-06-20",
+   "misto": "Starý Bydžov 36"
+  },
+  "popis": "zemřel ve třech týdnech",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N852"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Rosůlek",
+  "rokRazeni": 1789,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "ru7",
+  "jmeno": "Václav Rosůlek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 2. 9. 1790 Starý Bydžov 36",
+   "rok": 1790,
+   "typ": "asi",
+   "datum": "1790-09-02",
+   "misto": "Starý Bydžov 36"
+  },
+  "umrti": {
+   "text": "18. 9. 1790 Starý Bydžov 36",
+   "rok": 1790,
+   "typ": "přesně",
+   "datum": "1790-09-18",
+   "misto": "Starý Bydžov 36"
+  },
+  "popis": "zemřel v 16 dnech",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N852"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Rosůlek",
+  "rokRazeni": 1790,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "ru8",
+  "jmeno": "František Rosůlek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 25. 2. 1797 Starý Bydžov 36",
+   "rok": 1797,
+   "typ": "asi",
+   "datum": "1797-02-25",
+   "misto": "Starý Bydžov 36"
+  },
+  "umrti": {
+   "text": "18. 3. 1797 Starý Bydžov 36",
+   "rok": 1797,
+   "typ": "přesně",
+   "datum": "1797-03-18",
+   "misto": "Starý Bydžov 36"
+  },
+  "popis": "zemřel ve třech týdnech",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N852"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Rosůlek",
+  "rokRazeni": 1797,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
   "id": "ru1_1",
   "jmeno": "Jan Hollmann",
   "pohlavi": "M",
@@ -22757,7 +22996,13 @@
   "generace": 7,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "křest 2. 1. 1816 Lhota Bradlecká 32",
+   "rok": 1816,
+   "typ": "přesně",
+   "datum": "1816-01-02",
+   "misto": "Lhota Bradlecká 32"
+  },
   "umrti": {
    "text": "po 26. 4. 1841",
    "rok": 1841,
@@ -22767,13 +23012,50 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "86"
+   "86",
+   "N847"
   ],
   "povolani": [],
-  "mista": [],
+  "mista": [
+   "Lhota Bradlecká"
+  ],
   "prijmeni": "Červená",
-  "rokRazeni": 1808,
-  "rokOdhad": true,
+  "rokRazeni": 1816,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ce1kat",
+  "jmeno": "Kateřina Červená",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 21. 3. 1818 Lhota Bradlecká 32",
+   "rok": 1818,
+   "typ": "přesně",
+   "datum": "1818-03-21",
+   "misto": "Lhota Bradlecká 32"
+  },
+  "umrti": {
+   "text": "nejspíš po 5. 5. 1841",
+   "rok": 1841,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N848"
+  ],
+  "povolani": [],
+  "mista": [
+   "Lhota Bradlecká"
+  ],
+  "prijmeni": "Červená",
+  "rokRazeni": 1818,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -27415,6 +27697,385 @@
   "prijmeni": "Karásek",
   "rokRazeni": 1685,
   "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a1711_1",
+  "jmeno": "Jan Jeřábek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1761",
+   "rok": 1761,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "nejspíš 21. 3. 1812 Starý Bydžov 61",
+   "rok": 1812,
+   "typ": "asi",
+   "datum": "1812-03-21",
+   "misto": "Starý Bydžov 61"
+  },
+  "popis": "chalupník",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N850"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Jeřábek",
+  "rokRazeni": 1761,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "st1fr",
+  "jmeno": "František Václav Štěpán",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 13. 8. 1741 Hlušice",
+   "rok": 1741,
+   "typ": "přesně",
+   "datum": "1741-08-13",
+   "misto": "Hlušice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N855"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Štěpán",
+  "rokRazeni": 1741,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "st1am",
+  "jmeno": "Anna Marie Štěpánová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 21. 8. 1742 Hlušice",
+   "rok": 1742,
+   "typ": "přesně",
+   "datum": "1742-08-21",
+   "misto": "Hlušice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N855"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Štěpánová",
+  "rokRazeni": 1742,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "st1jo",
+  "jmeno": "Josef Henrich Štěpán",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 14. 3. 1744 Hlušice",
+   "rok": 1744,
+   "typ": "přesně",
+   "datum": "1744-03-14",
+   "misto": "Hlušice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N855"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Štěpán",
+  "rokRazeni": 1744,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "st1al",
+  "jmeno": "Alžběta Dorota Štěpánová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 4. 11. 1745 Hlušice",
+   "rok": 1745,
+   "typ": "přesně",
+   "datum": "1745-11-04",
+   "misto": "Hlušice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N855"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Štěpánová",
+  "rokRazeni": 1745,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "st1jd",
+  "jmeno": "Jan Dominik Štěpán",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 5. 8. 1747 Hlušice",
+   "rok": 1747,
+   "typ": "přesně",
+   "datum": "1747-08-05",
+   "misto": "Hlušice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N855"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Štěpán",
+  "rokRazeni": 1747,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "st1jm",
+  "jmeno": "Jan Michal Štěpán",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 13. 8. 1748 Hlušice",
+   "rok": 1748,
+   "typ": "přesně",
+   "datum": "1748-08-13",
+   "misto": "Hlušice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N855"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Štěpán",
+  "rokRazeni": 1748,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "st1an",
+  "jmeno": "Antonín Štěpán",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 22. 11. 1750 Hlušice",
+   "rok": 1750,
+   "typ": "přesně",
+   "datum": "1750-11-22",
+   "misto": "Hlušice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N855"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Štěpán",
+  "rokRazeni": 1750,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "st1pr",
+  "jmeno": "Prokop Antonín Štěpán",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 2. 5. 1753 Hlušice",
+   "rok": 1753,
+   "typ": "přesně",
+   "datum": "1753-05-02",
+   "misto": "Hlušice"
+  },
+  "umrti": null,
+  "popis": "dvojče",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N855"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Štěpán",
+  "rokRazeni": 1753,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "st1te",
+  "jmeno": "Terezie Marie Štěpánová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 2. 5. 1753 Hlušice",
+   "rok": 1753,
+   "typ": "přesně",
+   "datum": "1753-05-02",
+   "misto": "Hlušice"
+  },
+  "umrti": null,
+  "popis": "dvojče",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N855"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Štěpánová",
+  "rokRazeni": 1753,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "st1ma",
+  "jmeno": "Magdalena Štěpánová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 27. 9. 1755 Hlušice",
+   "rok": 1755,
+   "typ": "přesně",
+   "datum": "1755-09-27",
+   "misto": "Hlušice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N855"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Štěpánová",
+  "rokRazeni": 1755,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "st1do",
+  "jmeno": "Dorota Štěpánová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 29. 1. 1759 Hlušice",
+   "rok": 1759,
+   "typ": "přesně",
+   "datum": "1759-01-29",
+   "misto": "Hlušice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N855"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hlušice"
+  ],
+  "prijmeni": "Štěpánová",
+  "rokRazeni": 1759,
   "pres": [],
   "jistota": "pravdepodobne"
  }

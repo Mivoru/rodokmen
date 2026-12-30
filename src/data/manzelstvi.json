@@ -1155,10 +1155,14 @@
   "nalezy": []
  },
  {
-  "id": "a3422-x",
+  "id": "a3422-a3423",
   "otec": "a3422",
-  "matka": null,
-  "svatba": null,
+  "matka": "a3423",
+  "svatba": {
+   "text": "nejspíš před 13. 8. 1741",
+   "rok": 1741,
+   "typ": "před"
+  },
   "stav": "D",
   "nalezy": []
  },
@@ -2519,6 +2523,22 @@
   "otec": "a854",
   "matka": "a854_1",
   "svatba": {
+   "text": "5. 11. 1796 Starý Bydžov",
+   "rok": 1796,
+   "typ": "přesně",
+   "datum": "1796-11-05",
+   "misto": "Starý Bydžov"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N849"
+  ]
+ },
+ {
+  "id": "a854-a854_2",
+  "otec": "a854",
+  "matka": "a854_2",
+  "svatba": {
    "text": "16. 7. 1812",
    "rok": 1812,
    "typ": "přesně",
@@ -2531,9 +2551,9 @@
   ]
  },
  {
-  "id": "a854-a854_2",
+  "id": "a854-a854_3",
   "otec": "a854",
-  "matka": "a854_2",
+  "matka": "a854_3",
   "svatba": {
    "text": "2. 2. 1824 Chotělice 56",
    "rok": 1824,
@@ -3733,6 +3753,22 @@
   "stav": "P",
   "nalezy": [
    "N841"
+  ]
+ },
+ {
+  "id": "a1711_1-a1711",
+  "otec": "a1711_1",
+  "matka": "a1711",
+  "svatba": {
+   "text": "28. 9. 1791 Starý Bydžov 34",
+   "rok": 1791,
+   "typ": "přesně",
+   "datum": "1791-09-28",
+   "misto": "Starý Bydžov 34"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N850"
   ]
  }
 ]
