@@ -2058,11 +2058,11 @@
   "predek": 431
  },
  "N643": {
-  "nadpis": "Matěj Erban, otec Josefa (870)",
+  "nadpis": "Matěj Erban z Robous",
   "stav": "P",
-  "text": "Roku 1767 byl svědkem svatby Josef, syn Matěje Erbana z Robous. Je to nejspíš Josef Erban (870), jeho otcem by pak byl Matěj Erban (1740).",
-  "zdroj": "70-19 sken 100 (s. 49)",
-  "predek": 1740
+  "text": "Příbuzný Josefa (870), svědek na jeho svatbě 6. 11. 1764. S manželkou Kateřinou měl děti Jana (1746), Josefa (1748), Tomáše (1750), Dorotu (1753) a Alžbětu (1755). Nejdřív byl pokládán za Josefova otce, svatební zápis to vyvrátil.",
+  "zdroj": "70-19 skeny 10, 17, 19, 25, 30, 95 a 100",
+  "predek": 870
  },
  "N644": {
   "nadpis": "Magdalena Hošková (431)",
@@ -2106,12 +2106,19 @@
   "zdroj": "70-19 sken 104 (s. 56), skeny 100–103",
   "predek": 1742
  },
- "N651": {
-  "nadpis": "Matěj Erban (1740): úmrtí",
+ "N650": {
+  "nadpis": "Jan Erban × Anna Škrutová",
   "stav": "P",
-  "text": "Zemřel mezi 28. 7. 1768, kdy byl svědkem na svatbě Jana Erbana, a 28. 1. 1770, kdy je svědkyní Dorota, dcera po Matěji Erbanovi z Robous. Platí, pokud jde o jednoho muže toho jména. Dorota je pak sestra Josefa Erbana (870).",
+  "text": "bratr Josefa (870): svatba 28. 7. 1768, Jan, syn zemřelého Josefa Erbana, a Anna, dcera zemřelého Jana Škruty, oba z Robous. Svědkem Matěj Erban. Vdova Dorota po Josefu Erbanovi (1741) žila ještě 26. 5. 1766.",
+  "zdroj": "70-19 sken 103 (s. 54), sken 60 (s. 112)",
+  "predek": 870
+ },
+ "N651": {
+  "nadpis": "Matěj Erban z Robous: úmrtí",
+  "stav": "P",
+  "text": "Zemřel mezi 28. 7. 1768, kdy byl svědkem na svatbě Jana Erbana, a 28. 1. 1770, kdy je svědkyní Dorota, dcera po Matěji Erbanovi z Robous. Platí, pokud jde o jednoho muže toho jména.",
   "zdroj": "70-19 sken 103 (s. 54), sken 106 (s. 60)",
-  "predek": 1740
+  "predek": 870
  },
  "N652": {
   "nadpis": "Jiří Křišpín (1738): Robousy 1748",
@@ -2135,10 +2142,10 @@
   "predek": 1736
  },
  "N657": {
-  "nadpis": "Josef Erban (870): dva možní muži",
-  "stav": "P",
-  "text": "V Robousích žili současně aspoň dva Josefové Erbanové: syn Matěje (svědek 1767) a syn zemřelého Jana, který se 24. 11. 1765 oženil s Ludmilou Drbohlavovou z Robouské Lhoty. Sedlák z č. 23, manžel Alžběty Regmanové, je nejspíš syn Matějův, ale rozhodne až zápis o jejich svatbě (1771–1773, matrika 70-20).",
-  "zdroj": "70-19 skeny 97 a 100",
+  "nadpis": "Josef Erban (870): který z Josefů",
+  "stav": "D",
+  "text": "V Robousích žilo současně několik Josefů Erbanů: syn Josefa (náš předek), syn Matěje (* 1748, svědek 1767) a syn zemřelého Jana, krejčí, který se 24. 11. 1765 oženil s Ludmilou Drbohlavovou z Robouské Lhoty. Který z nich si vzal Alžbětu Regmanovou, rozhodl zápis o svatbě 6. 11. 1764: Josef, syn Josefa.",
+  "zdroj": "70-19 skeny 95, 97 a 100",
   "predek": 870
  },
  "N660": {
@@ -2151,15 +2158,8 @@
  "N662": {
   "nadpis": "Josef Erban (870): krejčí a sedlák rozlišeni",
   "stav": "P",
-  "text": "Krejčí Josef Erban se 12. 2. 1774 oženil jako vdovec s Kateřinou, dcerou Jana Erbana ze Lhoty; je to tedy nejspíš ženich z 24. 11. 1765, syn Jana. Sedlák Josef z č. 23, manžel Alžběty Regmanové, tak zbývá jako syn Matěje (1740).",
+  "text": "Krejčí Josef Erban se 12. 2. 1774 oženil jako vdovec s Kateřinou, dcerou Jana Erbana ze Lhoty; je to tedy nejspíš ženich z 24. 11. 1765, syn Jana. Sedlák Josef z č. 23, manžel Alžběty Regmanové, tak je jiný muž, podle svatby 1764 syn Josefa staršího (1740).",
   "zdroj": "70-20 sken 82 (s. 8), 70-19 skeny 97 a 100",
-  "predek": 870
- },
- "N663": {
-  "nadpis": "Alžběta Erbanová × Jiří Koutský",
-  "stav": "P",
-  "text": "nejspíš sestra Josefa (870): svatba 17. 1. 1780, Dílce 9, Jiří, syn Václava Koutského, a Alžběta, dcera zemřelého Matěje Erbana, poddaní panství Kumburk; svědkové Josef Pecháček, František Jandourek a Františka Marková. Dcera Anna * 9. 11. 1781 Dílce 9.",
-  "zdroj": "70-20 sken 90 (s. 25), sken 46 (s. 84–85)",
   "predek": 870
  },
  "N665": {
@@ -2183,19 +2183,12 @@
   "zdroj": "118-7 sken 13 (s. 17–18)",
   "predek": 431
  },
- "N668": {
-  "nadpis": "Jan Erban (* 1746)",
+ "N669": {
+  "nadpis": "Kateřina Erbanová, manželka Matěje",
   "stav": "P",
-  "text": "nejspíš bratr Josefa (870): narozen 11. 3., křest 12. 3. 1746 Robousy, otec Matěj Erban, matka Kateřina; kmotr Tomáš Hurych, svědkové Václav Šmejda a Ludmila Poláková. Není jisté, zda jde o pozdějšího sedláka Jana Erbana z č. 21; tam žila rodina po sedláku Josefu Erbanovi, který měl také syna Jana (* 16. 6. 1746).",
+  "text": "Manželka Matěje Erbana z Robous, doložena jako matka při křtech 1746–1755. Není předkyní, matkou Josefa (870) byla nejspíš Dorota (1741).",
   "zdroj": "70-19 sken 10 (s. 12)",
   "predek": 870
- },
- "N669": {
-  "nadpis": "Kateřina Erbanová (1741)",
-  "stav": "P",
-  "text": "manželka Matěje Erbana (1740), doložena jako matka při křtu Jana 12. 3. 1746 v Robousích; nejspíš i matka Josefa (870), jehož křest je starší nebo mladší. Rodné příjmení neznámé.",
-  "zdroj": "70-19 sken 10 (s. 12)",
-  "predek": 1741
  },
  "N671": {
   "nadpis": "Jan Regman (1742): sedlák z č. 23, úmrtí",
@@ -2226,9 +2219,9 @@
   "predek": 869
  },
  "N676": {
-  "nadpis": "Josef Erban (870): křest",
+  "nadpis": "Josef Erban (* 1748), syn Matěje",
   "stav": "P",
-  "text": "Narozen 14. 12., křest 15. 12. 1748 Robousy, otec Matěj Erban, matka Kateřina; kmotr Tomáš Hurych, svědkové Václav Šmejda a Dorota Erbanová. Tentýž kmotr a svědek byli u bratra Jana 1746. Jiní Josefové z Robous jsou synové Jana (* 1744 a * 1749), z nich pochází krejčí. Při narození prvního syna 1773 by mu bylo 24 let.",
+  "text": "Narozen 14. 12., křest 15. 12. 1748 Robousy, otec Matěj Erban, matka Kateřina; kmotr Tomáš Hurych, svědkové Václav Šmejda a Dorota Erbanová. Dříve pokládán za křest předka Josefa (870); svatba z roku 1764 i věk při úmrtí 1808 ukazují, že jde o jiného Josefa.",
   "zdroj": "70-19 sken 17 (s. 26)",
   "predek": 870
  },
@@ -2238,13 +2231,6 @@
   "text": "bratr Alžběty (869): narozen 21. 1., křest 22. 1. 1750 Robousy, otec Jiří Křišpín, matka Magdalena; kmotr Jan Škruta, svědkové Jiří Hurych a Alžběta Suvová(?) z Řehče.",
   "zdroj": "70-19 sken 19 (s. 30)",
   "predek": 869
- },
- "N678": {
-  "nadpis": "Tomáš Erban (* 1750)",
-  "stav": "P",
-  "text": "bratr Josefa (870): narozen 5. 9., křest 6. 9. 1750 Robousy, otec Matěj Erban, matka Kateřina; kmotr Tomáš Hurych, svědkové Václav Šmejda a Anna Poláková z Moravčic.",
-  "zdroj": "70-19 sken 19 (s. 31)",
-  "predek": 870
  },
  "N679": {
   "nadpis": "Anna Čendelínová (865)",
@@ -2274,13 +2260,6 @@
   "zdroj": "70-19 sken 22 (s. 37)",
   "predek": 869
  },
- "N683": {
-  "nadpis": "Dorota Erbanová, provdaná Štolbová",
-  "stav": "P",
-  "text": "nejspíš sestra Josefa (870): 5. 10. 1776 se v Robousích provdala za Josefa Štolbu, mládence, syna tesaře Josefa Štolby z Dílců 17. Je psána jako dcera po zemřelém Matěji Erbanovi, krejčím. Pokud jde o téhož Matěje (1740), byl krejčím; jméno i to, že už nežil, souhlasí.",
-  "zdroj": "70-20 sken 85 (s. 14)",
-  "predek": 870
- },
  "N684": {
   "nadpis": "Jiří Ždárský (868) × Alžběta Křišpínová (869): svatba",
   "stav": "D",
@@ -2308,13 +2287,6 @@
   "text": "sestra Jana (434): narozena 1. 1., křest 2. 1. 1780 Robousy 27, otec Jiří Ždárský, šenkýř, matka Alžběta rozená Křišpínová; kmotra vdova Anna Hecková(?) z Jičína, svědkové Josef Šádek, domkář, a Anna, žena učitele Ignáce Frantze. Nejspíš zemřela malá, protože už 1783 byla křtěna další Anna.",
   "zdroj": "70-20 sken 36 (s. 64)",
   "predek": 434
- },
- "N689": {
-  "nadpis": "Dorota Erbanová (* 1753)",
-  "stav": "P",
-  "text": "sestra Josefa (870): křest 16. 1. 1753 Robousy, otec Matěj Erban, matka Kateřina; kmotra Dorota Víchová, svědkové Dorota, žena Václava Erbana, a Tomáš Hurych. Je to nejspíš Dorota, která se 5. 10. 1776 provdala za Josefa Štolbu z Dílců.",
-  "zdroj": "70-19 sken 25 (s. 42)",
-  "predek": 870
  },
  "N690": {
   "nadpis": "Josef Klobouček (* 1780)",
@@ -2350,13 +2322,6 @@
   "text": "nevlastní sestra Alžběty (871): narozena 29. 6., křest 30. 6. 1771 Robousy 23, otec sedlák Jan Regman, matka Kateřina, dcera Josefa Novotného. Jan Regman (1742) byl tedy naživu ještě v létě 1771 a zemřel mezi 30. 6. 1771 a 11. 1. 1773.",
   "zdroj": "70-20 sken 7 (s. 7)",
   "predek": 871
- },
- "N697": {
-  "nadpis": "Alžběta Erbanová (* 1755)",
-  "stav": "P",
-  "text": "nejspíš sestra Josefa (870), pozdější manželka Jiřího Koutského z Dílců 9 (svatba 17. 1. 1780): křest 26. 7. 1755 Robousy jako Alžběta Anna, otec Matěj Erban, matka Kateřina; kmotra Dorota Víchová, svědkové Dorota Erbanová a Tomáš Hurych.",
-  "zdroj": "70-19 sken 30 (s. 53)",
-  "predek": 870
  },
  "N698": {
   "nadpis": "Josef Křišpín (* 1755)",
@@ -2471,17 +2436,10 @@
   "predek": 1738
  },
  "N724": {
-  "nadpis": "Kateřina Erbanová (1741): možné úmrtí",
+  "nadpis": "Kateřina Erbanová: možné úmrtí",
   "stav": "P",
-  "text": "Dne 22. 2. 1786 zemřela v Robousích č. 22 Kateřina Erbanová, 60 let (* asi 1726). Věkem může být vdovou po Matěji Erbanovi (1740), zápis ale manžela neuvádí a v obci žily i jiné Kateřiny Erbanové.",
+  "text": "Dne 22. 2. 1786 zemřela v Robousích č. 22 Kateřina Erbanová, 60 let (* asi 1726). Věkem může být vdovou po Matěji Erbanovi, zápis ale manžela neuvádí a v obci žily i jiné Kateřiny Erbanové.",
   "zdroj": "70-25 sken 21 (s. 4)",
-  "predek": 1741
- },
- "N725": {
-  "nadpis": "Jan Erban (* 1746): úmrtí",
-  "stav": "P",
-  "text": "nejspíš bratr Josefa (870): 6. 2. 1785 zemřel v Robousích č. 20 Jan Erban, 38 let, na horkou nemoc; věk odpovídá Janovi, synu Matěje, křtěnému 12. 3. 1746. Zanechal těhotnou vdovu Kateřinu rozenou Jandourkovou, dcera Anna byla křtěna 28. 8. 1785 v č. 21 jako pohrobek.",
-  "zdroj": "70-25 skeny 20 (s. 2) a 6 (s. 6)",
   "predek": 870
  },
  "N726": {
@@ -2536,7 +2494,7 @@
  "N740": {
   "nadpis": "Josef Erban (870): úmrtí",
   "stav": "D",
-  "text": "Dne 4. 4. 1808 zemřel v Robousích č. 26 sedlák Josef Erban, na vodnatelnost, v zápisu 70 let. Je to manžel Alžběty Regmanové z č. 23: mezi lety 1796 a 1807 se domy ve střední části vsi přečíslovaly o tři (sedlák Havel z č. 20 na 23, sedláci Erbanové z č. 21 na 24), takže někdejší č. 23 odpovídá č. 26. Tam zemřela i vdova Alžběta. Věk by dával narození asi 1738, křest z 15. 12. 1748 k němu nesedí; původ od Matěje Erbana (1740) tedy zůstává jen pravděpodobný.",
+  "text": "Dne 4. 4. 1808 zemřel v Robousích č. 26 sedlák Josef Erban, na vodnatelnost, v zápisu 70 let. Je to manžel Alžběty Regmanové z č. 23: mezi lety 1796 a 1807 se domy ve střední části vsi přečíslovaly o tři (sedlák Havel z č. 20 na 23, sedláci Erbanové z č. 21 na 24), takže někdejší č. 23 odpovídá č. 26. Tam zemřela i vdova Alžběta. Věk by dával narození asi 1738, křest z 15. 12. 1748 patří jinému Josefovi; křtěn byl tedy ještě před začátkem dochované robouské matriky, jako syn Josefa Erbana staršího (1740).",
   "zdroj": "70-34 sken 100 (s. 23); přečíslování skeny 90, 92, 100, 101 a 102",
   "predek": 870
  },
@@ -2560,6 +2518,13 @@
   "text": "nejspíš dcera Jana (434) a Kateřiny (435), sestra Anny (217): † 24. 5. 1807 Robousy 43, půl roku, dítě baráčníka Jana Ždárského. Záznam 'Kateřina, list 22' v rejstříku úmrtí tedy nepatří předkyni 435.",
   "zdroj": "70-34 sken 100 (s. 22)",
   "predek": 217
+ },
+ "N744": {
+  "nadpis": "Dorota Erbanová (1741): úmrtí",
+  "stav": "P",
+  "text": "Dne 4. 4. 1796 zemřela v Robousích č. 21 Dorota Erbanová, 85 let, vdova po sedláku Josefu Erbanovi. Narozena asi 1711. Nejspíš manželka Josefa staršího (1740) a častá kmotra z křtů čtyřicátých a padesátých let.",
+  "zdroj": "70-34 sken 92 (s. 7)",
+  "predek": 1741
  },
  "N745": {
   "nadpis": "Josef Ždárský z Podůlší (* asi 1761)",
@@ -2611,11 +2576,11 @@
   "predek": 434
  },
  "N758": {
-  "nadpis": "Kateřina Erbanová (1741): druhá možnost úmrtí",
+  "nadpis": "Kateřina Erbanová: druhá možnost úmrtí",
   "stav": "P",
-  "text": "Vedle Kateřiny Erbanové z č. 22 († 22. 2. 1786, 60 let) přichází v úvahu i podruhyně Kateřina Erbanová, † 11. 3. 1791 Robousy 13, 70 let (* asi 1721). Ani jeden zápis neuvádí manžela, nelze tedy rozhodnout, která byla vdovou po Matěji Erbanovi (1740).",
+  "text": "Vedle Kateřiny Erbanové z č. 22 († 22. 2. 1786, 60 let) přichází v úvahu i podruhyně Kateřina Erbanová, † 11. 3. 1791 Robousy 13, 70 let (* asi 1721). Ani jeden zápis neuvádí manžela, nelze tedy rozhodnout, která byla vdovou po Matěji Erbanovi.",
   "zdroj": "70-34 sken 89 (s. 1)",
-  "predek": 1741
+  "predek": 870
  },
  "N759": {
   "nadpis": "Anna Ždárská, provdaná Kopecká",
@@ -2651,5 +2616,117 @@
   "text": "Dne 28. 6. 1761 se vdovec Jan Ždárský z Podůlší oženil s Alžbětou, dcerou Tomáše Víta; svědčil jeho syn Jan a Václav Ždárský (nejspíš 1736). Janova dcera Ludmila se 26. 11. 1761 vdala za vdovce Jana Dufka z Dolního Zámezí; svědčili Václav Ždárský a jeho dcera Anna. Časté svědectví napovídá, že Jan a Václav mohli být příbuzní, snad bratři; doklad chybí.",
   "zdroj": "187-7 sken 45",
   "predek": 1736
+ },
+ "N765": {
+  "nadpis": "Jan Křišpín (* 1750): úmrtí",
+  "stav": "D",
+  "text": "bratr Alžběty (869), křtěný 22. 1. 1750: zemřel 6. 9. 1750 v Robousích, tři čtvrtě roku.",
+  "zdroj": "70-19 sken 111 (úmrtí s. 6)",
+  "predek": 869
+ },
+ "N766": {
+  "nadpis": "Jan Křišpín (* 1754): úmrtí",
+  "stav": "P",
+  "text": "bratr Alžběty (869), křtěný 30. 4. 1754: zemřel 25. 6. 1754 v Robousích; zápis uvádí 10 neděl a otce nejmenuje, od křtu uplynulo 8 týdnů.",
+  "zdroj": "70-19 sken 113 (úmrtí s. 11)",
+  "predek": 869
+ },
+ "N767": {
+  "nadpis": "Dorota Regmanová (1743): úmrtí",
+  "stav": "P",
+  "text": "Dne 26. 4. 1760 pohřbena v Robousích Dorota Rejmanová, 42 let (čtení věku není zcela jisté, možná 72), zaopatřena svátostmi. Nejspíš první manželka Jana Regmana (1742), který byl v lednu 1769 vdovcem; narodila se tedy asi 1718. Zápis manžela nejmenuje. O dva dny dříve byl pohřben Matěj Rejman z Robous, 40 let, zřejmě Janův příbuzný.",
+  "zdroj": "70-19 sken 119 (úmrtí s. 23)",
+  "predek": 1743
+ },
+ "N768": {
+  "nadpis": "Václav Ždárský, rychtář v Robousích: úmrtí",
+  "stav": "P",
+  "text": "Václav Ždárský z Robous zemřel 5. 5. 1758, 43 let (* asi 1715), nejspíš rychtář doložený ještě 18. 3. 1758. Na jaře 1758 umíralo v Robousích a okolí nápadně mnoho dospělých, často po několika denně, zřejmě při nakažlivé nemoci za sedmileté války. S naším Václavem (1736) z Podůlší nejde o téhož člověka.",
+  "zdroj": "70-19 skeny 117 a 118 (úmrtí s. 19–20)",
+  "predek": 1736
+ },
+ "N769": {
+  "nadpis": "Jan Erban z Robous: úmrtí",
+  "stav": "P",
+  "text": "Jan Erban zemřel 13. 2. 1760 v Robousích, 59 let (* asi 1701). Podle věku by mohl být starším bratrem Josefa Erbana (1740), vztah ale doložen není.",
+  "zdroj": "70-19 sken 119 (úmrtí s. 22)",
+  "predek": 1740
+ },
+ "N770": {
+  "nadpis": "Magdalena Křišpínová (1739): úmrtí",
+  "stav": "D",
+  "text": "Zemřela nebo byla pohřbena 6. 5. 1764 v Robousích jako manželka Jiřího Křišpína (1738), zaopatřena svátostmi, 33 let. Udaný věk je zřejmě podhodnocený, protože první známé dítě se jí narodilo v listopadu 1747. Dceři Alžbětě (869) nebylo při matčině smrti ani šest let.",
+  "zdroj": "70-19 sken 123 (úmrtí s. 30)",
+  "predek": 1739
+ },
+ "N771": {
+  "nadpis": "Jiří Křišpín (1738): druhé manželství",
+  "stav": "D",
+  "text": "Tři měsíce po smrti Magdaleny, 13. 8. 1764, se vdovec Jiří Křišpín z Robous oženil v Jičíně s Ludmilou, dcerou Václava Militkého z Dílců; svědčili Matěj Erban, Tomáš Hurych a Kateřina Křišpínová. Dcera Kateřina zemřela 19. 5. 1765 stará týden. Dorota, manželka Jiřího Křišpína, která zemřela 3. 5. 1767 v 60 letech, patří proto nejspíš k jinému, staršímu Jiřímu.",
+  "zdroj": "70-19 skeny 94, 125 a 127",
+  "predek": 1738
+ },
+ "N772": {
+  "nadpis": "Václav Erban z Robous: úmrtí",
+  "stav": "P",
+  "text": "Václav Erban zemřel 4. 2. 1763 v Robousích, 80 let (* asi 1683). Podle věku by mohl být otcem Josefa Erbana (1740), doklad ale chybí.",
+  "zdroj": "70-19 sken 122 (úmrtí s. 28)",
+  "predek": 1740
+ },
+ "N773": {
+  "nadpis": "Jiří Ždárský (868): první manželka jako vdova",
+  "stav": "D",
+  "text": "Matěj Knapp z Robous zemřel 19. 4. 1766 v 34 letech. Jeho vdova Kateřina se už 1. 6. 1766, po šesti týdnech, provdala za Jiřího Ždárského.",
+  "zdroj": "70-19 skeny 99 a 125",
+  "predek": 868
+ },
+ "N774": {
+  "nadpis": "Dorota a Ludmila Ždárské, dvojčata (* 1761)",
+  "stav": "P",
+  "text": "nejspíš sestry Jiřího (868): narozené a křtěné 27. 4. 1761 v Podůlší, otec Václav Ždárský, matka Ludmila. Kmotrami byly Marie, manželka Václava Píčka z Doubravice, a Alžběta, manželka Václava Bílého z Dílců. Ludmila (1737) tedy ještě v roce 1761 rodila a narodila se nejspíš po roce 1712.",
+  "zdroj": "187-1 sken 64 (s. 112)",
+  "predek": 868
+ },
+ "N775": {
+  "nadpis": "Ludmila Ždárská (1737) jako kmotra v Podůlší",
+  "stav": "D",
+  "text": "V letech 1757–1763 je Ludmila, manželka Václava Ždárského, v Podůlší kmotrou nebo svědkyní u velké části křtů (nejméně patnáctkrát). Šenkýřka znala celou ves; naposledy je na těchto listech uvedena 7. 10. 1763.",
+  "zdroj": "187-1 skeny 64 a 65 (s. 111–114)",
+  "predek": 1737
+ },
+ "N776": {
+  "nadpis": "Červení ve Lhotě Bradlecké, starší generace",
+  "stav": "P",
+  "text": "Ve Lhotě žily dvě rodiny Červených: domkář Václav (č. 27) a Jiří s manželkou Dorotou (č. 28), jimž se narodili mimo jiné Matěj (13. 10. 1761) a František (22. 2. 1765). Dne 10. 4. 1760 tam zemřela Dorota, vdova po Václavu Červeném, 76 let (* asi 1684), snad matka obou. Jan Červený ml. (892) z č. 27 by podle domu mohl být synem domkáře Václava; doklad zatím chybí.",
+  "zdroj": "187-1 skeny 48 a 50; 187-7 skeny 72, 73, 76 a 80",
+  "predek": 892
+ },
+ "N777": {
+  "nadpis": "Josef Erban (870) × Alžběta Regmanová (871): svatba",
+  "stav": "D",
+  "text": "Dne 6. 11. 1764 se v kostele v Robousích oženil mládenec Josef, vlastní syn Josefa Erbana z Robous, s Alžbětou, vlastní dcerou Jana Regmana, též z Robous; oba poddaní panství Kumburk-Úlibice. Svědčili Matěj Erban, Josef Šádek a Anna Syřišťová, všichni z Robous. Zápis dokládá otce obou předků: otcem ženicha je Josef Erban starší (1740), ne Matěj, jak se dříve zdálo.",
+  "zdroj": "70-19 sken 95 (svatby s. 38)",
+  "predek": 870
+ },
+ "N778": {
+  "nadpis": "Josef Erban starší (1740)",
+  "stav": "D",
+  "text": "Sedlák v Robousích, otec Josefa (870) podle zápisu o svatbě 6. 11. 1764, kdy ještě žil. Zemřel 13. 4. 1766 v Robousích, 52 let, zaopatřen svátostmi; narodil se tedy asi 1714. Rodina žila nejspíš na statku č. 21, zatímco syn Josef se přiženil k Regmanům na č. 23.",
+  "zdroj": "70-19 skeny 95 a 125 (úmrtí s. 35); 70-34 sken 92",
+  "predek": 1740
+ },
+ "N779": {
+  "nadpis": "Dorota Erbanová (1741)",
+  "stav": "P",
+  "text": "Manželka sedláka Josefa Erbana (1740), doložená jako matka při křtech 1746, 1749 a 1753 a jako vdova 26. 5. 1766. Zemřela nejspíš 4. 4. 1796 v Robousích č. 21, 85 let, narodila se tedy asi 1711. Přežila manžela o třicet let. Mateřství k Josefovi (870), narozenému asi 1738, je pravděpodobné; křest leží ve starší jičínské matrice. Rodné příjmení neznámé.",
+  "zdroj": "70-19 skeny 10, 18, 26 a 60; 70-34 sken 92 (s. 7)",
+  "predek": 1741
+ },
+ "N780": {
+  "nadpis": "Jan, Dorota a Dorota Kateřina Erbanovi",
+  "stav": "P",
+  "text": "sourozenci Josefa (870), Robousy, rodiče Josef a Dorota: Jan, křest 17. 6. 1746, 28. 7. 1768 se oženil s Annou Škrutovou; Dorota, křest 29. 10. 1749, zemřela 25. 8. 1751; Dorota Kateřina, křest 30. 10. 1753.",
+  "zdroj": "70-19 skeny 10, 18, 26, 103 a 112",
+  "predek": 870
  }
 }

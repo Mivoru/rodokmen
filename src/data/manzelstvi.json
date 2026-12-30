@@ -692,9 +692,11 @@
   "otec": "a870",
   "matka": "a871",
   "svatba": {
-   "text": "před květnem 1773",
-   "rok": 1773,
-   "typ": "před"
+   "text": "6. 11. 1764 Robousy",
+   "rok": 1764,
+   "typ": "přesně",
+   "datum": "1764-11-06",
+   "misto": "Robousy"
   },
   "stav": "D",
   "nalezy": []
@@ -968,8 +970,8 @@
   "otec": "a1740",
   "matka": "a1741",
   "svatba": {
-   "text": "před 12. 3. 1746",
-   "rok": 1746,
+   "text": "před 1739",
+   "rok": 1739,
    "typ": "před"
   },
   "stav": "D",
@@ -3301,6 +3303,21 @@
   ]
  },
  {
+  "id": "a1738-a1738_1",
+  "otec": "a1738",
+  "matka": "a1738_1",
+  "svatba": {
+   "text": "13. 8. 1764 Jičín",
+   "rok": 1764,
+   "typ": "přesně",
+   "datum": "1764-08-13"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N771"
+  ]
+ },
+ {
   "id": "krdor_1-krdor",
   "otec": "krdor_1",
   "matka": "krdor",
@@ -3346,41 +3363,15 @@
   "id": "er1jan-er1jan_1",
   "otec": "er1jan",
   "matka": "er1jan_1",
-  "svatba": null,
-  "stav": "P",
-  "nalezy": [
-   "N725"
-  ]
- },
- {
-  "id": "er1dor_1-er1dor",
-  "otec": "er1dor_1",
-  "matka": "er1dor",
   "svatba": {
-   "text": "5. 10. 1776 Robousy",
-   "rok": 1776,
+   "text": "28. 7. 1768",
+   "rok": 1768,
    "typ": "přesně",
-   "datum": "1776-10-05",
-   "misto": "Robousy"
+   "datum": "1768-07-28"
   },
   "stav": "P",
   "nalezy": [
-   "N683"
-  ]
- },
- {
-  "id": "er1alz_1-er1alz",
-  "otec": "er1alz_1",
-  "matka": "er1alz",
-  "svatba": {
-   "text": "17. 1. 1780 Dílce 9",
-   "rok": 1780,
-   "typ": "přesně",
-   "datum": "1780-01-17"
-  },
-  "stav": "P",
-  "nalezy": [
-   "N663"
+   "N650"
   ]
  },
  {
