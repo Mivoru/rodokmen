@@ -8,7 +8,7 @@ Interaktivní český rodokmen čtyř rodů sestavený z matrik. Web běží na 
 npm install
 npm run dev        # vývoj
 npm run kontrola   # kontrola dat
-npm run strom      # nový velký strom (SVG, PNG, PDF, WebP), vyžaduje Google Chrome
+npm run strom      # soubory ke stažení (PDF, PNG, SVG), vyžaduje Google Chrome
 npm run build      # kontrola dat, typů a sestavení do složky dist
 npm run nasadit    # sestavení a nahrání do větve gh-pages
 ```

@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { O, JISTOTA, barva, cz, generaceCisla, hledej, linie, nazevGenerace, nazevVetve, obdobiGenerace, osoby, pribehy, rodiny, vetve, vsechnyUdalosti, type Jistota, type Udalost } from '../lib/data';
-import { jdi, profil } from '../lib/cesty';
-import { usePanZoom } from '../lib/panzoom';
+import { jdi, profil, veStromu } from '../lib/cesty';
+import { rozloz, xg, KARTA } from '../lib/layout';
+import { Kresba } from './Strom';
 import { Ikona, Karta, Karty, VyberOsoby, Znacka } from './ui';
 
 const predkove = osoby.filter(o => o.predek && o.id !== 'a6732');
@@ -16,10 +17,10 @@ export function Domu() {
           <h1>Rodokmen</h1>
           <p className="rody">{linie.map(l => <a key={l.id} href={`#/strom?linie=${l.id}`} style={S(l.barva)}>{l.nazev}</a>)}</p>
           <p>Čtyři rody z Bydžovska, Rokycanska, Pardubicka a Liběchovska. Přes {osoby.length - 23} lidí ze starých matrik, od 17. století po naše prababičky a pradědečky.</p>
-          <div className="akce"><a className="hlavni-tl" href="#/strom">Otevřít interaktivní strom</a><a className="tl" href="#/velky-strom">Prohlédnout velký strom</a></div>
+          <div className="akce"><a className="hlavni-tl" href="#/strom">Otevřít celý strom</a><a className="tl" href="#/generace">Projít generace</a></div>
           <VyberOsoby popisek="Najít předka" placeholder="Najít předka podle jména" onVyber={id => jdi(profil(id))} />
         </div>
-        <a className="hero-strom" href="#/velky-strom" aria-label="Otevřít velký strom"><img src="./strom/strom-uvod.webp" alt="Strom se čtyřmi barevnými větvemi a jmény předků" width="1880" height="1300" fetchPriority="high" /></a>
+        <div className="hero-strom"><Ukazka /></div>
       </section>
       <section className="cisla" aria-label="Rodokmen v číslech">
         {[[predkove.length, 'přímých předků'], [osoby.filter(o => !o.predek).length, 'sourozenců, potomků a manželů'], [generaceCisla.filter(g => g > 2 && osoby.some(o => o.predek && o.generace === g)).length, 'generací předků'], [Math.min(...roky), 'nejstarší odhad narození'], [new Set(osoby.flatMap(o => o.mista)).size, 'obcí']].map(([n, t]) => <p key={t}><b>{n}</b>{t}</p>)}
@@ -34,20 +35,14 @@ export function Domu() {
   );
 }
 
-export function VelkyStrom() {
-  const pz = usePanZoom(0.02, 3); const { t, ref } = pz; const [hotovo, setHotovo] = useState(false);
-  const W = 16000, H = 10667; useEffect(() => { pz.vejdi({ x0: 0, y0: 0, x1: W, y1: H }, false, 8); }, []);
-  return (
-    <div className="velky" ref={ref} tabIndex={0} onKeyDown={pz.klavesy} aria-label="Velký strom, posouvejte šipkami a přibližujte klávesami plus a minus">
-      <div className="v-platno" style={{ transform: `translate(${t.x}px,${t.y}px)`, width: W * t.k, height: H * t.k }}>
-        {!hotovo && <img src="./strom/rodokmen-nahled.webp" alt="" />}<img src="./strom/rodokmen.svg" alt="Rodokmen v podobě stromu se jmény všech osob" onLoad={() => setHotovo(true)} style={{ opacity: hotovo ? 1 : 0 }} draggable={false} />
-      </div>
-      <div className="lista" data-ui><h1>Velký strom</h1><a className="tl" href="./strom/rodokmen.pdf" download>PDF k tisku</a><a className="tl" href="./strom/rodokmen.png" download>PNG</a><a className="tl" href="./strom/rodokmen.svg" download>SVG</a></div>
-      <div className="lupa" data-ui><button onClick={() => pz.zoom(1.5)} aria-label="Přiblížit">+</button><button onClick={() => pz.zoom(1 / 1.5)} aria-label="Oddálit">−</button><button onClick={() => pz.vejdi({ x0: 0, y0: 0, x1: W, y1: H }, true, 8)} aria-label="Celý strom">⤢</button></div>
-      <p className="napoveda" data-ui>Velké listy na větvích jsou přímí předci, malé lístky jejich sourozenci, manželé a potomci.</p>
-    </div>
-  );
+/** Nejbližší generace předků jako obdélníčky, kliknutím se otevře strom. */
+function Ukazka() {
+  const uzke = innerWidth < 700;
+  const L = useMemo(() => rozloz(new Set(), new Set(osoby.filter(o => o.predek && o.generace === (uzke ? 4 : 5)).map(o => o.cislo!))), [uzke]);
+  const w = xg(uzke ? 4 : 5) + KARTA + 8;
+  return <svg className={'ukazka' + (uzke ? ' daleko' : '')} viewBox={`-4 ${L.mez.y0} ${w} ${L.mez.y1 - L.mez.y0}`} role="group" aria-label="Nejbližší generace předků"><Kresba uzly={L.uzly} spoje={L.spoje} korenY={L.korenY} detail={uzke ? 1 : 2} vyrez={null} zvyr={null} linieF="" vybrana={null} rozbalene={PRAZDNA} onVyber={u => jdi(veStromu(u.id))} onSkupina={nic} onSbal={nic} /></svg>;
 }
+const PRAZDNA = new Set<number>(), nic = () => {};
 
 export function Generace({ vybrana }: { vybrana?: number }) {
   const [l, setL] = useState(''); const [vse, setVse] = useState(false);

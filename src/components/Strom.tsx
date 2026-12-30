@@ -2,18 +2,23 @@ import { memo, useCallback, useEffect, useMemo, useState } from 'react';
 import { O, R, barva, cesta, generaceCisla, kratce, leta, linie, nazevGenerace, nazevVetve, obdobiGenerace, osoby, partner, potomci, predci, rodice, rodinyOsoby, deti, vetve } from '../lib/data';
 import { rozloz, skupinaOsoby, xg, KARTA, VYSKA, SIRKA, type Uzel, type Spoj } from '../lib/layout';
 import { usePanZoom } from '../lib/panzoom';
-import { jdi, profil } from '../lib/cesty';
-import { Ikona, VyberOsoby, Znacka } from './ui';
+import { profil } from '../lib/cesty';
+import { VyberOsoby, Znacka } from './ui';
+import Mapka from './Mapka';
 
 const zkrat = (s: string, n = 25) => (s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s);
 
-const Kresba = memo(function Kresba({ uzly, spoje, korenY, zvyr, linieF, vybrana, onVyber, onSkupina, onSbal, rozbalene }: {
-  uzly: Uzel[]; spoje: Spoj[]; korenY: number[]; zvyr: Set<string> | null; linieF: string; vybrana: string | null; rozbalene: Set<number>;
+/** 0 = jen barevné bloky, 1 = velká jména, 2 = vše */
+export type Detail = 0 | 1 | 2;
+export type Vyrez = { x0: number; y0: number; x1: number; y1: number };
+export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez, zvyr, linieF, vybrana, onVyber, onSkupina, onSbal, rozbalene }: {
+  uzly: Uzel[]; spoje: Spoj[]; korenY: number[]; detail: Detail; vyrez: Vyrez | null; zvyr: Set<string> | null; linieF: string; vybrana: string | null; rozbalene: Set<number>;
   onVyber: (u: Uzel) => void; onSkupina: (n: number) => void; onSbal: (n: number) => void;
 }) {
   const poz = new Map(uzly.map(u => [u.klic, u]));
   const jas = (ids: (string | null)[]) => (zvyr ? ids.every(i => i && zvyr.has(i)) : true) && (!linieF || ids.some(i => i && O.get(i)!.linie === linieF));
   const xs = xg(2) + KARTA;
+  const vidno = (g: number, y0: number, y1: number) => !vyrez || (y1 >= vyrez.y0 && y0 <= vyrez.y1 && xg(g) + KARTA >= vyrez.x0 && xg(g - 1) <= vyrez.x1);
   return (
     <>
       <g className="spoje">
@@ -24,6 +29,7 @@ const Kresba = memo(function Kresba({ uzly, spoje, korenY, zvyr, linieF, vybrana
         {spoje.map(s => {
           const r = R.get(s.rodina)!; const p = s.rodice.map(k => poz.get(k)!); const d = s.deti.map(k => ({ u: poz.get(k.klic)!, stav: k.stav }));
           const xp = xg(s.g), xd = xg(s.g - 1) + KARTA, x = xp - s.posun * (s.hlavni ? 0.5 : 1); const ys = [...p, ...d.map(z => z.u)].map(u => u.y);
+          if (!vidno(s.g, Math.min(...ys) - VYSKA, Math.max(...ys) + VYSKA)) return null;
           const b = barva(O.get(p[0].id)!); const vid = jas([p[0].id]); const hl = d.find(z => z.u.predek);
           const yr = s.hlavni && hl ? hl.u.y : p.length > 1 ? (p[0].y + p[1].y) / 2 : p[0].y; const jist = (st: string) => (st === 'D' ? undefined : '6 5');
           const popis = r.svatba ? `Svatba: ${r.svatba.text}` : r.bezSvatby ? 'Rodiče dítěte, svatba neuvedena' : 'Datum svatby neznáme';
@@ -32,7 +38,7 @@ const Kresba = memo(function Kresba({ uzly, spoje, korenY, zvyr, linieF, vybrana
               <path d={`M${x} ${Math.min(...ys)}V${Math.max(...ys)}`} strokeDasharray={p.length > 1 && r.stav === 'P' && !s.hlavni ? '6 5' : undefined} className={jas([p[0].id]) ? '' : 'ztlum'} />
               {p.map(u => <path key={u.klic} d={`M${xp} ${u.y}H${x}`} className={jas([u.id]) ? '' : 'ztlum'} />)}
               {d.map(({ u, stav }) => <path key={u.klic} d={`M${x} ${u.y}H${xd}`} strokeDasharray={jist(stav)} className={jas([u.id]) ? '' : 'ztlum'} />)}
-              {p.length > 1 && !r.bezSvatby && <g className="prsten" transform={`translate(${x} ${yr})`}><title>{popis}</title><circle r={9} className="podklad" /><circle cx={-3} r={4.6} /><circle cx={3} r={4.6} /></g>}
+              {detail === 2 && p.length > 1 && !r.bezSvatby && <g className="prsten" transform={`translate(${x} ${yr})`}><title>{popis}</title><circle r={9} className="podklad" /><circle cx={-3} r={4.6} /><circle cx={3} r={4.6} /></g>}
             </g>
           );
         })}
@@ -42,23 +48,26 @@ const Kresba = memo(function Kresba({ uzly, spoje, korenY, zvyr, linieF, vybrana
         <rect y={-44} width={KARTA} height={88} rx={12} /><text x={KARTA / 2} y={-6} textAnchor="middle">Dnešní rodina</text><text x={KARTA / 2} y={16} textAnchor="middle" className="male">žijící osoby nezveřejňujeme</text>
       </g>
       {uzly.map(u => {
+        if (!vidno(u.g, u.y - VYSKA, u.y + VYSKA)) return null;
         const o = O.get(u.id)!; const j = jas([u.id]); const w = u.predek ? 'predek' : 'pribuzny';
         return (
           <g key={u.klic} transform={`translate(${xg(u.g)} ${u.y})`} className={`uzel ${w} ${o.jistota}${u.kopie ? ' kopie' : ''}${j ? '' : ' ztlum'}${vybrana === u.id ? ' vybrany' : ''}`} style={{ '--b': barva(o) } as React.CSSProperties}>
             <g role="button" tabIndex={0} aria-label={`${o.jmeno}, ${leta(o)}`} onClick={() => onVyber(u)} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); onVyber(u); } }}>
               <title>{`${o.jmeno}${o.popis ? `\n${o.popis}` : ''}${u.kopie ? '\nTato osoba má v rodokmenu ještě jiné místo. Kliknutím k ní přejdete.' : ''}`}</title>
               <rect y={-VYSKA / 2} width={KARTA} height={VYSKA} rx={o.pohlavi === 'F' ? VYSKA / 2 : 5} className="telo" />
-              <circle cx={15} r={5} className="puntik" />
-              <text x={28} y={-3}>{u.kopie ? '↗ ' : ''}{zkrat(o.jmeno, u.kopie ? 22 : 25)}</text>
-              <text x={28} y={13} className="roky">{leta(o)}</text>
+              {detail > 0 && <>
+                <rect x={5} y={-15} width={27} height={30} rx={o.pohlavi === 'F' ? 13.5 : 4} className="cislo" /><text x={18.5} y={5.5} textAnchor="middle" className="cislo-t">{o.generace}</text>
+                <text x={39} y={detail === 1 ? 7 : -3} className="jm">{u.kopie ? '↗ ' : ''}{zkrat(o.jmeno, (detail === 1 ? 16 : 23) - (u.kopie ? 2 : 0))}</text>
+                {detail === 2 && <text x={39} y={13} className="roky">{leta(o)}</text>}
+              </>}
             </g>
-            {u.skupina && (u.pocet ?? 0) > 0 && !u.sbaleno && (
+            {detail === 2 && u.skupina && (u.pocet ?? 0) > 0 && !u.sbaleno && (
               <g className="tlac" role="button" tabIndex={0} aria-label={rozbalene.has(u.skupina) ? 'Skrýt sourozence a jejich potomky' : `Ukázat ${u.pocet} příbuzných: sourozence a jejich potomky`} transform={`translate(${KARTA - 26} ${VYSKA / 2})`} onClick={() => onSkupina(u.skupina!)} onKeyDown={e => { if (e.key === 'Enter') { e.stopPropagation(); onSkupina(u.skupina!); } }}>
                 <title>{rozbalene.has(u.skupina) ? 'Skrýt sourozence a jejich potomky' : 'Ukázat sourozence a jejich potomky'}</title>
                 <rect x={-20} y={-9} width={40} height={18} rx={9} /><text y={4} textAnchor="middle">{rozbalene.has(u.skupina) ? '−' : '+' + u.pocet}</text>
               </g>
             )}
-            {u.skupina && (
+            {detail === 2 && u.skupina && (
               <g className="tlac sbal" role="button" tabIndex={0} aria-label={u.sbaleno ? 'Rozbalit předky' : 'Sbalit předky'} transform={`translate(${KARTA + 1} 0)`} onClick={() => onSbal(u.skupina!)} onKeyDown={e => { if (e.key === 'Enter') { e.stopPropagation(); onSbal(u.skupina!); } }}>
                 <title>{u.sbaleno ? 'Rozbalit předky' : 'Sbalit předky'}</title><circle r={8} /><text y={4} textAnchor="middle">{u.sbaleno ? '+' : '‹'}</text>
               </g>
@@ -86,6 +95,15 @@ export default function Strom({ q }: { q: URLSearchParams }) {
     if (rezim.typ === 'potomci') return new Set([rezim.id, ...potomci(rezim.id)]);
     return c ? new Set([...c.spolecni, ...c.a, ...c.b]) : new Set([rezim.id, rezim.cil!]);
   }, [rezim, c]);
+  const [okno, setOkno] = useState({ w: innerWidth, h: innerHeight - 60 });
+  useEffect(() => { const z = new ResizeObserver(([e]) => setOkno({ w: e.contentRect.width, h: e.contentRect.height })); z.observe(ref.current!); return () => z.disconnect(); }, []);
+  const detail: Detail = t.k < 0.32 ? 0 : t.k < 0.56 ? 1 : 2;
+  // Kreslí se jen okolí obrazovky. Výřez je zaokrouhlený, aby se při posunu nepřepočítával v každém snímku.
+  const krok = 2 ** Math.ceil(Math.log2(500 / t.k)); const dol = (v: number) => (Math.floor(v / krok) - 0.5) * krok, hor = (v: number) => (Math.ceil(v / krok) + 0.5) * krok;
+  const [vx0, vy0, vx1, vy1] = [dol(-t.x / t.k), dol(-t.y / t.k), hor((okno.w - t.x) / t.k), hor((okno.h - t.y) / t.k)];
+  const vyrez = useMemo(() => ({ x0: vx0, y0: vy0, x1: vx1, y1: vy1 }), [vx0, vy0, vx1, vy1]);
+  const svetle = useCallback((id: string) => (!zvyr || zvyr.has(id)) && (!linieF || O.get(id)!.linie === linieF), [zvyr, linieF]);
+  const [stahnout, setStahnout] = useState(false);
   const box = { x0: xg(2) - 20, x1: xg(Math.max(...L.uzly.map(u => u.g))) + KARTA + 20, y0: L.mez.y0, y1: L.mez.y1 };
 
   const odhal = useCallback((ids: string[]) => {
@@ -123,12 +141,12 @@ export default function Strom({ q }: { q: URLSearchParams }) {
   const o = vyb ? O.get(vyb)! : null; const vseR = rozb.size > 100;
   return (
     <div className="strom" ref={ref} onKeyDown={pz.klavesy}>
-      <svg className={t.k < 0.36 ? 'daleko' : t.k < 0.6 ? 'stred' : ''} role="group" aria-label="Interaktivní rodokmen">
+      <svg className={['bloky', 'daleko', ''][detail]} data-osob={L.uzly.length} role="group" aria-label="Interaktivní rodokmen">
         <g transform={`translate(${t.x} 0) scale(${t.k} 1)`}>{generaceCisla.map((g, i) => <rect key={g} x={xg(g) - (SIRKA - KARTA) / 2} width={SIRKA} height="100%" className={i % 2 ? 'pas a' : 'pas'} />)}</g>
-        <g transform={`translate(${t.x} ${t.y}) scale(${t.k})`}><Kresba {...L} zvyr={zvyr} linieF={linieF} vybrana={vyb} rozbalene={rozb} onVyber={onVyber} onSkupina={onSkupina} onSbal={onSbal} /></g>
+        <g transform={`translate(${t.x} ${t.y}) scale(${t.k})`}><Kresba uzly={L.uzly} spoje={L.spoje} korenY={L.korenY} detail={detail} vyrez={vyrez} zvyr={zvyr} linieF={linieF} vybrana={vyb} rozbalene={rozb} onVyber={onVyber} onSkupina={onSkupina} onSbal={onSbal} /></g>
       </svg>
       <div className="hlavicky" aria-hidden="true">
-        {generaceCisla.filter(g => g > 2).map(g => { const p = obdobiGenerace(g); const w = SIRKA * t.k; return <button key={g} tabIndex={-1} data-ui onClick={() => naGeneraci(g)} style={{ left: t.x + (xg(g) + KARTA / 2) * t.k, width: w }}><b>{w > 90 ? nazevGenerace(g) : g + '.'}</b>{p && w > 110 && <span>nar. {p[0] === p[1] ? p[0] : `${p[0]}–${p[1]}`}</span>}</button>; })}
+        {generaceCisla.filter(g => g > 2).map(g => { const p = obdobiGenerace(g); const w = SIRKA * t.k; return <button key={g} tabIndex={-1} data-ui onClick={() => naGeneraci(g)} style={{ left: t.x + (xg(g) + KARTA / 2) * t.k, width: w }}><b>{w > 90 ? nazevGenerace(g) : w > 24 || g % 2 ? g + '.' : ''}</b>{p && w > 110 && <span>nar. {p[0] === p[1] ? p[0] : `${p[0]}–${p[1]}`}</span>}</button>; })}
       </div>
       <div className="lista" data-ui>
         <VyberOsoby popisek="Najít osobu ve stromu" onVyber={id => ukaz(id, 1)} placeholder="Najít osobu" />
@@ -138,17 +156,27 @@ export default function Strom({ q }: { q: URLSearchParams }) {
         <button aria-pressed={vseR} onClick={() => { setRozb(vseR ? new Set() : new Set(vsechnaCisla)); setCil({ id: vyb && (vseR ? O.get(vyb)!.predek : true) ? vyb : 'a13' }); }}>{vseR ? 'Jen předci' : 'Všichni příbuzní'}</button>
         <button onClick={() => pz.naStred(xg(2) + KARTA / 2, L.korenY.reduce((a, b) => a + b) / 4, 0.7, true, 0.25)}>Nejmladší</button>
         <button onClick={() => ukaz('a13672', 0.8)}>Nejstarší</button>
-        <button aria-pressed={legenda} onClick={() => setLegenda(!legenda)}>Vysvětlivky</button>
+        <button aria-pressed={legenda} onClick={() => { setLegenda(!legenda); setStahnout(false); }}>Vysvětlivky</button>
+        <button aria-pressed={stahnout} onClick={() => { setStahnout(!stahnout); setLegenda(false); }}>Stáhnout</button>
       </div>
       <div className="lupa" data-ui>
-        <button onClick={() => pz.zoom(1.4)} aria-label="Přiblížit">+</button><button onClick={() => pz.zoom(1 / 1.4)} aria-label="Oddálit">−</button><button onClick={() => pz.vejdi(box)} aria-label="Celý strom" title="Celý strom">⤢</button>
+        <button onClick={() => pz.zoom(1.4)} aria-label="Přiblížit">+</button><button onClick={() => pz.zoom(1 / 1.4)} aria-label="Oddálit">−</button><button onClick={() => pz.vejdi({ ...box, y0: box.y0 - (box.y1 - box.y0) * 0.2 })} aria-label="Celý strom" title="Celý strom">⤢</button>
       </div>
+      <Mapka uzly={L.uzly} box={box} t={t} okno={okno} svetle={svetle} presun={(x, y) => pz.naStred(x, y, undefined, false)} />
+      {stahnout && (
+        <aside className="legenda" data-ui>
+          <button className="zavri" onClick={() => setStahnout(false)} aria-label="Zavřít">×</button>
+          <h2>Stáhnout strom</h2>
+          {[['predci', 'Jen předci'], ['vsichni', 'Všichni i s příbuznými']].map(([s, n]) => <div key={s}><h3>{n}</h3><div className="akce">{['pdf', 'png', 'svg'].map(f => <a key={f} className="tl" href={`./strom/rodokmen-${s}.${f}`} download>{f.toUpperCase()}</a>)}</div></div>)}
+        </aside>
+      )}
       {legenda && (
         <aside className="legenda" data-ui>
           <button className="zavri" onClick={() => setLegenda(false)} aria-label="Zavřít">×</button>
           <h2>Jak strom číst</h2>
           <p>Vlevo je dnešek, směrem doprava se jde do minulosti. Každý sloupec je jedna generace.</p>
           <ul>
+            <li><b className="lb">8</b>číslo generace, počítá se od dneška</li>
             <li><svg width="46" height="22"><rect x="1" y="2" width="44" height="18" rx="3" className="lt" /></svg>muž</li>
             <li><svg width="46" height="22"><rect x="1" y="2" width="44" height="18" rx="9" className="lt" /></svg>žena</li>
             <li><svg width="46" height="22"><rect x="1" y="2" width="44" height="18" rx="3" className="lt" strokeDasharray="5 4" /></svg>pravděpodobná vazba nebo hypotéza</li>
@@ -189,8 +217,7 @@ export default function Strom({ q }: { q: URLSearchParams }) {
           {hledaCestu && <VyberOsoby popisek="Druhá osoba" placeholder="Druhá osoba" onVyber={id => { zapniRezim({ typ: 'cesta', id: o.id, cil: id }); setHledaCestu(false); }} />}
         </aside>
       )}
-      {!o && !rezim && !legenda && <p className="napoveda" data-ui>Klikněte na osobu, nebo na <b>+číslo</b> pro její sourozence. <button className="text" onClick={() => jdi('#/velky-strom')}>Velký strom se jmény</button></p>}
-      <span className="skryte"><Ikona n="strom" /></span>
+      {!o && !rezim && !legenda && !stahnout && <p className="napoveda" data-ui>Klikněte na osobu, nebo na <b>+číslo</b> pro její sourozence.</p>}
     </div>
   );
 }
