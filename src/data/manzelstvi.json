@@ -591,12 +591,16 @@
   "otec": "a854",
   "matka": "a855",
   "svatba": {
-   "text": "před 27. 1. 1802",
-   "rok": 1802,
-   "typ": "před"
+   "text": "8. 1. 1801 Starý Bydžov",
+   "rok": 1801,
+   "typ": "přesně",
+   "datum": "1801-01-08",
+   "misto": "Starý Bydžov"
   },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N821"
+  ]
  },
  {
   "id": "a856-a857",
@@ -866,10 +870,16 @@
   "nalezy": []
  },
  {
-  "id": "a1710-x",
+  "id": "a1710-a1711",
   "otec": "a1710",
-  "matka": null,
-  "svatba": null,
+  "matka": "a1711",
+  "svatba": {
+   "text": "6. 2. 1776 Starý Bydžov 34",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-02-06",
+   "misto": "Starý Bydžov 34"
+  },
   "stav": "D",
   "nalezy": []
  },
@@ -1116,6 +1126,26 @@
    "datum": "1728-06-13"
   },
   "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a3420-a3421",
+  "otec": "a3420",
+  "matka": "a3421",
+  "svatba": {
+   "text": "před 7. 5. 1744",
+   "rok": 1744,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a3422-x",
+  "otec": "a3422",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -2981,6 +3011,22 @@
   "stav": "P",
   "nalezy": [
    "183"
+  ]
+ },
+ {
+  "id": "ru1_1-ru1",
+  "otec": "ru1_1",
+  "matka": "ru1",
+  "svatba": {
+   "text": "25. 5. 1801 Starý Bydžov",
+   "rok": 1801,
+   "typ": "přesně",
+   "datum": "1801-05-25",
+   "misto": "Starý Bydžov"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N823"
   ]
  },
  {

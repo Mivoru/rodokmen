@@ -2947,9 +2947,9 @@
   "predek": 892
  },
  "N812": {
-  "nadpis": "Jan Sládek, Starý Bydžov 34: úmrtí 1791",
-  "stav": "P",
-  "text": "12. 7. 1791 zemřel ve Starém Bydžově č. 34 chalupník Jan Sládek, 38 let, „zabil se jsa zasypán hlínou“. Nejspíš to není předek (1710), který je psán z č. 37, ale jiný Jan z č. 34, manžel Anny Štěpánové (svatba 6. 2. 1776). Úmrtí předka před 27. 1. 1802 je potřeba hledat dál.",
+  "nadpis": "Jan Sládek (1710): úmrtí 1791",
+  "stav": "D",
+  "text": "12. 7. 1791 zemřel ve Starém Bydžově č. 34 chalupník Jan Sládek, 38 let, „zabil se jsa zasypán hlínou“. Že jde o předka, dokládá svatba dcery Kateřiny (855) 8. 1. 1801, kde je otec uveden jako zemřelý chalupník z č. 34. Dům 37 v zápisu z roku 1802 je nejspíš omyl.",
   "zdroj": "153A-3553 sken 6 (s. 7); rejstřík 153A-5846 sken 37",
   "predek": 1710
  },
@@ -3008,5 +3008,103 @@
   "text": "Manželka sedláka Jana Erbana se ještě v květnu 1771 jmenuje Anna, v listopadu 1776 už Kateřina. Jan, manžel Anny Škrutové a nejspíš bratr Josefa (870), se tedy zřejmě oženil podruhé; může jít i o staršího Jana Erbana.",
   "zdroj": "70-20 skeny 6 (s. 5) a 23 (s. 38)",
   "predek": 870
+ },
+ "N821": {
+  "nadpis": "Josef Sušír (854) × Kateřina Sládková (855): svatba 1801",
+  "stav": "D",
+  "text": "8. 1. 1801 Starý Bydžov 2: Josef Sušír, skoták, VDOVEC, 27 let, × Kateřina, dcera po † Janovi Sládkovi, chalupníkovi z č. 34, 20 let, svobodná. Svědci Jiří Kubišta a Jan Kučera, výměnkář. Věk nevěsty přesně sedí na úmrtí 855 (28. 2. 1812, 32 let), otec zemřelý chalupník také. Sušír měl tedy ještě dřívější manželku; věk 27 je proti křtu 4. 6. 1775 asi o rok a půl vyšší.",
+  "zdroj": "153A-3547 sken 9 (s. 12)",
+  "predek": 855
+ },
+ "N822": {
+  "nadpis": "Jan Sládek (1710): je to Jan z č. 34",
+  "stav": "D",
+  "text": "Svatba 855 z 8. 1. 1801 uvádí otce jako † Jana Sládka, chalupníka z č. 34, tedy muže, který zemřel 12. 7. 1791 v č. 34 (nález 812, zasypán hlínou, 38 let). Kandidátka z č. 15 (křest 15. 11. 1777) je vyloučena: Kateřina, dcera Jana Sládka z č. 15, 25 let, se 26. 7. 1802 vdala za Jana Ždiarského a její otec není psán jako zemřelý. Nálezy 236 a 287 (Tobiáš Sládek × Sobotová jako rodiče) proto neplatí. Platí původní kandidát: Jan, křest 6. 8. 1750, syn Václava a Kateřiny, svatba s Annou Štěpánovou 6. 2. 1776. Dům 37 z křtu 1802 je nejspíš čtení nebo zápis místo 34. Křest Kateřiny je nalezen: 3. 10. 1779, č. 34, rodiče Jan a Anna.",
+  "zdroj": "153A-3547 sken 9 (s. 12 a 13); 153A-3553 sken 6",
+  "predek": 1710
+ },
+ "N823": {
+  "nadpis": "Kateřina Rosůlková, Starý Bydžov 36",
+  "stav": "P",
+  "text": "25. 5. 1801 × Jan Hollmann, vdovec, 28 let, č. 69; nevěsta 22 let (* asi 1779), dcera Františka Rosůlka z č. 36 (860), který není psán jako zemřelý. Dcera téhož domu a otce, nejspíš sestra Václava Rosůlka (430).",
+  "zdroj": "153A-3547 sken 9 (s. 12)",
+  "predek": 430
+ },
+ "N824": {
+  "nadpis": "František Vaníček (426): úmrtí 1854 vyloučeno",
+  "stav": "D",
+  "text": "František Vaníček zemřelý 6. 9. 1854 v Chotělicích č. 55 byl baráčník a bylo mu 66 let (* asi 1788). Předek 426 je * 30. 6. 1803 a byl švec, bylo by mu 51. Nález 588 tedy neplatí, úmrtí 426 hledat dál.",
+  "zdroj": "148-16 sken 137 (s. 339)",
+  "predek": 426
+ },
+ "N825": {
+  "nadpis": "Jan Vaníček (852): úmrtí 1852",
+  "stav": "D",
+  "text": "† 16. 4. 1852 Chotělice 8, pohřben 19. 4., výměnkář, 82 let, sešlost věkem. Dům 8 i věk (* asi 1770) přesně sedí na svatbu 3. 2. 1796 (26 let). Jan Vaníček z č. 37 je jiný dům.",
+  "zdroj": "148-16 sken 136 (s. 337)",
+  "predek": 852
+ },
+ "N826": {
+  "nadpis": "Josef Čapek, syn Antonína (214)",
+  "stav": "D",
+  "text": "zemřel 8. 9. 1851 v Chotělicích č. 10, 1 rok 8 měsíců 12 dní, na psotník, syn podruha Antonína Čapka. Věk přesně odpovídá Josefu Čapkovi, * 26. 12. 1849 v Chotělicích 30, synu Antonína (214) a Františky (215).",
+  "zdroj": "148-16 sken 136 (s. 336)",
+  "predek": 214
+ },
+ "N827": {
+  "nadpis": "Jan Červený, tkadlec, Lhota Bradlecká 27 (1824)",
+  "stav": "P",
+  "text": "8. 10. 1824 Lhota Bradlecká 27: křest Barbory, otec Jan Červený, tkadlec, matka Anna, dcera po † Václavu Kozákovi, chalupníkovi ze Lhoty 14. Není to předek 446 (jeho žena byla Anna Hnízdová, dcera Jana z Nemyčevsi). V domě č. 27, kde byl 1776 křtěn kandidát na 446, tedy žil jiný Jan Červený; to křest z roku 1776 nevyvrací, ale oslabuje, protože tkadlec může být týž křtěnec. Ověřit věk tkadlece při jeho svatbě s Annou Kozákovou.",
+  "zdroj": "187-4 sken 118 (s. 225)",
+  "predek": 446
+ },
+ "N828": {
+  "nadpis": "Josef Sušír (854): úmrtí 1848",
+  "stav": "P",
+  "text": "† 26. 1. 1848 Chotělice 56, pohřben 28. 1., podruh, zápal plic. Dům 56 sedí na předka. Věk je přepisovaný, čte se nejspíš 81; podle křtu 4. 6. 1775 by mu bylo 72, proto P. Syn Josef (* 15. 2. 1812) zemřel ve 12 dnech, záměna s ním je vyloučena.",
+  "zdroj": "148-16 sken 132 (s. 328)",
+  "predek": 854
+ },
+ "N829": {
+  "nadpis": "Kateřina Sládková (855): křest 1779",
+  "stav": "D",
+  "text": "Marie Kateřina, křest 3. 10. 1779 Starý Bydžov 34, otec chalupník Jan Sládek, matka Anna; kmotra Anna, manželka Matěje Volanského, svědkové Anna, manželka Matěje Řeháka, a Jan Lajfr. Odpovídá svatbě 8. 1. 1801 (20 let, otec z č. 34) i úmrtí 28. 2. 1812 (32 let).",
+  "zdroj": "148-5 sken 66 (s. 77)",
+  "predek": 855
+ },
+ "N830": {
+  "nadpis": "Jan Sládek (1710) × Anna Štěpánová (1711): svatba 1776",
+  "stav": "D",
+  "text": "6. 2. 1776 Starý Bydžov 34: Jan, syn po † Václavu Sládkovi (3420) ze Starého Bydžova, × Anna, dcera Václava Štěpána (3422) z Hlušiček; svědkové Jan Halíř z Velkých Hlušic a Marie, dcera Jindřicha Drobného. Janova matka byla nejspíš Kateřina (3421), podle křtu 6. 8. 1750; věk 38 let při úmrtí 1791 by dával až asi 1753, proto je křest jen pravděpodobný.",
+  "zdroj": "148-11 sken 122 (s. 237); 148-3 sken 45",
+  "predek": 1710
+ },
+ "N831": {
+  "nadpis": "Anna a Matěj Štefan Sládkovi",
+  "stav": "D",
+  "text": "sourozenci Kateřiny (855), Starý Bydžov 34, rodiče Jan a Anna: Anna, křest 24. 1. 1778; Matěj Štefan, křest 11. 9. 1781, zemřel 12. 8. 1784 ve třech letech.",
+  "zdroj": "148-5 skeny 45 a 19; 148-15",
+  "predek": 855
+ },
+ "N832": {
+  "nadpis": "Jiří, Václav Josef, Kateřina, Prokop a Jiří Sládkovi",
+  "stav": "P",
+  "text": "nejspíš sourozenci Jana (1710), Starý Bydžov, rodiče Václav a Kateřina: Jiří 7. 5. 1744, Václav Josef 20. 3. 1746, Kateřina 15. 4. 1748, Prokop 1752, Jiří 1754. Jen z rejstříku.",
+  "zdroj": "148-3 skeny 44 a 45",
+  "predek": 1710
+ },
+ "N833": {
+  "nadpis": "Anna, vnučka Františka Vaníčka (426)",
+  "stav": "P",
+  "text": "Chotělice 56: Anna, nemanželská dcera nájemnice Marie Vaníčkové, zemřela 11. 7. 1852 stará 4 měsíce na psotník. Dům 56 patřil Františku Vaníčkovi (426), matka je nejspíš jeho dcera Marie Dorota (* 1830).",
+  "zdroj": "148-16 sken 136 (s. 337)",
+  "predek": 426
+ },
+ "N834": {
+  "nadpis": "Jan Sládek (1710): protidůkaz prověřen",
+  "stav": "D",
+  "text": "Rejstřík 153A-5846 uvádí úmrtí Sládků ve Starém Bydžově na s. 7, 30, 37 a 38. Strana 30 je už z let 1806–1807, před 27. 1. 1802 tedy zemřel jediný Sládek zapsaný v rejstříku, a to na s. 7: Jan z č. 34, 12. 7. 1791. Podporuje nález 822. Omezení: rejstřík sám může mít mezeru a kniha začíná rokem 1788.",
+  "zdroj": "153A-5846 sken 37; 153A-3553 skeny 6 a 18",
+  "predek": 1710
  }
 }

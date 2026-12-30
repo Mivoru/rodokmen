@@ -1913,9 +1913,11 @@
   },
   "popis": "švec",
   "stav": "D",
-  "prameny": "František Ignác; 10375/041; svatba 148-12 sken 161; 148-3628 sken 115 (obuvník, č. 47); možné úmrtí 1854, rejstřík 148-18 sken 76 (P)",
+  "prameny": "František Ignác; 10375/041; svatba 148-12 sken 161; 148-3628 sken 115 (obuvník, č. 47); František † 1854 v č. 55 je jiný muž, 148-16 sken 137",
   "nalezy": [
-   "129"
+   "129",
+   "N824",
+   "N833"
   ],
   "povolani": [
    "švec a obuvník"
@@ -2466,7 +2468,8 @@
   "nalezy": [
    "N607",
    "N601",
-   "N621"
+   "N621",
+   "N827"
   ],
   "povolani": [
    "sedlák"
@@ -2981,12 +2984,19 @@
    "rok": 1770,
    "typ": "asi"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "16. 4. 1852 Chotělice 8, 82 let",
+   "rok": 1852,
+   "typ": "přesně",
+   "datum": "1852-04-16",
+   "misto": "Chotělice"
+  },
   "popis": "baráčník, Chotělice 8",
   "stav": "D",
-  "prameny": "10386/043; svatba 148-12 sken 151; neplést s Janem Vaníčkem z č. 37",
+  "prameny": "10386/043; svatba 148-12 sken 151; neplést s Janem Vaníčkem z č. 37; úmrtí 148-16 sken 136 (s. 337), výměnkář",
   "nalezy": [
-   "229"
+   "229",
+   "N825"
   ],
   "povolani": [
    "baráčník"
@@ -3045,17 +3055,26 @@
    "datum": "1775-06-04",
    "misto": "Smidarská Lhota 31"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "nejspíš 26. 1. 1848 Chotělice 56 (P)",
+   "rok": 1848,
+   "typ": "asi",
+   "datum": "1848-01-26",
+   "misto": "Chotělice"
+  },
   "popis": "baráčník, Chotělice 7, 36, 53, 56",
   "stav": "D",
-  "prameny": "148-12 sken 159; křest v originálu 148-4 sken 295 (s. 451); věk 48 let při svatbě 1824 sedí",
-  "nalezy": [],
+  "prameny": "148-12 sken 159; křest v originálu 148-4 sken 295 (s. 451); věk 48 let při svatbě 1824 sedí; svatba 1801: 153A-3547 sken 9 (s. 12), skoták; úmrtí 148-16 sken 132 (s. 328)",
+  "nalezy": [
+   "N828"
+  ],
   "povolani": [
    "baráčník"
   ],
   "mista": [
    "Smidarská Lhota",
-   "Chotělice"
+   "Chotělice",
+   "Starý Bydžov"
   ],
   "prijmeni": "Sušír",
   "rokRazeni": 1775,
@@ -3071,7 +3090,13 @@
   "generace": 9,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
+  "narozeni": {
+   "text": "křest 3. 10. 1779 Starý Bydžov 34",
+   "rok": 1779,
+   "typ": "přesně",
+   "datum": "1779-10-03",
+   "misto": "Starý Bydžov 34"
+  },
   "umrti": {
    "text": "28. 2. 1812 Chotělice 56, 32 let",
    "rok": 1812,
@@ -3079,18 +3104,19 @@
    "datum": "1812-02-28",
    "misto": "Chotělice"
   },
-  "popis": "ze Starého Bydžova",
+  "popis": "ze Starého Bydžova 34",
   "stav": "D",
-  "prameny": "později psaná Anna; úmrtí rejstřík 148-15 sken 44; úmrtí v originálu 148-15 sken 115",
-  "nalezy": [],
+  "prameny": "později psaná Anna; úmrtí rejstřík 148-15 sken 44; úmrtí v originálu 148-15 sken 115; křest 148-5 sken 66 (s. 77), Marie Kateřina; svatba 153A-3547 sken 9 (s. 12)",
+  "nalezy": [
+   "N829"
+  ],
   "povolani": [],
   "mista": [
-   "Chotělice",
-   "Starý Bydžov"
+   "Starý Bydžov",
+   "Chotělice"
   ],
   "prijmeni": "Sládková",
-  "rokRazeni": 1775,
-  "rokOdhad": true,
+  "rokRazeni": 1779,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -4579,24 +4605,61 @@
   "generace": 10,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
-  "umrti": {
-   "text": "před 27. 1. 1802",
-   "rok": 1802,
-   "typ": "před"
+  "narozeni": {
+   "text": "nejspíš křest 6. 8. 1750 Starý Bydžov (P)",
+   "rok": 1750,
+   "typ": "asi",
+   "datum": "1750-08-06",
+   "misto": "Starý Bydžov"
   },
-  "popis": "Starý Bydžov 37 (r. 1808 psáno 43)",
+  "umrti": {
+   "text": "12. 7. 1791 Starý Bydžov 34, 38 let",
+   "rok": 1791,
+   "typ": "přesně",
+   "datum": "1791-07-12",
+   "misto": "Starý Bydžov 34"
+  },
+  "popis": "chalupník, Starý Bydžov 34; zahynul zasypán hlínou",
   "stav": "D",
-  "prameny": "10375/034",
+  "prameny": "10375/034; svatba 148-11 sken 122 (s. 237); úmrtí 153A-3553 sken 6 (s. 7); křest rejstřík 148-3 sken 45",
   "nalezy": [
-   "N812"
+   "N812",
+   "N822",
+   "N830",
+   "N834"
   ],
-  "povolani": [],
+  "povolani": [
+   "chalupník a familiant"
+  ],
   "mista": [
    "Starý Bydžov"
   ],
   "prijmeni": "Sládek",
-  "rokRazeni": 1747,
+  "rokRazeni": 1750,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1711",
+  "jmeno": "Anna Štěpánová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 1711,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Hlušiček",
+  "stav": "D",
+  "prameny": "148-11 sken 122 (s. 237); matka při křtu Kateřiny, 148-5 sken 66 (s. 77)",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Štěpánová",
+  "rokRazeni": 1750,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -5808,6 +5871,89 @@
    "a1709"
   ],
   "jistota": "hypoteza"
+ },
+ {
+  "id": "a3420",
+  "jmeno": "Václav Sládek",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 3420,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 6. 2. 1776",
+   "rok": 1776,
+   "typ": "před"
+  },
+  "popis": "Starý Bydžov",
+  "stav": "D",
+  "prameny": "148-11 sken 122 (s. 237), zemřelý otec ženicha Jana; křty dětí rejstřík 148-3 skeny 44 a 45 (P)",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1718,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a3421",
+  "jmeno": "Kateřina",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 3421,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Starý Bydžov",
+  "stav": "P",
+  "prameny": ", rodné příjmení neznámé; matka při křtech dětí 1744–1754, rejstřík 148-3 skeny 44 a 45",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Kateřina",
+  "rokRazeni": 1718,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a3422",
+  "jmeno": "Václav Štěpán",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 3422,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": {
+   "text": "po 6. 2. 1776",
+   "rok": 1776,
+   "typ": "po"
+  },
+  "popis": "Hlušičky (Malé Hlušice)",
+  "stav": "D",
+  "prameny": "148-11 sken 122 (s. 237), otec nevěsty Anny",
+  "nalezy": [],
+  "povolani": [],
+  "mista": [
+   "Malé Hlušice"
+  ],
+  "prijmeni": "Štěpán",
+  "rokRazeni": 1722,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a3424",
@@ -16332,13 +16478,20 @@
    "datum": "1849-12-26",
    "misto": "Chotělice"
   },
-  "umrti": null,
-  "popis": "",
+  "umrti": {
+   "text": "8. 9. 1851 Chotělice 10",
+   "rok": 1851,
+   "typ": "přesně",
+   "datum": "1851-09-08",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřel v roce a osmi měsících",
   "stav": "D",
   "prameny": "",
   "nalezy": [
    "17",
-   "71"
+   "71",
+   "N826"
   ],
   "povolani": [],
   "mista": [
@@ -19690,11 +19843,17 @@
    "datum": "1779-09-15",
    "misto": "Starý Bydžov 36"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "po 25. 5. 1801",
+   "rok": 1801,
+   "typ": "po"
+  },
   "popis": "",
   "stav": "P",
   "prameny": "",
-  "nalezy": [],
+  "nalezy": [
+   "N823"
+  ],
   "povolani": [],
   "mista": [
    "Starý Bydžov"
@@ -19817,6 +19976,36 @@
   ],
   "prijmeni": "Rosůlek",
   "rokRazeni": 1787,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "ru1_1",
+  "jmeno": "Jan Hollmann",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1773",
+   "rok": 1773,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "Starý Bydžov 69, vdovec",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N823"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Hollmann",
+  "rokRazeni": 1773,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -26320,6 +26509,227 @@
   "prijmeni": "Wurpsová",
   "rokRazeni": 1730,
   "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl1an",
+  "jmeno": "Anna Sládková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 24. 1. 1778 Starý Bydžov 34",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-01-24",
+   "misto": "Starý Bydžov 34"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N831"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládková",
+  "rokRazeni": 1778,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "sl1ma",
+  "jmeno": "Matěj Štefan Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 11. 9. 1781 Starý Bydžov 34",
+   "rok": 1781,
+   "typ": "přesně",
+   "datum": "1781-09-11",
+   "misto": "Starý Bydžov 34"
+  },
+  "umrti": {
+   "text": "12. 8. 1784 Starý Bydžov 34",
+   "rok": 1784,
+   "typ": "přesně",
+   "datum": "1784-08-12",
+   "misto": "Starý Bydžov 34"
+  },
+  "popis": "zemřel ve třech letech",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N831"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1781,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "sl2j1",
+  "jmeno": "Jiří Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 7. 5. 1744 Starý Bydžov",
+   "rok": 1744,
+   "typ": "přesně",
+   "datum": "1744-05-07",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N832"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1744,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl2va",
+  "jmeno": "Václav Josef Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 20. 3. 1746 Starý Bydžov",
+   "rok": 1746,
+   "typ": "přesně",
+   "datum": "1746-03-20",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N832"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1746,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl2ka",
+  "jmeno": "Kateřina Sládková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 15. 4. 1748 Starý Bydžov",
+   "rok": 1748,
+   "typ": "přesně",
+   "datum": "1748-04-15",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N832"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládková",
+  "rokRazeni": 1748,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl2pr",
+  "jmeno": "Prokop Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 1752 Starý Bydžov",
+   "rok": 1752,
+   "typ": "přesně",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N832"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1752,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl2j2",
+  "jmeno": "Jiří Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 1754 Starý Bydžov",
+   "rok": 1754,
+   "typ": "přesně",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N832"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1754,
   "pres": [],
   "jistota": "pravdepodobne"
  }
