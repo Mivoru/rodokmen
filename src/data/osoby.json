@@ -4956,6 +4956,7 @@
    "N685",
    "N733",
    "N745",
+   "N760",
    "N755"
   ],
   "povolani": [
@@ -5113,7 +5114,7 @@
   "vetev": 27,
   "narozeni": null,
   "umrti": {
-   "text": "po 26. 7. 1755, možná 22. 2. 1786 Robousy 22",
+   "text": "po 26. 7. 1755; možná 22. 2. 1786 Robousy 22, nebo 11. 3. 1791 Robousy 13",
    "rok": 1755,
    "typ": "po",
    "misto": "Robousy"
@@ -5123,7 +5124,8 @@
   "prameny": ", rodné příjmení neznámé; 70-19 sken 17 (s. 26), matka při křtu Josefa (870)",
   "nalezy": [
    "N669",
-   "N724"
+   "N724",
+   "N758"
   ],
   "povolani": [],
   "mista": [
@@ -20156,12 +20158,19 @@
    "datum": "1790-06-05",
    "misto": "Robousy"
   },
-  "umrti": null,
-  "popis": "",
+  "umrti": {
+   "text": "19. 1. 1791 Robousy 27",
+   "rok": 1791,
+   "typ": "přesně",
+   "datum": "1791-01-19",
+   "misto": "Robousy"
+  },
+  "popis": "zemřela v sedmi měsících",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N715"
+   "N715",
+   "N757"
   ],
   "povolani": [],
   "mista": [
@@ -22624,6 +22633,34 @@
   "jistota": "pravdepodobne"
  },
  {
+  "id": "zd1ann",
+  "jmeno": "Anna Ždárská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "po 24. 5. 1773",
+   "rok": 1773,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N759"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Ždárská",
+  "rokRazeni": 1731,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
   "id": "a1737_1",
   "jmeno": "Jiří Kazda",
   "pohlavi": "M",
@@ -22670,6 +22707,32 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Soukupová(?)",
+  "rokRazeni": 1731,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "zd1ann_1",
+  "jmeno": "Matěj Kopecký",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Dolní Zámezí 17, syn domkáře Matěje Kopeckého",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N759",
+   "N737"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kopecký",
   "rokRazeni": 1731,
   "rokOdhad": true,
   "pres": [],

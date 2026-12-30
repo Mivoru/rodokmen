@@ -2512,6 +2512,13 @@
   "zdroj": "187-7 sken 70",
   "predek": 1736
  },
+ "N737": {
+  "nadpis": "Anna Ždárská × Matěj Kopecký",
+  "stav": "P",
+  "text": "24. 5. 1773 Železnice: Anna, dcera zemřelého domkáře Václava Ždárského, × Matěj, syn domkáře Matěje Kopeckého, Dolní Zámezí 17. Nejspíš táž Anna svědčila 3. 5. 1768, kdy už byl její otec mrtvý. Nejspíš jde o našeho Václava (1736), který zemřel 26. 4. 1768.",
+  "zdroj": "187-7 skeny 75 a 61",
+  "predek": 1736
+ },
  "N738": {
   "nadpis": "Alžběta Křišpínová (869): úmrtí",
   "stav": "D",
@@ -2594,6 +2601,34 @@
   "stav": "P",
   "text": "Dne 26. 4. 1768 zemřel v Podůlší Václav Ždárský, zaopatřen svátostmi, 65 let, pohřben 28. 4.; narodil se tedy asi 1703. Je to jediný Václav Ždárský zemřelý v železnické farnosti mezi lednem 1768 a 29. 1. 1771, kdy byl šenkýř Václav už mrtvý, a odpovídá i svědkyně Anna, dcera zemřelého Václava, 3. 5. 1768. Zápis povolání ani příbuzné neuvádí, proto zůstává jen pravděpodobný.",
   "zdroj": "187-7 sken 100; vyloučení skeny 99–106",
+  "predek": 1736
+ },
+ "N757": {
+  "nadpis": "Dorota Ždárská (* 1790): úmrtí",
+  "stav": "D",
+  "text": "sestra Jana (434), křtěná 5. 6. 1790: zemřela 19. 1. 1791 Robousy 27, 7 měsíců, dcera šenkýře.",
+  "zdroj": "70-34 sken 89 (s. 1)",
+  "predek": 434
+ },
+ "N758": {
+  "nadpis": "Kateřina Erbanová (1741): druhá možnost úmrtí",
+  "stav": "P",
+  "text": "Vedle Kateřiny Erbanové z č. 22 († 22. 2. 1786, 60 let) přichází v úvahu i podruhyně Kateřina Erbanová, † 11. 3. 1791 Robousy 13, 70 let (* asi 1721). Ani jeden zápis neuvádí manžela, nelze tedy rozhodnout, která byla vdovou po Matěji Erbanovi (1740).",
+  "zdroj": "70-34 sken 89 (s. 1)",
+  "predek": 1741
+ },
+ "N759": {
+  "nadpis": "Anna Ždárská, provdaná Kopecká",
+  "stav": "P",
+  "text": "nejspíš sestra Jiřího (868): 3. 2. 1767 svědčí na svatbě jako dcera žijícího Václava Ždárského z Podůlší, 3. 5. 1768 už jako dcera zemřelého. To odpovídá úmrtí Václava (1736) dne 26. 4. 1768. Dne 24. 5. 1773 se provdala za Matěje, syna domkáře Matěje Kopeckého, Dolní Zámezí 17.",
+  "zdroj": "187-7 skeny 58, 61, 75 a 100",
+  "predek": 868
+ },
+ "N760": {
+  "nadpis": "Václav Ždárský (1736) jako svědek",
+  "stav": "P",
+  "text": "V letech 1765–1767 je Václav Ždárský z Podůlší opakovaně hlavním svědkem na svatbách v Podůlší a okolí (7. 8. 1765, 21. 1., 26. 1. a 5. 2. 1766, 11. 1., 3. 2. a 30. 9. 1767). Šenkýř byl zjevně vážený a všem známý; 30. 9. 1767 svědčí spolu se synem Janem.",
+  "zdroj": "187-7 skeny 54–59",
   "predek": 1736
  }
 }

@@ -3270,6 +3270,22 @@
   ]
  },
  {
+  "id": "zd1ann_1-zd1ann",
+  "otec": "zd1ann_1",
+  "matka": "zd1ann",
+  "svatba": {
+   "text": "24. 5. 1773",
+   "rok": 1773,
+   "typ": "přesně",
+   "datum": "1773-05-24"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N759",
+   "N737"
+  ]
+ },
+ {
   "id": "krdor_1-krdor",
   "otec": "krdor_1",
   "matka": "krdor",
