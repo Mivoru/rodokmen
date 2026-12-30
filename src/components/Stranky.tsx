@@ -27,7 +27,7 @@ export function Domu() {
       </section>
       <section className="stranka uvod"><h2>Odkud přicházíme</h2>
         <div className="dva"><p className="uvodni">Naši předci byli převážně baráčníci, podruzi, domkáři a řemeslníci. V matrikách najdeme zámečníky, ševce, krejčí, šenkýře i několik rychtářů. Většina z nich prožila život v okruhu pár vesnic a o jejich svatbách, dětech a stěhování mluví jen krátké zápisy farářů.</p>
-          <p>Data vznikla čtením matrik, většinou přímo z originálů. Ne všechno je jisté, a proto má každý člověk označení, zda je doložený, pravděpodobný, nebo jde o hypotézu. Žijící členy rodiny nezveřejňujeme.</p></div>
+          <p>Data vznikla čtením matrik, většinou přímo z originálů. Ne všechno je jisté, a proto má každý člověk označení, zda je doložený, pravděpodobný, nebo jde o hypotézu. Žijící členové rodiny jsou jen v části na heslo.</p></div>
         <div className="rody-k">{linie.map(l => { const n = osoby.filter(o => o.linie === l.id); return <a key={l.id} href={`#/strom?linie=${l.id}`} style={S(l.barva)}><h3>{l.nazev}</h3><p className="kraj">{l.kraj}</p><p>{l.text}</p><span>{n.filter(o => o.predek).length} předků, {cz(n.filter(o => !o.predek).length, 'další příbuzný', 'další příbuzní', 'dalších příbuzných')}</span></a>; })}</div>
       </section>
       <section className="stranka"><h2>Příběhy z matrik</h2><div className="pribehy-n">{['unor-1812', 'dva-sourozenci', 'svobodny-zamecnik', 'baba-rozina'].map(i => { const p = pribehy.find(x => x.id === i)!; return <a key={i} href={`#/pribehy/${i}`}><span>{p.obdobi}</span><h3>{p.titul}</h3><p>{p.text[0]}</p></a>; })}</div><p><a href="#/pribehy">Všechny příběhy</a></p></section>
@@ -135,7 +135,7 @@ export function OProjektu() {
       <h2>Jak vznikl</h2><p>Základem byl starší rodinný rodokmen. Údaje jsme ověřovali v digitalizovaných matrikách, hlavně ve sbírkách archivů v Zámrsku, Plzni a Praze. Kde to šlo, četli jsme původní zápisy, jinde rejstříky.</p>
       <h2>Co znamená jistota</h2><table><tbody>{(Object.keys(JISTOTA) as Jistota[]).map(j => <tr key={j}><td><Znacka j={j} /></td><td>{JISTOTA[j].popis}</td><td>{cz(pc(j), 'předek', 'předci', 'předků')}</td></tr>)}</tbody></table>
       <p>Zápisy si občas odporují: liší se věk, číslo domu i jméno matky. Rozpory neškrtáme, ale necháváme je u profilu v části Prameny a badatelské záznamy.</p>
-      <h2>Kdo tu chybí a proč</h2><p>Žijící lidé v rodokmenu nejsou, ani jejich jména. U nejmladší zveřejněné generace uvádíme jen roky. Chybí také lidé, jejichž příbuzenství zatím nejde doložit ani rozumně odhadnout. Portréty zatím nemáme, místo nich je monogram.</p>
+      <h2>Kdo tu chybí a proč</h2><p>Žijící lidé ve veřejném rodokmenu nejsou, ani jejich jména. Rodina je najde v zašifrované části <a href="#/rodina">Dnešní rodina</a>, kterou otevře heslo. U nejmladší zveřejněné generace uvádíme jen roky. Chybí také lidé, jejichž příbuzenství zatím nejde doložit ani rozumně odhadnout. Portréty zatím nemáme, místo nich je monogram.</p>
       <p>Počet {predkove.length} předků nezapočítává dvakrát Jana Matyse staršího, který v rodokmenu stojí na dvou místech.</p>
       <h2>Data a úpravy</h2><p>Osoby, manželství, vazby rodičů a dětí, záznamy i příběhy jsou v samostatných souborech JSON. Nového člověka stačí doplnit do dat, strom i profily se přepočítají samy.</p>
       <p className="tiche">V datech je {osoby.length} osob a {rodiny.length} rodin.</p>

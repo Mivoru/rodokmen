@@ -2,18 +2,19 @@ import { memo, useCallback, useEffect, useMemo, useState } from 'react';
 import { O, R, barva, cesta, generaceCisla, kratce, leta, linie, nazevGenerace, nazevVetve, obdobiGenerace, osoby, partner, potomci, predci, rodice, rodinyOsoby, deti, vetve } from '../lib/data';
 import { rozloz, skupinaOsoby, xg, KARTA, VYSKA, SIRKA, type Uzel, type Spoj } from '../lib/layout';
 import { usePanZoom } from '../lib/panzoom';
-import { profil } from '../lib/cesty';
+import { jdi, profil } from '../lib/cesty';
 import { VyberOsoby, Znacka } from './ui';
 import Mapka from './Mapka';
 
 const zkrat = (s: string, n = 25) => (s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s);
 
+const naRodinu = () => jdi('#/rodina');
 /** 0 = jen barevné bloky, 1 = velká jména, 2 = vše */
 export type Detail = 0 | 1 | 2;
 export type Vyrez = { x0: number; y0: number; x1: number; y1: number };
-export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez, zvyr, linieF, vybrana, onVyber, onSkupina, onSbal, rozbalene }: {
+export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez, zvyr, linieF, vybrana, onVyber, onSkupina, onSbal, onRodina, rozbalene }: {
   uzly: Uzel[]; spoje: Spoj[]; korenY: number[]; detail: Detail; vyrez: Vyrez | null; zvyr: Set<string> | null; linieF: string; vybrana: string | null; rozbalene: Set<number>;
-  onVyber: (u: Uzel) => void; onSkupina: (n: number) => void; onSbal: (n: number) => void;
+  onVyber: (u: Uzel) => void; onSkupina: (n: number) => void; onSbal: (n: number) => void; onRodina?: () => void;
 }) {
   const poz = new Map(uzly.map(u => [u.klic, u]));
   const jas = (ids: (string | null)[]) => (zvyr ? ids.every(i => i && zvyr.has(i)) : true) && (!linieF || ids.some(i => i && O.get(i)!.linie === linieF));
@@ -43,9 +44,9 @@ export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez,
           );
         })}
       </g>
-      <g transform={`translate(${xg(2)} ${(korenY[0] + korenY[1] + korenY[2] + korenY[3]) / 4})`} className="koren">
-        <title>Žijící členové rodiny. Jejich údaje nezveřejňujeme.</title>
-        <rect y={-44} width={KARTA} height={88} rx={12} /><text x={KARTA / 2} y={-6} textAnchor="middle">Dnešní rodina</text><text x={KARTA / 2} y={16} textAnchor="middle" className="male">žijící osoby nezveřejňujeme</text>
+      <g transform={`translate(${xg(2)} ${(korenY[0] + korenY[1] + korenY[2] + korenY[3]) / 4})`} className="koren" role="link" tabIndex={0} aria-label="Dnešní rodina, na heslo" onClick={onRodina ?? naRodinu} onKeyDown={e => { if (e.key === 'Enter') { e.stopPropagation(); naRodinu(); } }}>
+        <title>Žijící členové rodiny, zobrazí se po zadání hesla.</title>
+        <rect y={-44} width={KARTA} height={88} rx={12} /><text x={KARTA / 2} y={-6} textAnchor="middle">Dnešní rodina</text><text x={KARTA / 2} y={16} textAnchor="middle" className="male">zobrazit na heslo</text>
       </g>
       {uzly.map(u => {
         if (!vidno(u.g, u.y - VYSKA, u.y + VYSKA)) return null;
@@ -126,6 +127,7 @@ export default function Strom({ q }: { q: URLSearchParams }) {
   }, [cil, L]);
 
   const onVyber = useCallback((u: Uzel) => { if (pz.tah.current) return; if (u.kopie) ukaz(u.id); else { setVyb(u.id); setHledaCestu(false); } }, [ukaz]);
+  const onRodina = useCallback(() => { if (!pz.tah.current) naRodinu(); }, []);
   /** Po rozbalení drží osobu, na kterou se kliklo, na stejném místě obrazovky. */
   const drz = useCallback((n: number, f: () => void) => { if (pz.tah.current) return; f(); setCil({ id: 'a' + n }); }, []);
   const onSkupina = useCallback((n: number) => drz(n, () => setRozb(s => { const z = new Set(s); z.has(n) ? z.delete(n) : z.add(n); return z; })), [drz]);
@@ -143,7 +145,7 @@ export default function Strom({ q }: { q: URLSearchParams }) {
     <div className="strom" ref={ref} onKeyDown={pz.klavesy}>
       <svg className={['bloky', 'daleko', ''][detail]} data-osob={L.uzly.length} role="group" aria-label="Interaktivní rodokmen">
         <g transform={`translate(${t.x} 0) scale(${t.k} 1)`}>{generaceCisla.map((g, i) => <rect key={g} x={xg(g) - (SIRKA - KARTA) / 2} width={SIRKA} height="100%" className={i % 2 ? 'pas a' : 'pas'} />)}</g>
-        <g transform={`translate(${t.x} ${t.y}) scale(${t.k})`}><Kresba uzly={L.uzly} spoje={L.spoje} korenY={L.korenY} detail={detail} vyrez={vyrez} zvyr={zvyr} linieF={linieF} vybrana={vyb} rozbalene={rozb} onVyber={onVyber} onSkupina={onSkupina} onSbal={onSbal} /></g>
+        <g transform={`translate(${t.x} ${t.y}) scale(${t.k})`}><Kresba uzly={L.uzly} spoje={L.spoje} korenY={L.korenY} detail={detail} vyrez={vyrez} zvyr={zvyr} linieF={linieF} vybrana={vyb} rozbalene={rozb} onVyber={onVyber} onSkupina={onSkupina} onSbal={onSbal} onRodina={onRodina} /></g>
       </svg>
       <div className="hlavicky" aria-hidden="true">
         {generaceCisla.filter(g => g > 2).map(g => { const p = obdobiGenerace(g); const w = SIRKA * t.k; return <button key={g} tabIndex={-1} data-ui onClick={() => naGeneraci(g)} style={{ left: t.x + (xg(g) + KARTA / 2) * t.k, width: w }}><b>{w > 90 ? nazevGenerace(g) : w > 24 || g % 2 ? g + '.' : ''}</b>{p && w > 110 && <span>nar. {p[0] === p[1] ? p[0] : `${p[0]}–${p[1]}`}</span>}</button>; })}

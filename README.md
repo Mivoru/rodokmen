@@ -37,4 +37,4 @@ Novou osobu přidáte tak, že ji zapíšete do `osoby.json`, její rodiče nebo
 
 ## Soukromí
 
-Žijící lidé v datech nejsou a nepatří do nich. U nejmladší zveřejněné generace jsou jen roky. `npm run kontrola` zastaví sestavení, pokud by v datech byl člověk, který může žít.
+Žijící lidé ve veřejných datech nejsou a nepatří do nich. Jsou jen v `src/data/rodina-sifra.json`, zašifrovaní heslem (PBKDF2 a AES-GCM). Soubor vytváří `scripts/zasifruj.mjs`. Heslo ani nešifrovaný zdroj do repozitáře nepatří. U nejmladší zveřejněné generace jsou jen roky. `npm run kontrola` zastaví sestavení, pokud by v datech byl člověk, který může žít.
