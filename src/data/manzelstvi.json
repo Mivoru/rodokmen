@@ -3395,6 +3395,20 @@
   ]
  },
  {
+  "id": "er1dka_1-er1dka",
+  "otec": "er1dka_1",
+  "matka": "er1dka",
+  "svatba": {
+   "text": "před 19. 6. 1775",
+   "rok": 1775,
+   "typ": "před"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N818"
+  ]
+ },
+ {
   "id": "a1742-a1742_1",
   "otec": "a1742",
   "matka": "a1742_1",

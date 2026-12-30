@@ -3615,7 +3615,8 @@
    "N777",
    "N791",
    "N797",
-   "N809"
+   "N809",
+   "N820"
   ],
   "povolani": [
    "sedlák"
@@ -4587,7 +4588,9 @@
   "popis": "Starý Bydžov 37 (r. 1808 psáno 43)",
   "stav": "D",
   "prameny": "10375/034",
-  "nalezy": [],
+  "nalezy": [
+   "N812"
+  ],
   "povolani": [],
   "mista": [
    "Starý Bydžov"
@@ -5207,7 +5210,8 @@
    "N649",
    "N671",
    "N788",
-   "N792"
+   "N792",
+   "N819"
   ],
   "povolani": [
    "sedlák"
@@ -19932,11 +19936,11 @@
   "vetev": 27,
   "narozeni": null,
   "umrti": {
-   "text": "mezi 10",
-   "rok": null,
+   "text": "mezi 18. 11. 1773 a 18. 2. 1776",
+   "rok": 1773,
    "typ": "mezi"
   },
-  "popis": "1773 a 18. 2. 1776",
+  "popis": "první žena, dcera Jiřího Rytíře z Robous, vdova po Matěji Knapovi",
   "stav": "D",
   "prameny": "",
   "nalezy": [
@@ -20559,9 +20563,11 @@
   "linie": "pribyl",
   "vetev": 27,
   "narozeni": {
-   "text": "asi 1769",
-   "rok": 1769,
-   "typ": "asi"
+   "text": "17. 5. 1770 Robousy 23",
+   "rok": 1770,
+   "typ": "přesně",
+   "datum": "1770-05-17",
+   "misto": "Robousy"
   },
   "umrti": {
    "text": "po 19. 11. 1799",
@@ -20572,14 +20578,15 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "190"
+   "190",
+   "N813"
   ],
   "povolani": [],
   "mista": [
    "Robousy"
   ],
   "prijmeni": "Erban",
-  "rokRazeni": 1769,
+  "rokRazeni": 1770,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -20616,6 +20623,37 @@
   ],
   "prijmeni": "Erban",
   "rokRazeni": 1773,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "eran5",
+  "jmeno": "Anna Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "17. 11. 1775 Robousy 23",
+   "rok": 1775,
+   "typ": "přesně",
+   "datum": "1775-11-17",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N817"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1775,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -23499,6 +23537,37 @@
   "jistota": "dolozeno"
  },
  {
+  "id": "krjk2",
+  "jmeno": "Jan Křtitel Křišpín",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "22. 5. 1772 Robousy 6",
+   "rok": 1772,
+   "typ": "přesně",
+   "datum": "1772-05-22",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N814"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpín",
+  "rokRazeni": 1772,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
   "id": "krdor_1",
   "jmeno": "Jan Klobouček",
   "pohlavi": "M",
@@ -24020,12 +24089,17 @@
    "datum": "1753-10-30",
    "misto": "Robousy"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "po 19. 6. 1775",
+   "rok": 1775,
+   "typ": "po"
+  },
   "popis": "",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N780"
+   "N780",
+   "N816"
   ],
   "povolani": [],
   "mista": [
@@ -24089,6 +24163,97 @@
   ],
   "prijmeni": "Erban",
   "rokRazeni": 1768,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1ka",
+  "jmeno": "Kateřina Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 6. 5. 1770 Robousy",
+   "rok": 1770,
+   "typ": "přesně",
+   "datum": "1770-05-06",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N815"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1770,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1dka_1",
+  "jmeno": "Jiří Militký",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "podruh, Robousy 21",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N818"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "podruh"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Militký",
+  "rokRazeni": 1753,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "mi1an",
+  "jmeno": "Anna Militká",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "19. 6. 1775 Robousy 21",
+   "rok": 1775,
+   "typ": "přesně",
+   "datum": "1775-06-19",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N818"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Militká",
+  "rokRazeni": 1775,
   "pres": [],
   "jistota": "pravdepodobne"
  },

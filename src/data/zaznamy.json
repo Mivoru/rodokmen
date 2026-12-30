@@ -2945,5 +2945,68 @@
   "text": "Jan Červený ze Lhoty zemřel 5. 3. 1758, 48 let, zaopatřen svátostmi (* asi 1710). Nejspíš je to Jan, kterému se s manželkou Annou v květnu 1757 narodil syn Jan. Mohl by být příbuzný Jana Červeného ml. (892), snad jeho otec; doklad chybí.",
   "zdroj": "187-1 sken 135 (s. 240)",
   "predek": 892
+ },
+ "N812": {
+  "nadpis": "Jan Sládek, Starý Bydžov 34: úmrtí 1791",
+  "stav": "P",
+  "text": "12. 7. 1791 zemřel ve Starém Bydžově č. 34 chalupník Jan Sládek, 38 let, „zabil se jsa zasypán hlínou“. Nejspíš to není předek (1710), který je psán z č. 37, ale jiný Jan z č. 34, manžel Anny Štěpánové (svatba 6. 2. 1776). Úmrtí předka před 27. 1. 1802 je potřeba hledat dál.",
+  "zdroj": "153A-3553 sken 6 (s. 7); rejstřík 153A-5846 sken 37",
+  "predek": 1710
+ },
+ "N813": {
+  "nadpis": "Josef Erban (* 1770): přesné narození",
+  "stav": "D",
+  "text": "bratr Kateřiny (435): narozen a křtěn 17. 5. 1770 Robousy, otec Josef Erban (870), matka Alžběta roz. Regmanová (871); kmotr Tomáš Blažej, svědkové Václav Hurych a Anna, manželka Jana Fejfara. Je to Josef, který se 19. 11. 1799 oženil s Kateřinou Ždárskou; dřívější odhad narození byl 1769.",
+  "zdroj": "70-19 sken 73 (s. 139)",
+  "predek": 435
+ },
+ "N814": {
+  "nadpis": "Jan Křtitel Křišpín (* 1772)",
+  "stav": "D",
+  "text": "polorodý bratr Alžběty (869): * 22. 5., křest 24. 5. 1772 Robousy 6, otec Jiří Křišpín (1738), sedlák, matka Ludmila, dcera Václava Militkého z Dílců; kmotr Tomáš Blažej, svědkové šenkýř Jiří Ždárský (868) a Kateřina, manželka Jana Rytíře.",
+  "zdroj": "70-20 sken 9 (s. 11)",
+  "predek": 869
+ },
+ "N815": {
+  "nadpis": "Kateřina Erbanová (* 1770), dcera Jana a Anny Škrutové",
+  "stav": "P",
+  "text": "neteř Josefa (870): křest 6. 5. 1770 Robousy, otec Jan Erban, matka Anna roz. Škrutová; kmotra Ludmila Škrutová, svědkové Václav Šádek z Moravčic a Matěj Křenovský.",
+  "zdroj": "70-19 sken 73 (s. 138)",
+  "predek": 870
+ },
+ "N816": {
+  "nadpis": "Dorota Kateřina Erbanová (* 1753): dospělosti se dožila",
+  "stav": "P",
+  "text": "nejspíš sestra Josefa (870): v květnu 1772 je v Robousích svědkyní Dorota, dcera po zemřelém sedláku Josefu Erbanovi (1740). Jiná Dorota Erbanová měla 23. 12. 1770 syna Františka Adama s vojákem Jiřím Drbohlavem od pluku Jung-Colloredo; svědčila vdova Dorota Erbanová (1741), podle křtu další dcery Ludmily 7. 12. 1775 to ale byla dcera Jana Erbana.",
+  "zdroj": "70-20 sken 9 (s. 11); 70-19 sken 75 (s. 152); 70-20 sken 19 (s. 31)",
+  "predek": 870
+ },
+ "N817": {
+  "nadpis": "Anna Erbanová (* 1775)",
+  "stav": "D",
+  "text": "sestra Kateřiny (435): * 17. 11., křest 18. 11. 1775 Robousy 23, otec sedlák Josef Erban (870), matka Alžběta, dcera Jana Regmana (871); kmotra Dorota, manželka správce dvora Nachodsko Václava Vaňka, svědkové Kateřina Blažejová a sedlák Jan Erban.",
+  "zdroj": "70-20 sken 19 (s. 31)",
+  "predek": 435
+ },
+ "N818": {
+  "nadpis": "Dorota Erbanová × Jiří Militký",
+  "stav": "P",
+  "text": "nejspíš sestra Josefa (870), křtěná 30. 10. 1753 jako Dorota Kateřina: Robousy 21, tedy v nejspíš rodném domě Erbanových. Dcera Anna * 19. 6., křest 20. 6. 1775, otec podruh Jiří Militký, matka Dorota, dcera Josefa Erbana z Robous; kmotra Ludmila Škrutová. Dcerou Josefa (870) být nemůže, jeho Dorota se narodila až 1768.",
+  "zdroj": "70-20 sken 18 (s. 28)",
+  "predek": 870
+ },
+ "N819": {
+  "nadpis": "Kateřina Novotná (vdova Regmanová) × Tomáš Břízek: děti",
+  "stav": "P",
+  "text": "Kateřina, třetí žena a vdova Jana Regmana (1742), měla s druhým manželem Tomášem Břízkem v Robouské Lhotě 12 dcery Annu (* 24. 2., křest 26. 2. 1775) a Kateřinu (* 21. 8., křest 24. 8. 1777). Zápis ji uvádí jako dceru Josefa Novotného.",
+  "zdroj": "70-20 skeny 17 (s. 26) a 26 (s. 44)",
+  "predek": 1742
+ },
+ "N820": {
+  "nadpis": "Jan Erban, sedlák v Robousích: druhá žena Kateřina",
+  "stav": "P",
+  "text": "Manželka sedláka Jana Erbana se ještě v květnu 1771 jmenuje Anna, v listopadu 1776 už Kateřina. Jan, manžel Anny Škrutové a nejspíš bratr Josefa (870), se tedy zřejmě oženil podruhé; může jít i o staršího Jana Erbana.",
+  "zdroj": "70-20 skeny 6 (s. 5) a 23 (s. 38)",
+  "predek": 870
  }
 }

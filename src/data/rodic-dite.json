@@ -1091,6 +1091,11 @@
  },
  {
   "rodina": "a870-a871",
+  "dite": "eran5",
+  "stav": "D"
+ },
+ {
+  "rodina": "a870-a871",
   "dite": "a435",
   "stav": "D"
  },
@@ -2790,6 +2795,11 @@
   "stav": "D"
  },
  {
+  "rodina": "a1738-a1738_1",
+  "dite": "krjk2",
+  "stav": "D"
+ },
+ {
   "rodina": "krdor_1-krdor",
   "dite": "kljos",
   "stav": "D"
@@ -2842,6 +2852,16 @@
  {
   "rodina": "er1jan-er1jan_1",
   "dite": "er1js",
+  "stav": "P"
+ },
+ {
+  "rodina": "er1jan-er1jan_1",
+  "dite": "er1ka",
+  "stav": "P"
+ },
+ {
+  "rodina": "er1dka_1-er1dka",
+  "dite": "mi1an",
   "stav": "P"
  },
  {
