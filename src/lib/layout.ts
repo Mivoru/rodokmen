@@ -4,7 +4,7 @@ import { O, R, rodinaPuvodu, rodinyOsoby, partner, potomci, type Rodina } from '
 export const SIRKA = 262, KARTA = 200, RADEK = 50, VYSKA = 42;
 export const xg = (g: number) => (g - 2) * SIRKA;
 
-export type Uzel = { klic: string; id: string; g: number; y: number; kopie: boolean; skupina?: number; pocet?: number; sbaleno?: boolean; predek: boolean };
+export type Uzel = { klic: string; id: string; g: number; y: number; kopie: boolean; skupina?: number; pocet?: number; sbaleno?: boolean; bezRodicu?: boolean; predek: boolean };
 export type Spoj = { klic: string; rodina: string; g: number; rodice: string[]; deti: { klic: string; stav: string }[]; hlavni: boolean; posun: number };
 type Blok = { uzly: Uzel[]; spoje: Spoj[]; min: Map<number, number>; max: Map<number, number> };
 
@@ -49,6 +49,7 @@ export function skupinaOsoby(id: string): number | null {
   while (x && !videno.has(x)) {
     videno.add(x); const o = O.get(x)!; if (o.predek) return x === id ? null : o.cislo!;
     const r: Rodina | undefined = rodinaPuvodu(x) ?? rodinyOsoby(x)[0]; if (!r) return null;
+    if (!r.otec && !r.matka) return r.deti.map(d => O.get(d.id)!).find(d => d.predek)?.cislo ?? null;
     const p = [r.otec, r.matka].find(y => y && O.get(y)!.predek);
     if (p) return O.get(p)!.cislo === 836 || O.get(p)!.cislo === 837 ? 418 : O.get(p)!.cislo! >> 1;
     x = rodinaPuvodu(x) ? (r.otec && rodinaPuvodu(r.otec) ? r.otec : r.matka ?? r.otec ?? undefined) : partner(r, x) ?? undefined;
@@ -87,6 +88,7 @@ export function rozloz(rozbalene: Set<number>, sbalene: Set<number>) {
     const cizi = [r.otec, r.matka].some(p => p && O.get(p)!.cislo! >> 1 !== n);
     U.skupina = n; U.pocet = cizi ? 0 : pocetPribuznych(n); U.sbaleno = sbalene.has(n);
     if (sbalene.has(n)) return { b: S, klic: ja.klic };
+    U.bezRodicu = !r.otec && !r.matka;
     const rod = (p: string | null) => (p ? (cizi ? uzel(p, g + 1, true) : nahoru(O.get(p)!.cislo!)) : null);
     const F = rod(r.otec), M = rod(r.matka);
     const kids: Spoj['deti'] = [{ klic: ja.klic, stav: r.deti.find(d => d.id === id)!.stav }];
@@ -99,6 +101,7 @@ export function rozloz(rozbalene: Set<number>, sbalene: Set<number>) {
         pridejRodinu(S, p === r.otec ? F!.klic : M!.klic, p, f, g + 1, i, 12);
       });
     }
+    if (!F && !M) { if (kids.length > 1) S.spoje.push({ klic: r.id + '/' + ja.klic, rodina: r.id, g: g + 1, rodice: [], deti: kids, hlavni: true, posun: 44 }); return { b: S, klic: ja.klic }; }
     let B: Blok; const y = (b: Blok, k: string) => b.uzly.find(u => u.klic === k)!.y;
     if (F) {
       B = F.b; const lo = pod(B, S); posun(S, lo === -Infinity ? y(B, F.klic) + (M ? RADEK / 2 : 0) : lo);
@@ -114,11 +117,18 @@ export function rozloz(rozbalene: Set<number>, sbalene: Set<number>) {
     return { b: B, klic: ja.klic };
   };
   const vse = prazdny(); const korenY: number[] = [];
+  // Po odemčení dnešní rodiny začíná strom osobou číslo 1, jinak čtyřmi prarodiči rodičů.
+  /** stred a prvni: kde strom začíná (řádek a sloupec), korenY je prázdné, když je dnešní rodina odemčená */
+  const vysledek = (stred: number, prvni: number) => ({ uzly: vse.uzly, spoje: vse.spoje, korenY, stred, prvni, mez: { y0: Math.min(...vse.min.values()) - RADEK, y1: Math.max(...vse.max.values()) + RADEK } });
+  if (O.has('a1')) { const { b, klic } = nahoru(1); spoj(vse, b); const y = (k: string) => vse.uzly.find(u => u.klic === k);
+    // Nejmladší tři sloupce drží pohromadě v mezeře mezi předky Václava a Hany, jinak by je široké větve roztáhly od sebe.
+    const u3 = y('a3'), u6 = y('a6'), u7 = y('a7'), nad = y('a13'), podH = y('a14');
+    if (u3 && u6 && u7 && nad && podH) { const c = (nad.y + podH.y) / 2, d = c - u3.y; for (const u of vse.uzly) if (u.g < 2) u.y += d; u6.y = c - RADEK / 2; u7.y = c + RADEK / 2; }
+    return vysledek(y(klic)!.y, 0); }
   for (const n of [12, 13, 14, 15]) {
     const { b, klic }: { b: Blok; klic: string } = nahoru(n); const t = pod(vse, b, RADEK * (n === 14 ? 2.4 : 1.4)); posun(b, t === -Infinity ? 0 : t);
     korenY.push(b.uzly.find(u => u.klic === klic)!.y); spoj(vse, b);
   }
-  const h = Math.max(...vse.max.values()), d = Math.min(...vse.min.values());
-  return { uzly: vse.uzly, spoje: vse.spoje, korenY, mez: { y0: d - RADEK, y1: h + RADEK } };
+  return vysledek(korenY.reduce((a, b) => a + b) / 4, 2);
 }
 export const rodinaZaznam = (id: string) => R.get(id)!;

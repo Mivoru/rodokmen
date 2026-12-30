@@ -12,7 +12,7 @@ export type Osoba = {
   id: string; jmeno: string; prijmeni: string; pohlavi: string; predek: boolean; cislo?: number; generace: number;
   linie: string; vetev: number | null; narozeni: Udaj; umrti: Udaj; popis: string; stav: string; prameny: string;
   nalezy: string[]; povolani: string[]; mista: string[]; rokRazeni: number; rokOdhad?: boolean; pres: string[];
-  jistota: Jistota; provdana?: string; omezeno?: boolean; prizeny?: boolean; totozny?: string;
+  jistota: Jistota; provdana?: string; omezeno?: boolean; prizeny?: boolean; totozny?: string; zijici?: boolean; pozn?: string;
 };
 export type Rodina = {
   id: string; otec: string | null; matka: string | null; svatba: Udaj; stav: string; nalezy: string[];
@@ -37,10 +37,11 @@ export const vetve = vetveJson.vetve;
 
 const puvod = new Map<string, Rodina>();
 const manz = new Map<string, Rodina[]>();
-for (const r of rodiny) {
+function zapoj(r: Rodina) {
   for (const d of r.deti) puvod.set(d.id, r);
-  for (const p of [r.otec, r.matka]) if (p) manz.set(p, [...(manz.get(p) ?? []), r]);
+  for (const p of [r.otec, r.matka]) if (p) manz.set(p, [...(manz.get(p) ?? []).filter(x => x !== r), r]);
 }
+rodiny.forEach(zapoj);
 for (const l of manz.values()) l.sort((a, b) => rokRodiny(a) - rokRodiny(b));
 
 function rokRodiny(r: Rodina) {
@@ -104,6 +105,7 @@ export const nazevVetve = (o: Osoba) => {
 const PRED: Record<string, string> = { přesně: '', asi: 'asi ', před: 'před ', po: 'po ', mezi: 'asi ' };
 export const kratce = (u: Udaj) => (u?.rok ? PRED[u.typ] + u.rok : u ? u.text : '?');
 export function leta(o: Osoba) {
+  if (o.zijici) return o.pozn ?? 'dnešní rodina';
   if (!o.narozeni && !o.umrti) return o.rokRazeni ? `žil${o.pohlavi === 'F' ? 'a' : ''} kolem ${Math.round((o.rokRazeni + 30) / 10) * 10}` : '';
   return `${o.narozeni ? '* ' + kratce(o.narozeni) : ''}${o.narozeni && o.umrti ? '  ' : ''}${o.umrti ? '† ' + kratce(o.umrti) : ''}`;
 }
@@ -123,9 +125,11 @@ export function hledej(q: string, max = 30, zdroj = osoby) {
   }).filter(x => !!x).sort((a, b) => b!.s - a!.s || b!.o.rokRazeni - a!.o.rokRazeni).slice(0, max).map(x => x!.o);
 }
 export const generaceCisla = [...new Set(osoby.map(o => o.generace))].sort((a, b) => a - b);
-export const nazevGenerace = (g: number) => `${g}. generace`;
+export const nazevGenerace = (g: number) => (g ? `${g}. generace` : 'Nejmladší generace');
+/** Číslo 1 je výchozí osoba celého číslování, sama sobě předkem není. */
+export const jePredek = (o: Osoba) => o.predek && o.cislo !== 1;
 export function obdobiGenerace(g: number) {
-  const l = osoby.filter(o => o.generace === g && o.predek).map(o => o.rokRazeni).sort((a, b) => a - b);
+  const l = osoby.filter(o => o.generace === g && o.predek && !o.zijici).map(o => o.rokRazeni).sort((a, b) => a - b);
   return l.length ? ([l[0], l[l.length - 1]] as const) : null;
 }
 
@@ -146,3 +150,34 @@ export const vsechnyUdalosti: Udalost[] = [
   ...udalosti.stehovani.map(s => ({ rok: s.rok, datum: `${s.rok}`, typ: 'stehovani' as const, titul: s.titul, pozn: s.poznamka, osoby: s.osoby, linie: O.get(s.osoby[0])!.linie, asi: true })),
   ...udalosti.dejiny.map(d => ({ rok: d.rok, do: d.do, datum: `${d.rok}`, typ: 'dejiny' as const, titul: d.titul, osoby: [] })),
 ].sort((a, b) => a.datum.localeCompare(b.datum));
+
+// Dnešní rodina. Po zadání hesla se přidá k veřejným datům jen v paměti otevřené stránky, po zamčení zase zmizí.
+export type Clen = { id: string; verejna?: string; jmeno?: string; pohlavi?: string; linie?: string; s: number; r: number; pozn?: string };
+export type DnesniRodina = { osoby: Clen[]; rodiny: { rodice: string[]; deti: string[]; bezSvatby?: boolean }[]; linie: typeof linie; vetve: typeof vetve };
+let dnesni: DnesniRodina | null = null; let verze = 0; let vrat: (() => void)[] = []; const posluchaci = new Set<() => void>();
+export const dnesniRodina = () => dnesni;
+export const verzeDat = () => verze;
+export const sledujData = (f: () => void) => { posluchaci.add(f); return () => { posluchaci.delete(f); }; };
+const zmena = () => { verze++; posluchaci.forEach(f => f()); };
+export const idClena = (c: Clen) => c.verejna ?? (/^\d+$/.test(c.id) ? 'a' + c.id : c.id);
+function pridej<T>(pole: T[], nove: T[]) { const n = pole.length; pole.push(...nove); vrat.push(() => { pole.length = n; }); }
+export function odemkniRodinu(d: DnesniRodina) {
+  if (dnesni) return; dnesni = d; const id = new Map(d.osoby.map(c => [c.id, idClena(c)]));
+  pridej(linie, d.linie); pridej(vetve, d.vetve);
+  const lide = d.osoby.filter(c => !c.verejna).map((c): Osoba => {
+    const cislo = /^\d+$/.test(c.id) ? +c.id : undefined;
+    return { id: idClena(c), jmeno: c.jmeno!, prijmeni: c.jmeno!.split(' ').pop()!, pohlavi: c.pohlavi!, predek: !!cislo, cislo, generace: c.s, linie: c.linie!, vetev: d.vetve.find(v => v.linie === c.linie)?.cislo ?? null,
+      narozeni: null, umrti: null, popis: '', stav: 'D', prameny: '', nalezy: [], povolani: [], mista: [], rokRazeni: 2060 - 30 * c.s, pres: [], jistota: 'dolozeno', zijici: true, pozn: c.pozn }; // rokRazeni slouží jen k řazení
+  });
+  pridej(osoby, lide); for (const o of lide) { O.set(o.id, o); vrat.push(() => { O.delete(o.id); puvod.delete(o.id); manz.delete(o.id); }); }
+  for (const x of d.rodiny) {
+    const p = x.rodice.map(k => id.get(k)!), deti = x.deti.map(k => ({ id: id.get(k)!, stav: 'D' })); const kdo = (z: string) => p.find(k => O.get(k)!.pohlavi === z) ?? null;
+    const otec = kdo('M'), matka = kdo('F'); const je = rodiny.find(r => p.length && r.otec === otec && r.matka === matka);
+    if (je) { const byly = je.deti, skryte = je.soukrome; je.deti = [...byly, ...deti]; je.soukrome = false; vrat.push(() => { je.deti = byly; je.soukrome = skryte; }); zapoj(je); }
+    else { const r: Rodina = { id: `${otec ?? 'x'}-${matka ?? 'x'}-${deti[0].id}`, otec, matka, svatba: null, stav: 'D', nalezy: [], deti, bezSvatby: x.bezSvatby }; pridej(rodiny, [r]); R.set(r.id, r); vrat.push(() => { R.delete(r.id); }); zapoj(r); }
+  }
+  const g = [...new Set(lide.map(o => o.generace))].filter(x => !generaceCisla.includes(x)).sort((a, b) => a - b);
+  generaceCisla.unshift(...g); vrat.push(() => { generaceCisla.splice(0, g.length); });
+  zmena();
+}
+export function zamkniRodinu() { if (!dnesni) return; vrat.reverse().forEach(f => f()); vrat = []; dnesni = null; zmena(); }

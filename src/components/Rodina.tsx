@@ -1,13 +1,8 @@
 import { useState, type FormEvent } from 'react';
 import sifra from '../data/rodina-sifra.json';
-import { O, barva, leta, linie } from '../lib/data';
+import { O, barva, dnesniRodina, idClena, leta, odemkniRodinu, zamkniRodinu, type Clen, type DnesniRodina as Data } from '../lib/data';
 import { profil } from '../lib/cesty';
 
-type Clen = { id: string; verejna?: string; jmeno?: string; pohlavi?: string; linie?: string; s: number; r: number; pozn?: string };
-type Data = { osoby: Clen[]; rodiny: { rodice: string[]; deti: string[] }[]; barvy: Record<string, string> };
-
-// Rozšifrovaná data zůstávají jen v paměti otevřené stránky.
-let otevreno: Data | null = null;
 const bajty = (s: string) => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function desifruj(heslo: string): Promise<Data> {
   const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(heslo.trim()), 'PBKDF2', false, ['deriveKey']);
@@ -18,7 +13,7 @@ async function desifruj(heslo: string): Promise<Data> {
 const W = 200, H = 46, SX = 262, SY = 62;
 function Graf({ d }: { d: Data }) {
   const m = new Map(d.osoby.map(o => [o.id, o])); const x = (o: Clen) => o.s * SX, y = (o: Clen) => o.r * SY;
-  const b = (o: Clen) => (o.verejna ? barva(O.get(o.verejna)!) : d.barvy[o.linie!] ?? linie.find(l => l.id === o.linie)?.barva ?? '#585b4e');
+  const b = (o: Clen) => barva(O.get(idClena(o))!);
   const ys = d.osoby.map(y), y0 = Math.min(...ys) - H, y1 = Math.max(...ys) + H, w = Math.max(...d.osoby.map(x)) + W;
   return (
     <div className="rodina-graf" tabIndex={0} role="region" aria-label="Strom dnešní rodiny, lze posouvat do stran">
@@ -31,9 +26,9 @@ function Graf({ d }: { d: Data }) {
           </g>;
         })}
         {d.osoby.map(o => {
-          const v = o.verejna ? O.get(o.verejna)! : null, jm = v?.jmeno ?? o.jmeno!, pod = v ? leta(v) : o.pozn; const zena = (v?.pohlavi ?? o.pohlavi) === 'F';
+          const v = O.get(idClena(o))!, jm = v.jmeno, pod = v.zijici ? v.pozn : leta(v); const zena = v.pohlavi === 'F';
           const telo = <><rect y={-H / 2} width={W} height={H} rx={zena ? H / 2 : 5} /><text x={W / 2} y={pod ? -2 : 6} textAnchor="middle" className="r-jm">{jm}</text>{pod && <text x={W / 2} y={15} textAnchor="middle" className="r-pozn">{pod}</text>}</>;
-          return <g key={o.id} className="r-uzel" transform={`translate(${x(o)} ${y(o)})`} style={{ '--b': b(o) } as React.CSSProperties}>{v ? <a href={profil(v.id)}>{telo}</a> : telo}</g>;
+          return <g key={o.id} className="r-uzel" transform={`translate(${x(o)} ${y(o)})`} style={{ '--b': b(o) } as React.CSSProperties}><a href={profil(v.id)}>{telo}</a></g>;
         })}
       </svg>
     </div>
@@ -41,14 +36,14 @@ function Graf({ d }: { d: Data }) {
 }
 
 export default function Rodina() {
-  const [d, setD] = useState(otevreno); const [heslo, setHeslo] = useState(''); const [stav, setStav] = useState<'' | 'ceka' | 'chyba'>('');
+  const d = dnesniRodina(); const [heslo, setHeslo] = useState(''); const [stav, setStav] = useState<'' | 'ceka' | 'chyba'>('');
   const odemkni = async (e: FormEvent) => {
     e.preventDefault(); if (!heslo.trim() || stav === 'ceka') return; setStav('ceka');
-    try { otevreno = await desifruj(heslo); setHeslo(''); setStav(''); setD(otevreno); } catch { setStav('chyba'); }
+    let x: Data; try { x = await desifruj(heslo); } catch { setStav('chyba'); return; } odemkniRodinu(x);
   };
   if (d) return (
-    <main className="stranka"><h1>Dnešní rodina</h1><p className="uvodni">Vlevo jsou nejmladší, doprava se jde k předkům. Kliknutím na člověka v pravém sloupci přejdete do veřejného rodokmenu.</p>
-      <Graf d={d} /><div className="akce"><button onClick={() => { otevreno = null; setD(null); }}>Zamknout</button><a className="tl" href="#/strom">Pokračovat k předkům</a></div></main>
+    <main className="stranka"><h1>Dnešní rodina</h1><p className="uvodni">Odemčeno. Dnešní rodina je teď i ve velkém stromu, mezi lidmi, v generacích a ve statistikách. Zmizí po zamčení, zavření nebo obnovení stránky.</p>
+      <Graf d={d} /><div className="akce"><a className="hlavni-tl" href="#/strom">Ukázat ve velkém stromu</a><button onClick={zamkniRodinu}>Zamknout</button></div></main>
   );
   return (
     <main className="stranka"><h1>Dnešní rodina</h1><p className="uvodni">Žijící členy rodiny ukážeme jen po zadání rodinného hesla.</p>

@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { O, JISTOTA, barva, cz, deti, kratce, leta, linie, nazevGenerace, nazevVetve, partner, potomci, predci, pribehy, rodice, rodinaPuvodu, rodinyOsoby, sourozenci, udalosti, zaznamy, type Osoba, type Udaj } from '../lib/data';
+import { O, JISTOTA, barva, cz, deti, dnesniRodina, kratce, leta, linie, nazevGenerace, nazevVetve, partner, potomci, predci, pribehy, rodice, rodinaPuvodu, rodinyOsoby, sourozenci, udalosti, zaznamy, type Osoba, type Udaj } from '../lib/data';
 import { jdi, veStromu } from '../lib/cesty';
 import { Ikona, Karty, Text, Znacka } from './ui';
 
@@ -15,6 +15,7 @@ const male = (o: Osoba) => { const v = vek(o.narozeni, o.umrti); return v !== nu
 function medailon(o: Osoba) {
   const v: string[] = []; const d = deti(o.id).map(x => O.get(x)!); const r = rodinyOsoby(o.id).filter(x => !x.bezSvatby && partner(x, o.id)); const s = sourozenci(o.id);
   const l = linie.find(x => x.id === o.linie)!;
+  if (o.zijici) { v.push(`${o.jmeno} patří k dnešní rodině, rod ${l.nazev}.`); if (o.pozn) v.push(`${o.pozn[0].toUpperCase()}${o.pozn.slice(1)}.`); return v; }
   v.push(o.predek ? `${o.jmeno} patří k přímým předkům, je to ${nazevGenerace(o.generace)} na straně rodu ${l.nazev}.` : o.prizeny ? `${o.jmeno} ${f(o, 'patřil', 'patřila')} k rodině sňatkem nebo společným dítětem.` : `${o.jmeno} ${f(o, 'patřil', 'patřila')} k vedlejší větvi rodu ${l.nazev}.`);
   if (o.omezeno) v.push('Z ohledu na žijící příbuzné uvádíme jen roky života.');
   if (o.popis) v.push(`V zápisech: ${o.popis}.`);
@@ -38,7 +39,7 @@ function zajimavosti(o: Osoba) {
 
 export default function Profil({ id }: { id: string }) {
   const o = O.get(id)!;
-  const kontext = useMemo(() => { const od = o.rokRazeni, w = o.umrti?.rok ?? (deti(id).length ? Math.max(...deti(id).map(x => O.get(x)!.rokRazeni)) : od + (male(o) ? 1 : 0)); return udalosti.dejiny.filter(d => (d.do ?? d.rok) >= od && d.rok <= w); }, [id]);
+  const kontext = useMemo(() => { if (o.zijici) return []; const od = o.rokRazeni, w = o.umrti?.rok ?? (deti(id).length ? Math.max(...deti(id).map(x => O.get(x)!.rokRazeni)) : od + (male(o) ? 1 : 0)); return udalosti.dejiny.filter(d => (d.do ?? d.rok) >= od && d.rok <= w); }, [id]);
   const s = sourozenci(id), r = rodinyOsoby(id), rod = rodice(id), puv = rodinaPuvodu(id); const pr = pribehy.filter(p => p.osoby.includes(id));
   const osa = useMemo(() => {
     type U = { k: string; t: string; i: 'narozeni' | 'svatba' | 'umrti' | 'dejiny' | 'stehovani'; id?: string }; const l: U[] = []; const k = (u: Udaj) => u?.datum ?? (u?.rok ? `${u.rok}` : null);
@@ -64,7 +65,7 @@ export default function Profil({ id }: { id: string }) {
         <div>
           <h1>{o.jmeno}</h1>{o.provdana && <p className="provd">provdaná {o.provdana}</p>}
           <p className="p-roky">{leta(o) || 'Data života neznáme'}</p>
-          <p className="p-stitky"><Znacka j={o.jistota} /><a className="cip" style={{ '--b': b } as React.CSSProperties} href={`#/strom?linie=${o.linie}`}>{nazevVetve(o)}</a>{o.povolani.map(x => <a key={x} className="cip bez" href={`#/hledat?povolani=${encodeURIComponent(x)}`}>{x}</a>)}</p>
+          <p className="p-stitky">{!o.zijici && <Znacka j={o.jistota} />}<a className="cip" style={{ '--b': b } as React.CSSProperties} href={`#/strom?linie=${o.linie}`}>{nazevVetve(o)}</a>{o.povolani.map(x => <a key={x} className="cip bez" href={`#/hledat?povolani=${encodeURIComponent(x)}`}>{x}</a>)}</p>
           <div className="akce"><a className="hlavni-tl" href={veStromu(id)}>Ukázat ve stromu</a><button onClick={() => (history.length > 1 ? history.back() : jdi('#/strom'))}>Zpět</button></div>
         </div>
       </header>
@@ -73,16 +74,16 @@ export default function Profil({ id }: { id: string }) {
           <section><h2>Medailon</h2><p className="uvodni">{medailon(o).join(' ')}</p>
             {o.jistota !== 'dolozeno' && <p className="upozorneni"><b>{JISTOTA[o.jistota].nazev}.</b> {JISTOTA[o.jistota].popis}{o.pres.length > 0 && <> Linie sem vede přes: {o.pres.map((x, i) => <span key={x}>{i ? ', ' : ''}<a href={`#/osoba/${x}`}>{O.get(x)!.jmeno}</a></span>)}.</>}</p>}
           </section>
-          <section><h2>Základní údaje</h2><dl className="udaje">
+          {!o.zijici && <section><h2>Základní údaje</h2><dl className="udaje">
             <dt>Narození</dt><dd>{o.narozeni?.text ?? 'neznáme'}</dd><dt>Úmrtí</dt><dd>{o.umrti?.text ?? 'neznáme'}</dd>
             {o.mista.length > 0 && <><dt>Místa</dt><dd>{o.mista.map((m, i) => <span key={m}>{i ? ', ' : ''}<a href={`#/hledat?misto=${encodeURIComponent(m)}`}>{m}</a></span>)}</dd></>}
             {o.povolani.length > 0 && <><dt>Povolání a stav</dt><dd>{o.povolani.join(', ')}</dd></>}
-          </dl></section>
+          </dl></section>}
           <section><h2>Rodina</h2>
-            <h3>Rodiče</h3>{rod.length ? <><Karty ids={rod} />{puv && (!puv.otec || !puv.matka) && <p className="tiche">{puv.otec ? 'Matku zápis neuvádí, nebo ji zatím neznáme.' : 'Otce zápis neuvádí, nebo ho zatím neznáme.'}</p>}{puv?.deti.find(d => d.id === id)?.stav === 'P' && <p className="tiche">Vazba na rodiče je pravděpodobná, ne dokázaná.</p>}</> : <p className="tiche">Rodiče zatím neznáme.</p>}
+            <h3>Rodiče</h3>{rod.length ? <><Karty ids={rod} />{puv && !o.zijici && (!puv.otec || !puv.matka) && <p className="tiche">{puv.otec ? 'Matku zápis neuvádí, nebo ji zatím neznáme.' : 'Otce zápis neuvádí, nebo ho zatím neznáme.'}</p>}{puv?.deti.find(d => d.id === id)?.stav === 'P' && <p className="tiche">Vazba na rodiče je pravděpodobná, ne dokázaná.</p>}</> : <p className="tiche">{o.zijici ? 'Rodiče zatím nejsou doplnění.' : 'Rodiče zatím neznáme.'}</p>}
             {r.map(x => { const p = partner(x, id); return (
-              <div key={x.id} className="rodina"><h3>{x.bezSvatby ? 'Děti s' : p ? 'Manželství' : 'Děti, druhý rodič neuveden'}{!x.bezSvatby && p && x.svatba && <span className="tiche"> {x.svatba.text}</span>}</h3>
-                {p && <Karty ids={[p]} />}{x.soukrome ? <p className="tiche">Údaje o dětech nezveřejňujeme.</p> : x.deti.length > 0 && <><h4>{cz(x.deti.length, 'dítě', 'děti', 'dětí')}</h4><Karty ids={x.deti.map(d => d.id)} pozn={c => (c.predek && o.predek ? 'vede k dnešní rodině' : undefined)} /></>}
+              <div key={x.id} className="rodina"><h3>{x.bezSvatby ? 'Děti s' : p ? 'Manželství' : o.zijici ? 'Děti' : 'Děti, druhý rodič neuveden'}{!x.bezSvatby && p && x.svatba && <span className="tiche"> {x.svatba.text}</span>}</h3>
+                {p && <Karty ids={[p]} />}{x.soukrome ? <p className="tiche">Údaje o dětech nezveřejňujeme.</p> : x.deti.length > 0 && <><h4>{cz(x.deti.length, 'dítě', 'děti', 'dětí')}</h4><Karty ids={x.deti.map(d => d.id)} pozn={c => (c.predek && o.predek && !c.zijici ? 'vede k dnešní rodině' : undefined)} /></>}
               </div>); })}
             {s.vlastni.length > 0 && <><h3>Sourozenci</h3><Karty ids={s.vlastni} /></>}{s.polorodi.length > 0 && <><h3>Polorodí sourozenci</h3><Karty ids={s.polorodi} /></>}
           </section>
@@ -92,15 +93,15 @@ export default function Profil({ id }: { id: string }) {
           {osa.length > 0 && <section><h2>Život v datech</h2><ol className="osa-m">{osa.map((u, i) => <li key={i} className={u.i}><Ikona n={u.i} /><span className="rok">{u.k.slice(0, 4)}</span>{u.id ? <a href={`#/osoba/${u.id}`}>{u.t}</a> : <span>{u.t}</span>}</li>)}</ol></section>}
           {zaj.length > 0 && <section><h2>Zajímavosti</h2><ul>{zaj.map(z => <li key={z}>{z}</li>)}</ul></section>}
           {kontext.length > 0 && <section><h2>Co se dělo ve světě</h2><ul className="kontext">{kontext.map(d => <li key={d.titul}><b>{d.rok}{d.do ? `–${d.do}` : ''}</b> {d.titul}</li>)}</ul><p className="tiche">Dobové události, ne doklad o osobní účasti.</p></section>}
-          <section><h2>Rozsah rodu</h2><p>Známých předků: <b>{predci(id).size}</b><br />Známých potomků bez žijících: <b>{potomci(id).size}</b></p></section>
+          <section><h2>Rozsah rodu</h2><p>Známých předků: <b>{predci(id).size}</b><br />Známých potomků{!dnesniRodina() && ' bez žijících'}: <b>{potomci(id).size}</b></p></section>
         </aside>
       </div>
-      <section className="prameny"><h2>Prameny a badatelské záznamy</h2>
+      {!o.zijici && <section className="prameny"><h2>Prameny a badatelské záznamy</h2>
         {o.prameny && <p><Text t={o.prameny} /></p>}
         {nal.map(k => { const z = zaznamy[k]; return <details key={k}><summary>{z.nadpis} <span className="tiche">{z.stav === 'D' ? 'doloženo' : 'pravděpodobné'}</span></summary><p><Text t={z.text} /></p>{z.zdroj && <p className="zdroj">Pramen: {z.zdroj}</p>}</details>; })}
         {!o.prameny && !nal.length && <ZdrojRodiny o={o} />}
         <p className="tiche">Zápis „148-4 sken 122“ znamená signaturu matriky a číslo snímku v archivu. Písmeno P označuje pravděpodobný údaj.</p>
-      </section>
+      </section>}
     </main>
   );
 }

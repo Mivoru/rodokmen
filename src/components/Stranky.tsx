@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
-import { O, JISTOTA, barva, cz, generaceCisla, hledej, linie, nazevGenerace, nazevVetve, obdobiGenerace, osoby, pribehy, rodiny, vetve, vsechnyUdalosti, type Jistota, type Udalost } from '../lib/data';
+import { O, JISTOTA, barva, cz, dnesniRodina, generaceCisla, jePredek, hledej, linie, nazevGenerace, nazevVetve, obdobiGenerace, osoby, pribehy, rodiny, vetve, vsechnyUdalosti, type Jistota, type Udalost } from '../lib/data';
 import { jdi, profil, veStromu } from '../lib/cesty';
 import { rozloz, xg, KARTA } from '../lib/layout';
 import { Kresba } from './Strom';
 import { Ikona, Karta, Karty, VyberOsoby, Znacka } from './ui';
 
-const predkove = osoby.filter(o => o.predek && o.id !== 'a6732');
+const predkove = () => osoby.filter(o => jePredek(o) && o.id !== 'a6732');
 const S = (b: string) => ({ '--b': b }) as React.CSSProperties;
 
 export function Domu() {
@@ -16,19 +16,19 @@ export function Domu() {
         <div className="hero-text">
           <h1>Rodokmen</h1>
           <p className="rody">{linie.map(l => <a key={l.id} href={`#/strom?linie=${l.id}`} style={S(l.barva)}>{l.nazev}</a>)}</p>
-          <p>Čtyři rody z Bydžovska, Rokycanska, Pardubicka a Liběchovska. Přes {osoby.length - 23} lidí ze starých matrik, od 17. století po naše prababičky a pradědečky.</p>
+          <p>Čtyři rody z Bydžovska, Rokycanska, Pardubicka a Liběchovska. Přes {Math.floor((osoby.filter(o => !o.zijici).length - 1) / 20) * 20} lidí ze starých matrik, od 17. století po naše prababičky a pradědečky.</p>
           <div className="akce"><a className="hlavni-tl" href="#/strom">Otevřít celý strom</a><a className="tl" href="#/generace">Projít generace</a></div>
           <VyberOsoby popisek="Najít předka" placeholder="Najít předka podle jména" onVyber={id => jdi(profil(id))} />
         </div>
         <div className="hero-strom"><Ukazka /></div>
       </section>
       <section className="cisla" aria-label="Rodokmen v číslech">
-        {[[predkove.length, 'přímých předků'], [osoby.filter(o => !o.predek).length, 'sourozenců, potomků a manželů'], [generaceCisla.filter(g => g > 2 && osoby.some(o => o.predek && o.generace === g)).length, 'generací předků'], [Math.min(...roky), 'nejstarší odhad narození'], [new Set(osoby.flatMap(o => o.mista)).size, 'obcí']].map(([n, t]) => <p key={t}><b>{n}</b>{t}</p>)}
+        {[[predkove().length, 'přímých předků'], [osoby.filter(o => !jePredek(o)).length, 'sourozenců, potomků a manželů'], [generaceCisla.filter(g => osoby.some(o => jePredek(o) && o.generace === g)).length, 'generací předků'], [Math.min(...roky), 'nejstarší odhad narození'], [new Set(osoby.flatMap(o => o.mista)).size, 'obcí']].map(([n, t]) => <p key={t}><b>{n}</b>{t}</p>)}
       </section>
       <section className="stranka uvod"><h2>Odkud přicházíme</h2>
         <div className="dva"><p className="uvodni">Naši předci byli převážně baráčníci, podruzi, domkáři a řemeslníci. V matrikách najdeme zámečníky, ševce, krejčí, šenkýře i několik rychtářů. Většina z nich prožila život v okruhu pár vesnic a o jejich svatbách, dětech a stěhování mluví jen krátké zápisy farářů.</p>
           <p>Data vznikla čtením matrik, většinou přímo z originálů. Ne všechno je jisté, a proto má každý člověk označení, zda je doložený, pravděpodobný, nebo jde o hypotézu. Žijící členové rodiny jsou jen v části na heslo.</p></div>
-        <div className="rody-k">{linie.map(l => { const n = osoby.filter(o => o.linie === l.id); return <a key={l.id} href={`#/strom?linie=${l.id}`} style={S(l.barva)}><h3>{l.nazev}</h3><p className="kraj">{l.kraj}</p><p>{l.text}</p><span>{n.filter(o => o.predek).length} předků, {cz(n.filter(o => !o.predek).length, 'další příbuzný', 'další příbuzní', 'dalších příbuzných')}</span></a>; })}</div>
+        <div className="rody-k">{linie.map(l => { const n = osoby.filter(o => o.linie === l.id); return <a key={l.id} href={`#/strom?linie=${l.id}`} style={S(l.barva)}><h3>{l.nazev}</h3><p className="kraj">{l.kraj}</p><p>{l.text}</p><span>{cz(n.filter(jePredek).length, 'předek', 'předci', 'předků')}, {cz(n.filter(o => !jePredek(o)).length, 'další příbuzný', 'další příbuzní', 'dalších příbuzných')}</span></a>; })}</div>
       </section>
       <section className="stranka"><h2>Příběhy z matrik</h2><div className="pribehy-n">{['unor-1812', 'dva-sourozenci', 'svobodny-zamecnik', 'baba-rozina'].map(i => { const p = pribehy.find(x => x.id === i)!; return <a key={i} href={`#/pribehy/${i}`}><span>{p.obdobi}</span><h3>{p.titul}</h3><p>{p.text[0]}</p></a>; })}</div><p><a href="#/pribehy">Všechny příběhy</a></p></section>
     </main>
@@ -37,10 +37,10 @@ export function Domu() {
 
 /** Nejbližší generace předků jako obdélníčky, kliknutím se otevře strom. */
 function Ukazka() {
-  const uzke = innerWidth < 700;
-  const L = useMemo(() => rozloz(new Set(), new Set(osoby.filter(o => o.predek && o.generace === (uzke ? 4 : 5)).map(o => o.cislo!))), [uzke]);
-  const w = xg(uzke ? 4 : 5) + KARTA + 8;
-  return <svg className={'ukazka' + (uzke ? ' daleko' : '')} viewBox={`-4 ${L.mez.y0} ${w} ${L.mez.y1 - L.mez.y0}`} role="group" aria-label="Nejbližší generace předků"><Kresba uzly={L.uzly} spoje={L.spoje} korenY={L.korenY} detail={uzke ? 1 : 2} vyrez={null} zvyr={null} linieF="" vybrana={null} rozbalene={PRAZDNA} onVyber={u => jdi(veStromu(u.id))} onSkupina={nic} onSbal={nic} /></svg>;
+  const uzke = innerWidth < 700; const od = dnesniRodina() ? 0 : 2, po = od + (uzke ? 2 : 3);
+  const L = useMemo(() => rozloz(new Set(), new Set(osoby.filter(o => o.predek && o.generace === po).map(o => o.cislo!))), [uzke]);
+  const w = xg(po) - xg(od) + KARTA + 8;
+  return <svg className={'ukazka' + (uzke ? ' daleko' : '')} viewBox={`${xg(od) - 4} ${L.mez.y0} ${w} ${L.mez.y1 - L.mez.y0}`} role="group" aria-label="Nejbližší generace předků"><Kresba uzly={L.uzly} spoje={L.spoje} korenY={L.korenY} detail={uzke ? 1 : 2} vyrez={null} zvyr={null} linieF="" vybrana={null} rozbalene={PRAZDNA} onVyber={u => jdi(veStromu(u.id))} onSkupina={nic} onSbal={nic} /></svg>;
 }
 const PRAZDNA = new Set<number>(), nic = () => {};
 
@@ -50,17 +50,17 @@ export function Generace({ vybrana }: { vybrana?: number }) {
   const max = Math.max(...generaceCisla.map(g => osoby.filter(o => o.generace === g).length));
   return (
     <main className="stranka"><h1>Generace</h1>
-      <p className="uvodni">Generace počítáme od dnešních potomků. První zveřejněná je třetí generace, tedy prarodiče rodičů. Každá další je o krok starší. Počet předků by se měl pokaždé zdvojnásobit, prameny ale postupně řídnou.</p>
+      <p className="uvodni">Generace počítáme od dnešních potomků. První veřejná je třetí generace, tedy prarodiče rodičů. Každá další je o krok starší. Počet předků by se měl pokaždé zdvojnásobit, prameny ale postupně řídnou.</p>
       <div className="filtry"><div className="skupina" role="group" aria-label="Rod"><button className="cip bez" aria-pressed={!l} onClick={() => setL('')}>Všechny rody</button>{linie.map(x => <button key={x.id} className="cip" style={S(x.barva)} aria-pressed={l === x.id} onClick={() => setL(l === x.id ? '' : x.id)}>{x.nazev}</button>)}</div>
         <label><input type="checkbox" checked={vse} onChange={e => setVse(e.target.checked)} /> I sourozenci a další příbuzní</label></div>
       {generaceCisla.map(g => {
-        const v = osoby.filter(o => o.generace === g); const z = v.filter(o => (!l || o.linie === l) && (vse || o.predek)).sort((a, b) => (a.vetev ?? 0) - (b.vetev ?? 0) || Number(b.predek) - Number(a.predek) || a.rokRazeni - b.rokRazeni); const p = obdobiGenerace(g); if (!z.length) return null; const moz = 2 ** g; const pn = v.filter(o => o.predek).length;
+        const v = osoby.filter(o => o.generace === g); const z = v.filter(o => (!l || o.linie === l) && (vse || o.predek || o.zijici)).sort((a, b) => (a.vetev ?? 0) - (b.vetev ?? 0) || Number(b.predek) - Number(a.predek) || a.rokRazeni - b.rokRazeni); const p = obdobiGenerace(g); if (!z.length) return null; const moz = 2 ** g; const pn = v.filter(jePredek).length;
         return (
           <section key={g} id={'g' + g} className="gen">
-            <header><h2>{nazevGenerace(g)}</h2><p>{p ? `předci narozeni ${p[0]}–${p[1]}` : 'jen vedlejší větve'}</p>
+            <header><h2>{nazevGenerace(g)}</h2><p>{p ? `předci narozeni ${p[0]}–${p[1]}` : v.some(o => o.zijici) ? 'dnešní rodina' : 'jen vedlejší větve'}</p>
               <p className="tiche">{pn > 0 && <>{cz(pn, 'známý předek', 'známí předci', 'známých předků')} z {moz.toLocaleString('cs')} možných, </>}celkem {cz(v.length, 'osoba', 'osoby', 'osob')}</p>
               <div className="pruh" style={{ width: `${(v.length / max) * 100}%` }}>{vetve.map(w => { const n = v.filter(o => o.vetev === w.cislo || (!o.vetev && o.linie === w.linie && w.nazev.slice(0, 4) === linie.find(q => q.id === w.linie)!.nazev.slice(0, 4))).length; return n ? <i key={w.cislo} style={{ flex: n, background: w.barva }} title={`${w.nazev}: ${n}`} /> : null; })}</div></header>
-            <Karty ids={z.map(o => o.id)} pozn={o => (vse && !o.predek ? 'příbuzný' : undefined)} />
+            <Karty ids={z.map(o => o.id)} pozn={o => (vse && !o.predek ? (o.pohlavi === 'F' ? 'příbuzná' : 'příbuzný') : undefined)} />
           </section>);
       })}
     </main>
@@ -110,7 +110,7 @@ export function Hledat({ q }: { q: URLSearchParams }) {
   const zmen = (k: string, v: string) => { const p = new URLSearchParams(q); v ? p.set(k, v) : p.delete(k); setN(60); history.replaceState(null, '', `#/hledat?${p}`); dispatchEvent(new HashChangeEvent('hashchange')); };
   const v = useMemo(() => {
     const sPrib = new Set(pribehy.flatMap(p => p.osoby));
-    const f = osoby.filter(o => (!g('generace') || o.generace === +g('generace')) && (!g('vetev') || String(o.vetev) === g('vetev')) && (!g('misto') || o.mista.includes(g('misto'))) && (!g('povolani') || o.povolani.includes(g('povolani'))) && (!g('jistota') || o.jistota === g('jistota')) && (!g('stoleti') || Math.floor(o.rokRazeni / 50) * 50 === +g('stoleti')) && (g('jen') !== 'predci' || o.predek) && (g('pribeh') !== '1' || sPrib.has(o.id)));
+    const f = osoby.filter(o => (!g('generace') || o.generace === +g('generace')) && (!g('vetev') || String(o.vetev) === g('vetev')) && (!g('misto') || o.mista.includes(g('misto'))) && (!g('povolani') || o.povolani.includes(g('povolani'))) && (!g('jistota') || (o.jistota === g('jistota') && !o.zijici)) && (!g('stoleti') || Math.floor(o.rokRazeni / 50) * 50 === +g('stoleti')) && (g('jen') !== 'predci' || jePredek(o)) && (g('pribeh') !== '1' || sPrib.has(o.id)));
     return text.trim() ? hledej(text, 999, f) : [...f].sort((a, b) => a.prijmeni.localeCompare(b.prijmeni, 'cs') || a.rokRazeni - b.rokRazeni);
   }, [q, text]);
   const Sel = ({ k, t, m }: { k: string; t: string; m: [string, string][] }) => <label>{t}<select value={g(k)} onChange={e => zmen(k, e.target.value)}><option value="">vše</option>{m.map(([a, b]) => <option key={a} value={a}>{b}</option>)}</select></label>;
@@ -122,24 +122,24 @@ export function Hledat({ q }: { q: URLSearchParams }) {
         <div className="zaskrt"><label><input type="checkbox" checked={g('jen') === 'predci'} onChange={e => zmen('jen', e.target.checked ? 'predci' : '')} /> Jen přímí předci</label><label><input type="checkbox" checked={g('pribeh') === '1'} onChange={e => zmen('pribeh', e.target.checked ? '1' : '')} /> Vystupuje v příběhu</label>{pouzito && <button onClick={() => { setText(''); jdi('#/hledat'); }}>Zrušit filtry</button>}</div></div>
       <p role="status" className="tiche">{cz(v.length, 'osoba', 'osoby', 'osob')}</p>
       {!v.length && <p className="prazdno">Nikdo neodpovídá. Uberte některý filtr, nebo zkuste kratší část jména.</p>}
-      <div className="karty">{v.slice(0, n).map(o => <Karta key={o.id} o={o} pozn={[o.predek ? 'předek' : '', nazevVetve(o)].filter(Boolean).join(', ')} />)}</div>
+      <div className="karty">{v.slice(0, n).map(o => <Karta key={o.id} o={o} pozn={[jePredek(o) ? 'předek' : '', nazevVetve(o)].filter(Boolean).join(', ')} />)}</div>
       {v.length > n && <p><button className="hlavni-tl" onClick={() => setN(n + 120)}>Ukázat další</button></p>}
     </main>
   );
 }
 
 export function OProjektu() {
-  const pc = (j: Jistota) => predkove.filter(o => o.jistota === j).length;
+  const pc = (j: Jistota) => predkove().filter(o => o.jistota === j && !o.zijici).length;
   return (
     <main className="stranka text"><h1>O rodokmenu</h1>
       <h2>Jak vznikl</h2><p>Základem byl starší rodinný rodokmen. Údaje jsme ověřovali v digitalizovaných matrikách, hlavně ve sbírkách archivů v Zámrsku, Plzni a Praze. Kde to šlo, četli jsme původní zápisy, jinde rejstříky.</p>
       <h2>Co znamená jistota</h2><table><tbody>{(Object.keys(JISTOTA) as Jistota[]).map(j => <tr key={j}><td><Znacka j={j} /></td><td>{JISTOTA[j].popis}</td><td>{cz(pc(j), 'předek', 'předci', 'předků')}</td></tr>)}</tbody></table>
       <p>Zápisy si občas odporují: liší se věk, číslo domu i jméno matky. Rozpory neškrtáme, ale necháváme je u profilu v části Prameny a badatelské záznamy.</p>
       <h2>Kdo tu chybí a proč</h2><p>Žijící lidé ve veřejném rodokmenu nejsou, ani jejich jména. Rodina je najde v zašifrované části <a href="#/rodina">Dnešní rodina</a>, kterou otevře heslo. U nejmladší zveřejněné generace uvádíme jen roky. Chybí také lidé, jejichž příbuzenství zatím nejde doložit ani rozumně odhadnout. Portréty zatím nemáme, místo nich je monogram.</p>
-      <p>Počet {predkove.length} předků nezapočítává dvakrát Jana Matyse staršího, který v rodokmenu stojí na dvou místech.</p>
+      <p>Počet {predkove().length} předků nezapočítává dvakrát Jana Matyse staršího, který v rodokmenu stojí na dvou místech.{dnesniRodina() && ` Patří do něj i ${predkove().filter(o => o.zijici).length} lidé z dnešní rodiny.`}</p>
       <h2>Data a úpravy</h2><p>Osoby, manželství, vazby rodičů a dětí, záznamy i příběhy jsou v samostatných souborech JSON. Nového člověka stačí doplnit do dat, strom i profily se přepočítají samy.</p>
       <p className="tiche">V datech je {osoby.length} osob a {rodiny.length} rodin.</p>
     </main>
   );
 }
-export const Nenalezeno = () => <main className="stranka"><h1>Tady nic není</h1><p>Odkaz nevede k žádné osobě ani stránce.</p><p><a href="#/hledat">Hledat v lidech</a></p></main>;
+export const Nenalezeno = () => <main className="stranka"><h1>Tady nic není</h1><p>Odkaz nevede k žádné osobě ani stránce.{!dnesniRodina() && <> Lidé z dnešní rodiny se ukážou až po <a href="#/rodina">odemčení heslem</a>.</>}</p><p><a href="#/hledat">Hledat v lidech</a></p></main>;

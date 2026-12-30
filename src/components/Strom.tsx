@@ -1,5 +1,5 @@
 import { memo, useCallback, useEffect, useMemo, useState } from 'react';
-import { O, R, barva, cesta, generaceCisla, kratce, leta, linie, nazevGenerace, nazevVetve, obdobiGenerace, osoby, partner, potomci, predci, rodice, rodinyOsoby, deti, vetve } from '../lib/data';
+import { O, R, barva, cesta, dnesniRodina, generaceCisla, kratce, leta, linie, nazevGenerace, nazevVetve, obdobiGenerace, osoby, partner, potomci, predci, rodice, rodinyOsoby, deti, vetve } from '../lib/data';
 import { rozloz, skupinaOsoby, xg, KARTA, VYSKA, SIRKA, type Uzel, type Spoj } from '../lib/layout';
 import { usePanZoom } from '../lib/panzoom';
 import { jdi, profil } from '../lib/cesty';
@@ -23,7 +23,7 @@ export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez,
   return (
     <>
       <g className="spoje">
-        {[[0, 1], [2, 3]].map(([a, b], i) => {
+        {korenY.length > 0 && [[0, 1], [2, 3]].map(([a, b], i) => {
           const y = (korenY[0] + korenY[1] + korenY[2] + korenY[3]) / 4 + (i ? 26 : -26); const x = xs + 40;
           return <g key={i} className={zvyr ? 'ztlum' : ''}>{[a, b].map(j => <path key={j} d={`M${xg(3)} ${korenY[j]}H${x}V${y}H${xs}`} stroke={linie[j].barva} strokeWidth={4} />)}</g>;
         })}
@@ -31,12 +31,12 @@ export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez,
           const r = R.get(s.rodina)!; const p = s.rodice.map(k => poz.get(k)!); const d = s.deti.map(k => ({ u: poz.get(k.klic)!, stav: k.stav }));
           const xp = xg(s.g), xd = xg(s.g - 1) + KARTA, x = xp - s.posun * (s.hlavni ? 0.5 : 1); const ys = [...p, ...d.map(z => z.u)].map(u => u.y);
           if (!vidno(s.g, Math.min(...ys) - VYSKA, Math.max(...ys) + VYSKA)) return null;
-          const b = barva(O.get(p[0].id)!); const vid = jas([p[0].id]); const hl = d.find(z => z.u.predek);
-          const yr = s.hlavni && hl ? hl.u.y : p.length > 1 ? (p[0].y + p[1].y) / 2 : p[0].y; const jist = (st: string) => (st === 'D' ? undefined : '6 5');
+          const prvni = p[0] ?? d[0].u; const b = barva(O.get(prvni.id)!); const vid = jas([prvni.id]); const hl = d.find(z => z.u.predek);
+          const yr = s.hlavni && hl ? hl.u.y : p.length > 1 ? (p[0].y + p[1].y) / 2 : prvni.y; const jist = (st: string) => (st === 'D' ? undefined : '6 5');
           const popis = r.svatba ? `Svatba: ${r.svatba.text}` : r.bezSvatby ? 'Rodiče dítěte, svatba neuvedena' : 'Datum svatby neznáme';
           return (
             <g key={s.klic} className={(s.hlavni ? 'hlavni' : 'vedlejsi') + (vid ? '' : ' ztlum')} stroke={b}>
-              <path d={`M${x} ${Math.min(...ys)}V${Math.max(...ys)}`} strokeDasharray={p.length > 1 && r.stav === 'P' && !s.hlavni ? '6 5' : undefined} className={jas([p[0].id]) ? '' : 'ztlum'} />
+              <path d={`M${x} ${Math.min(...ys)}V${Math.max(...ys)}`} strokeDasharray={!p.length || (p.length > 1 && r.stav === 'P' && !s.hlavni) ? '6 5' : undefined} className={jas([prvni.id]) ? '' : 'ztlum'} />
               {p.map(u => <path key={u.klic} d={`M${xp} ${u.y}H${x}`} className={jas([u.id]) ? '' : 'ztlum'} />)}
               {d.map(({ u, stav }) => <path key={u.klic} d={`M${x} ${u.y}H${xd}`} strokeDasharray={jist(stav)} className={jas([u.id]) ? '' : 'ztlum'} />)}
               {detail === 2 && p.length > 1 && !r.bezSvatby && <g className="prsten" transform={`translate(${x} ${yr})`}><title>{popis}</title><circle r={9} className="podklad" /><circle cx={-3} r={4.6} /><circle cx={3} r={4.6} /></g>}
@@ -44,10 +44,10 @@ export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez,
           );
         })}
       </g>
-      <g transform={`translate(${xg(2)} ${(korenY[0] + korenY[1] + korenY[2] + korenY[3]) / 4})`} className="koren" role="link" tabIndex={0} aria-label="Dnešní rodina, na heslo" onClick={onRodina ?? naRodinu} onKeyDown={e => { if (e.key === 'Enter') { e.stopPropagation(); naRodinu(); } }}>
+      {korenY.length > 0 && <g transform={`translate(${xg(2)} ${(korenY[0] + korenY[1] + korenY[2] + korenY[3]) / 4})`} className="koren" role="link" tabIndex={0} aria-label="Dnešní rodina, na heslo" onClick={onRodina ?? naRodinu} onKeyDown={e => { if (e.key === 'Enter') { e.stopPropagation(); naRodinu(); } }}>
         <title>Žijící členové rodiny, zobrazí se po zadání hesla.</title>
         <rect y={-44} width={KARTA} height={88} rx={12} /><text x={KARTA / 2} y={-6} textAnchor="middle">Dnešní rodina</text><text x={KARTA / 2} y={16} textAnchor="middle" className="male">zobrazit na heslo</text>
-      </g>
+      </g>}
       {uzly.map(u => {
         if (!vidno(u.g, u.y - VYSKA, u.y + VYSKA)) return null;
         const o = O.get(u.id)!; const j = jas([u.id]); const w = u.predek ? 'predek' : 'pribuzny';
@@ -68,7 +68,7 @@ export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez,
                 <rect x={-20} y={-9} width={40} height={18} rx={9} /><text y={4} textAnchor="middle">{rozbalene.has(u.skupina) ? '−' : '+' + u.pocet}</text>
               </g>
             )}
-            {detail === 2 && u.skupina && (
+            {detail === 2 && u.skupina && !u.bezRodicu && (
               <g className="tlac sbal" role="button" tabIndex={0} aria-label={u.sbaleno ? 'Rozbalit předky' : 'Sbalit předky'} transform={`translate(${KARTA + 1} 0)`} onClick={() => onSbal(u.skupina!)} onKeyDown={e => { if (e.key === 'Enter') { e.stopPropagation(); onSbal(u.skupina!); } }}>
                 <title>{u.sbaleno ? 'Rozbalit předky' : 'Sbalit předky'}</title><circle r={8} /><text y={4} textAnchor="middle">{u.sbaleno ? '+' : '‹'}</text>
               </g>
@@ -80,12 +80,12 @@ export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez,
   );
 });
 
-const vsechnaCisla = osoby.filter(o => o.predek).map(o => o.cislo!);
+const vsechnaCisla = () => osoby.filter(o => o.predek).map(o => o.cislo!);
 type Rezim = { typ: 'predci' | 'potomci' | 'cesta'; id: string; cil?: string } | null;
 
 export default function Strom({ q }: { q: URLSearchParams }) {
   const pz = usePanZoom(0.045, 2.2); const { t, ref } = pz;
-  const [rozb, setRozb] = useState<Set<number>>(new Set()); const [sbal, setSbal] = useState<Set<number>>(new Set());
+  const [rozb, setRozb] = useState<Set<number>>(() => new Set(dnesniRodina() ? [1, 2, 3] : [])); const [sbal, setSbal] = useState<Set<number>>(new Set());
   const [vyb, setVyb] = useState<string | null>(null); const [rezim, setRezim] = useState<Rezim>(null); const [linieF, setLinieF] = useState(q.get('linie') ?? '');
   const [cil, setCil] = useState<{ id: string; k?: number } | null>(null); const [legenda, setLegenda] = useState(false); const [hledaCestu, setHledaCestu] = useState(false);
   const L = useMemo(() => rozloz(rozb, sbal), [rozb, sbal]);
@@ -105,19 +105,19 @@ export default function Strom({ q }: { q: URLSearchParams }) {
   const vyrez = useMemo(() => ({ x0: vx0, y0: vy0, x1: vx1, y1: vy1 }), [vx0, vy0, vx1, vy1]);
   const svetle = useCallback((id: string) => (!zvyr || zvyr.has(id)) && (!linieF || O.get(id)!.linie === linieF), [zvyr, linieF]);
   const [stahnout, setStahnout] = useState(false);
-  const box = { x0: xg(2) - 20, x1: xg(Math.max(...L.uzly.map(u => u.g))) + KARTA + 20, y0: L.mez.y0, y1: L.mez.y1 };
+  const box = { x0: xg(L.prvni) - 20, x1: xg(Math.max(...L.uzly.map(u => u.g))) + KARTA + 20, y0: L.mez.y0, y1: L.mez.y1 };
 
   const odhal = useCallback((ids: string[]) => {
     const sk = ids.map(skupinaOsoby).filter((x): x is number => x !== null);
     setRozb(s => (sk.every(x => s.has(x)) ? s : new Set([...s, ...sk])));
-    setSbal(s => { const pryc = new Set<number>(); for (const id of ids) { let n = O.get(id)!.cislo ?? (skupinaOsoby(id) ?? 0) * 2; for (n >>= 1; n > 11; n >>= 1) pryc.add(n); } const z = [...s].filter(x => !pryc.has(x)); return z.length === s.size ? s : new Set(z); });
+    setSbal(s => { const pryc = new Set<number>(); for (const id of ids) { let n = O.get(id)!.cislo ?? (skupinaOsoby(id) ?? 0) * 2; for (n >>= 1; n > 0; n >>= 1) pryc.add(n); } const z = [...s].filter(x => !pryc.has(x)); return z.length === s.size ? s : new Set(z); });
   }, []);
   const ukaz = useCallback((id: string, k?: number) => { odhal([id]); setVyb(id); setHledaCestu(false); setCil({ id, k }); }, [odhal]);
 
   useEffect(() => {
     const id = q.get('osoba');
     if (id && O.has(id)) ukaz(id, 1);
-    else { const r = ref.current!.getBoundingClientRect(); const y = L.korenY.reduce((a, b) => a + b) / 4; if (r.width < 700) pz.naStred(xg(2) + 20, y, 0.62, false, 0, 0.5); else pz.naStred(xg(2) - 30, y, Math.max(0.3, Math.min(0.72, r.width / (SIRKA * 5.4))), false, 0, 0.5); }
+    else { const r = ref.current!.getBoundingClientRect(); const y = L.stred; if (r.width < 700) pz.naStred(xg(L.prvni) - (L.prvni ? -20 : 20), y, 0.62, false, 0, 0.5); else pz.naStred(xg(L.prvni) - 30, y, Math.max(0.3, Math.min(0.72, r.width / (SIRKA * 5.4))), false, 0, 0.5); }
     // eslint-disable-next-line
   }, [q]);
   useEffect(() => {
@@ -144,19 +144,19 @@ export default function Strom({ q }: { q: URLSearchParams }) {
   return (
     <div className="strom" ref={ref} onKeyDown={pz.klavesy}>
       <svg className={['bloky', 'daleko', ''][detail]} data-osob={L.uzly.length} role="group" aria-label="Interaktivní rodokmen">
-        <g transform={`translate(${t.x} 0) scale(${t.k} 1)`}>{generaceCisla.map((g, i) => <rect key={g} x={xg(g) - (SIRKA - KARTA) / 2} width={SIRKA} height="100%" className={i % 2 ? 'pas a' : 'pas'} />)}</g>
+        <g transform={`translate(${t.x} 0) scale(${t.k} 1)`}>{generaceCisla.map(g => <rect key={g} x={xg(g) - (SIRKA - KARTA) / 2} width={SIRKA} height="100%" className={g % 2 ? 'pas' : 'pas a'} />)}</g>
         <g transform={`translate(${t.x} ${t.y}) scale(${t.k})`}><Kresba uzly={L.uzly} spoje={L.spoje} korenY={L.korenY} detail={detail} vyrez={vyrez} zvyr={zvyr} linieF={linieF} vybrana={vyb} rozbalene={rozb} onVyber={onVyber} onSkupina={onSkupina} onSbal={onSbal} onRodina={onRodina} /></g>
       </svg>
       <div className="hlavicky" aria-hidden="true">
-        {generaceCisla.filter(g => g > 2).map(g => { const p = obdobiGenerace(g); const w = SIRKA * t.k; return <button key={g} tabIndex={-1} data-ui onClick={() => naGeneraci(g)} style={{ left: t.x + (xg(g) + KARTA / 2) * t.k, width: w }}><b>{w > 90 ? nazevGenerace(g) : w > 24 || g % 2 ? g + '.' : ''}</b>{p && w > 110 && <span>nar. {p[0] === p[1] ? p[0] : `${p[0]}–${p[1]}`}</span>}</button>; })}
+        {generaceCisla.map(g => { const p = obdobiGenerace(g); const w = SIRKA * t.k; return <button key={g} tabIndex={-1} data-ui onClick={() => naGeneraci(g)} style={{ left: t.x + (xg(g) + KARTA / 2) * t.k, width: w }}><b>{w > 90 ? nazevGenerace(g) : w > 24 || g % 2 ? g + '.' : ''}</b>{p && w > 110 && <span>nar. {p[0] === p[1] ? p[0] : `${p[0]}–${p[1]}`}</span>}</button>; })}
       </div>
       <div className="lista" data-ui>
         <VyberOsoby popisek="Najít osobu ve stromu" onVyber={id => ukaz(id, 1)} placeholder="Najít osobu" />
         <div className="skupina" role="group" aria-label="Rod">
           {linie.map(l => <button key={l.id} className="cip" aria-pressed={linieF === l.id} style={{ '--b': l.barva } as React.CSSProperties} onClick={() => { const z = linieF === l.id ? '' : l.id; setLinieF(z); if (z) setCil({ id: 'a' + l.koren, k: 0.6 }); }}>{l.nazev}</button>)}
         </div>
-        <button aria-pressed={vseR} onClick={() => { setRozb(vseR ? new Set() : new Set(vsechnaCisla)); setCil({ id: vyb && (vseR ? O.get(vyb)!.predek : true) ? vyb : 'a13' }); }}>{vseR ? 'Jen předci' : 'Všichni příbuzní'}</button>
-        <button onClick={() => pz.naStred(xg(2) + KARTA / 2, L.korenY.reduce((a, b) => a + b) / 4, 0.7, true, 0.25)}>Nejmladší</button>
+        <button aria-pressed={vseR} onClick={() => { setRozb(vseR ? new Set() : new Set(vsechnaCisla())); setCil({ id: vyb && (vseR ? O.get(vyb)!.predek : true) ? vyb : 'a13' }); }}>{vseR ? 'Jen předci' : 'Všichni příbuzní'}</button>
+        <button onClick={() => pz.naStred(xg(L.prvni) + KARTA / 2, L.stred, 0.7, true, 0.25)}>Nejmladší</button>
         <button onClick={() => ukaz('a13672', 0.8)}>Nejstarší</button>
         <button aria-pressed={legenda} onClick={() => { setLegenda(!legenda); setStahnout(false); }}>Vysvětlivky</button>
         <button aria-pressed={stahnout} onClick={() => { setStahnout(!stahnout); setLegenda(false); }}>Stáhnout</button>
@@ -169,6 +169,7 @@ export default function Strom({ q }: { q: URLSearchParams }) {
         <aside className="legenda" data-ui>
           <button className="zavri" onClick={() => setStahnout(false)} aria-label="Zavřít">×</button>
           <h2>Stáhnout strom</h2>
+          {dnesniRodina() && <p>Soubory obsahují jen veřejný rodokmen, bez dnešní rodiny.</p>}
           {[['predci', 'Jen předci'], ['vsichni', 'Všichni i s příbuznými']].map(([s, n]) => <div key={s}><h3>{n}</h3><div className="akce">{['pdf', 'png', 'svg'].map(f => <a key={f} className="tl" href={`./strom/rodokmen-${s}.${f}`} download>{f.toUpperCase()}</a>)}</div></div>)}
         </aside>
       )}
@@ -193,7 +194,7 @@ export default function Strom({ q }: { q: URLSearchParams }) {
       {rezim && (
         <div className="hlaska" data-ui role="status">
           {rezim.typ === 'predci' && <span>Zvýraznění předci: <b>{O.get(rezim.id)!.jmeno}</b> ({zvyr!.size - 1})</span>}
-          {rezim.typ === 'potomci' && <span>Zvýraznění potomci: <b>{O.get(rezim.id)!.jmeno}</b> ({zvyr!.size - 1}, bez žijících)</span>}
+          {rezim.typ === 'potomci' && <span>Zvýraznění potomci: <b>{O.get(rezim.id)!.jmeno}</b> ({zvyr!.size - 1}{!dnesniRodina() && ', bez žijících'})</span>}
           {rezim.typ === 'cesta' && <span>{c?.spolecni.length ? <>Nejbližší společní předci: {c.spolecni.map((s, i) => <span key={s}>{i ? ' a ' : ''}<button className="text" onClick={() => ukaz(s)}>{O.get(s)!.jmeno}</button></span>)}. Kroků k nim: {c.a.length - 1} a {c.b.length - 1}.</> : c ? <>Společného předka neznáme. Linie se spojily svatbou: {[R.get(c.pres!)!.otec!, R.get(c.pres!)!.matka!].map(x => O.get(x)!.jmeno).join(' a ')}.</> : <>Společného předka mezi zveřejněnými osobami neznáme.</>}</span>}
           <button onClick={() => setRezim(null)}>Zrušit</button>
         </div>
@@ -203,7 +204,7 @@ export default function Strom({ q }: { q: URLSearchParams }) {
           <button className="zavri" onClick={() => setVyb(null)} aria-label="Zavřít">×</button>
           <h2>{o.jmeno}</h2>
           <p className="panel-roky">{leta(o) || 'Data neznáme'}</p>
-          <p><Znacka j={o.jistota} /> <span className="tiche">{nazevGenerace(o.generace)}, {nazevVetve(o)}</span></p>
+          <p>{!o.zijici && <Znacka j={o.jistota} />} <span className="tiche">{nazevGenerace(o.generace)}, {nazevVetve(o)}</span></p>
           {o.popis && <p>{o.popis}</p>}
           <dl>
             {rodice(o.id).length > 0 && <><dt>Rodiče</dt><dd>{rodice(o.id).map(x => <button key={x} className="text" onClick={() => ukaz(x)}>{O.get(x)!.jmeno}</button>)}</dd></>}
