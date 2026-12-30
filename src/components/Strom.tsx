@@ -50,7 +50,7 @@ export const Kresba = memo(function Kresba({ uzly, spoje, korenY, detail, vyrez,
       </g>}
       {uzly.map(u => {
         if (!vidno(u.g, u.y - VYSKA, u.y + VYSKA)) return null;
-        const o = O.get(u.id)!; const j = jas([u.id]); const w = u.predek ? 'predek' : 'pribuzny';
+        const o = O.get(u.id)!; const j = jas([u.id]); const w = u.predek && (!o.zijici || o.cislo! > 3) ? 'predek' : 'pribuzny';
         return (
           <g key={u.klic} transform={`translate(${xg(u.g)} ${u.y})`} className={`uzel ${w} ${o.jistota}${u.kopie ? ' kopie' : ''}${j ? '' : ' ztlum'}${vybrana === u.id ? ' vybrany' : ''}`} style={{ '--b': barva(o) } as React.CSSProperties}>
             <g role="button" tabIndex={0} aria-label={`${o.jmeno}, ${leta(o)}`} onClick={() => onVyber(u)} onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); onVyber(u); } }}>

@@ -37,10 +37,10 @@ export function Domu() {
 
 /** Nejbližší generace předků jako obdélníčky, kliknutím se otevře strom. */
 function Ukazka() {
-  const uzke = innerWidth < 700; const od = dnesniRodina() ? 0 : 2, po = od + (uzke ? 2 : 3);
-  const L = useMemo(() => rozloz(new Set(), new Set(osoby.filter(o => o.predek && o.generace === po).map(o => o.cislo!))), [uzke]);
-  const w = xg(po) - xg(od) + KARTA + 8;
-  return <svg className={'ukazka' + (uzke ? ' daleko' : '')} viewBox={`${xg(od) - 4} ${L.mez.y0} ${w} ${L.mez.y1 - L.mez.y0}`} role="group" aria-label="Nejbližší generace předků"><Kresba uzly={L.uzly} spoje={L.spoje} korenY={L.korenY} detail={uzke ? 1 : 2} vyrez={null} zvyr={null} linieF="" vybrana={null} rozbalene={PRAZDNA} onVyber={u => jdi(veStromu(u.id))} onSkupina={nic} onSbal={nic} /></svg>;
+  const uzke = innerWidth < 700; const po = uzke ? 4 : 5, vlevo = dnesniRodina() ? 28 : 4;
+  const L = useMemo(() => rozloz(new Set(), new Set(osoby.filter(o => o.predek && o.generace === po).map(o => o.cislo!)), true), [uzke]);
+  const w = xg(po) + KARTA + 4 + vlevo;
+  return <svg className={'ukazka' + (uzke ? ' daleko' : '')} viewBox={`${-vlevo} ${L.mez.y0} ${w} ${L.mez.y1 - L.mez.y0}`} role="group" aria-label="Nejbližší generace předků"><Kresba uzly={L.uzly} spoje={L.spoje} korenY={L.korenY} detail={uzke ? 1 : 2} vyrez={null} zvyr={null} linieF="" vybrana={null} rozbalene={PRAZDNA} onVyber={u => jdi(veStromu(u.id))} onSkupina={nic} onSbal={nic} /></svg>;
 }
 const PRAZDNA = new Set<number>(), nic = () => {};
 

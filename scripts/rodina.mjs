@@ -17,7 +17,8 @@ await p.fill('#heslo', process.env.RODINA_HESLO); await p.keyboard.press('Enter'
 const zive = await p.$$eval('.r-uzel a', l => l.map(a => ({ id: a.getAttribute('href').split('/').pop(), jm: a.querySelector('.r-jm').textContent }))).then(l => l.filter(x => !/^a1[2-5]$/.test(x.id)));
 const po = await cisla(); console.log(vw, 'před', pred.join(' '), '| po', po.join(' '), '| dnešních', zive.length);
 if (po[5] - pred[5] !== zive.length || po[0] + po[1] - pred[0] - pred[1] !== zive.length) err.push('nesouhlasí počty');
-await jdi(''); await snimek('domu'); await jdi('generace'); await snimek('generace'); await jdi('o-rodokmenu');
+await jdi(''); await snimek('domu');
+const kryje = await p.evaluate(() => { const r = document.createRange(); r.selectNodeContents(document.querySelector('.hero h1')); const h = r.getBoundingClientRect(); return [...document.querySelectorAll('.ukazka .telo, .ukazka .prsten')].some(e => { const q = e.getBoundingClientRect(); return q.left < h.right && q.right > h.left && q.top < h.bottom && q.bottom > h.top; }); }); if (kryje) err.push('nadpis zakrývá ukázku stromu'); await jdi('generace'); await snimek('generace'); await jdi('o-rodokmenu');
 for (const z of zive) { await jdi('osoba/' + z.id); if (!(await text()).includes(z.jm)) err.push('profil ' + z.id); if (/neznáme|undefined|NaN|nejspíš|Doloženo/.test(await p.locator('main').innerText())) err.push('nevhodný text v profilu ' + z.id); }
 await snimek('profil'); await jdi('osoba/a12'); await snimek('a12');
 const karty = async kde => { const r = await p.$$eval('.uzel', l => l.map(g => { const m = /translate\((\S+) (\S+)\)/.exec(g.getAttribute('transform')); return [+m[1], +m[2]]; })); const n = r.filter((a, i) => r.some((c, j) => j > i && a[0] === c[0] && Math.abs(a[1] - c[1]) < 42)).length; if (n) err.push(`${kde}: ${n} překrytých karet`); return +(await p.locator('.strom svg').first().getAttribute('data-osob')); };

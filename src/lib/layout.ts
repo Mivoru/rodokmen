@@ -57,7 +57,8 @@ export function skupinaOsoby(id: string): number | null {
   return null;
 }
 
-export function rozloz(rozbalene: Set<number>, sbalene: Set<number>) {
+/** odParu: strom začne manžely 6 a 7, bez jejich dětí a vnoučat (ukázka na úvodní stránce). */
+export function rozloz(rozbalene: Set<number>, sbalene: Set<number>, odParu = false) {
   const videt = new Map<string, number>(); const doma = new Set<string>(); const rodinyVidet = new Set<string>();
   const uzel = (id: string, g: number, kopie = false): { b: Blok; klic: string } => {
     const n = videt.get(id) ?? 0; videt.set(id, n + 1); const klic = n ? `${id}~${n}` : id;
@@ -121,17 +122,26 @@ export function rozloz(rozbalene: Set<number>, sbalene: Set<number>) {
   // Po odemčení dnešní rodiny začíná strom osobou číslo 1, jinak čtyřmi prarodiči rodičů.
   /** stred a prvni: kde strom začíná (řádek a sloupec), korenY je prázdné, když je dnešní rodina odemčená */
   const vysledek = (stred: number, prvni: number) => ({ uzly: vse.uzly, spoje: vse.spoje, korenY, stred, prvni, mez: { y0: Math.min(...vse.uzly.map(u => u.y)) - RADEK, y1: Math.max(...vse.uzly.map(u => u.y)) + RADEK } });
-  if (O.has('a1')) { const { b, klic } = nahoru(1); spoj(vse, b); const y = (k: string) => vse.uzly.find(u => u.klic === k);
+  if (O.has('a1') && !odParu) { const { b, klic } = nahoru(1); spoj(vse, b); const y = (k: string) => vse.uzly.find(u => u.klic === k);
     // Nejmladší tři sloupce drží pohromadě v mezeře mezi předky Václava a Hany, jinak by je široké větve roztáhly od sebe.
     const u3 = y('a3'), u6 = y('a6'), u7 = y('a7'), nad = y('a13'), podH = y('a14');
     const bok = new Set([6, 7].flatMap(n => (bloky.get(n) ?? []).filter(u => u.g <= 2 && u !== u6 && u !== u7)));
     if (u3 && u6 && u7 && nad && podH) { const c = (nad.y + podH.y) / 2, d = c - u3.y; for (const u of vse.uzly) if (u.g < 2 && !bok.has(u)) u.y += d; u6.y = c - RADEK / 2; u7.y = c + RADEK / 2;
       // sourozenci Václava a Hany s rodinami patří pod nejbližší rodinu
       if (bok.size) { const dno = Math.max(...vse.uzly.filter(u => u.g <= 2 && !bok.has(u)).map(u => u.y)), vrch = Math.min(...[...bok].map(u => u.y)); for (const u of bok) u.y += dno + RADEK - vrch; } }
-    return vysledek(y(klic)!.y, 0); }
+    return vysledek(u6 && u7 ? (u6.y + u7.y) / 2 : y(klic)!.y, 0); }
   for (const n of [12, 13, 14, 15]) {
     const { b, klic }: { b: Blok; klic: string } = nahoru(n); const t = pod(vse, b, RADEK * (n === 14 ? 2.4 : 1.4)); posun(b, t === -Infinity ? 0 : t);
     korenY.push(b.uzly.find(u => u.klic === klic)!.y); spoj(vse, b);
+  }
+  if (odParu && O.has('a6') && O.has('a7')) {
+    const c = (korenY[1] + korenY[2]) / 2; korenY.length = 0;
+    for (const [id, y] of [['a6', c - RADEK / 2], ['a7', c + RADEK / 2]] as const) {
+      const { b, klic } = uzel(id, 2); spoj(vse, posun(b, y)); const r = rodinaPuvodu(id)!;
+      vse.spoje.push({ klic: r.id + '/' + klic, rodina: r.id, g: 3, rodice: [r.otec!, r.matka!], deti: [{ klic, stav: 'D' }], hlavni: true, posun: 44 });
+    }
+    const r = rodinyOsoby('a6')[0]; vse.spoje.push({ klic: r.id, rodina: r.id, g: 2, rodice: ['a6', 'a7'], deti: [], hlavni: false, posun: 14 });
+    return vysledek(c, 2);
   }
   return vysledek(korenY.reduce((a, b) => a + b) / 4, 2);
 }

@@ -126,8 +126,8 @@ export function hledej(q: string, max = 30, zdroj = osoby) {
 }
 export const generaceCisla = [...new Set(osoby.map(o => o.generace))].sort((a, b) => a - b);
 export const nazevGenerace = (g: number) => (g ? `${g}. generace` : 'Nejmladší generace');
-/** Číslo 1 je výchozí osoba celého číslování, sama sobě předkem není. */
-export const jePredek = (o: Osoba) => o.predek && o.cislo !== 1;
+/** Rodokmen vychází od manželů (6 a 7). Jejich děti a vnoučata jsou si rovni, čísla 1 až 3 slouží jen k číslování. */
+export const jePredek = (o: Osoba) => o.predek && o.cislo! > 3;
 export function obdobiGenerace(g: number) {
   const l = osoby.filter(o => o.generace === g && o.predek && !o.zijici).map(o => o.rokRazeni).sort((a, b) => a - b);
   return l.length ? ([l[0], l[l.length - 1]] as const) : null;
