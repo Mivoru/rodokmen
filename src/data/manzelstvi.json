@@ -7145,5 +7145,1108 @@
   "nalezy": [
    "N1495"
   ]
+ },
+ {
+  "id": "a114-a114_1",
+  "otec": "a114",
+  "matka": "a114_1",
+  "svatba": {
+   "text": "13. 2. 1849",
+   "rok": 1849,
+   "typ": "přesně",
+   "datum": "1849-02-13"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a116-a117",
+  "otec": "a116",
+  "matka": "a117",
+  "svatba": {
+   "text": "11. 5. 1819 v Hořehledech",
+   "rok": 1819,
+   "typ": "přesně",
+   "datum": "1819-05-11",
+   "misto": "Hořehledy"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a118-a119",
+  "otec": "a118",
+  "matka": "a119",
+  "svatba": {
+   "text": "22. 11. 1836",
+   "rok": 1836,
+   "typ": "přesně",
+   "datum": "1836-11-22"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a228-a229",
+  "otec": "a228",
+  "matka": "a229",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a230-a231",
+  "otec": "a230",
+  "matka": "a231",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a232-a233",
+  "otec": "a232",
+  "matka": "a233",
+  "svatba": {
+   "text": "4. 11. 1792 v Mešně",
+   "rok": 1792,
+   "typ": "přesně",
+   "datum": "1792-11-04",
+   "misto": "Mešno"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a234-a235",
+  "otec": "a234",
+  "matka": "a235",
+  "svatba": {
+   "text": "19. 11. 1780",
+   "rok": 1780,
+   "typ": "přesně",
+   "datum": "1780-11-19"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "x-a237",
+  "otec": null,
+  "matka": "a237",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "a238-a239",
+  "otec": "a238",
+  "matka": "a239",
+  "svatba": {
+   "text": "27. 9. 1789",
+   "rok": 1789,
+   "typ": "přesně",
+   "datum": "1789-09-27"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a464-a465",
+  "otec": "a464",
+  "matka": "a465",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a466-a467",
+  "otec": "a466",
+  "matka": "a467",
+  "svatba": {
+   "text": "12. 6. 1765 v Mešně",
+   "rok": 1765,
+   "typ": "přesně",
+   "datum": "1765-06-12",
+   "misto": "Mešno"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a468-x",
+  "otec": "a468",
+  "matka": null,
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "a470-a471",
+  "otec": "a470",
+  "matka": "a471",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a474-a475",
+  "otec": "a474",
+  "matka": "a475",
+  "svatba": {
+   "text": "31. 10. 1762 ve Skořicích",
+   "rok": 1762,
+   "typ": "přesně",
+   "datum": "1762-10-31"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a476-a477",
+  "otec": "a476",
+  "matka": "a477",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a478-a479",
+  "otec": "a478",
+  "matka": "a479",
+  "svatba": {
+   "text": "28. 10. 1759 ve Skořicích",
+   "rok": 1759,
+   "typ": "přesně",
+   "datum": "1759-10-28"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a928-a929",
+  "otec": "a928",
+  "matka": "a929",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a930-x",
+  "otec": "a930",
+  "matka": null,
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "a932-a933",
+  "otec": "a932",
+  "matka": "a933",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a934-a935",
+  "otec": "a934",
+  "matka": "a935",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a948-a949",
+  "otec": "a948",
+  "matka": "a949",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a950-x",
+  "otec": "a950",
+  "matka": null,
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "a954-a955",
+  "otec": "a954",
+  "matka": "a955",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a956-a957",
+  "otec": "a956",
+  "matka": "a957",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a958-x",
+  "otec": "a958",
+  "matka": null,
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "a238-x",
+  "otec": "a238",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "pd351_1-pd351",
+  "otec": "pd351_1",
+  "matka": "pd351",
+  "svatba": {
+   "text": "23. 5. 1898",
+   "rok": 1898,
+   "typ": "přesně",
+   "datum": "1898-05-23"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd353-pd353_1",
+  "otec": "pd353",
+  "matka": "pd353_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd355-pd355_1",
+  "otec": "pd355",
+  "matka": "pd355_1",
+  "svatba": {
+   "text": "30. 9. 1889",
+   "rok": 1889,
+   "typ": "přesně",
+   "datum": "1889-09-30"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd143-pd143_1",
+  "otec": "pd143",
+  "matka": "pd143_1",
+  "svatba": {
+   "text": "3. 2. 1874",
+   "rok": 1874,
+   "typ": "přesně",
+   "datum": "1874-02-03"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd143-pd143_2",
+  "otec": "pd143",
+  "matka": "pd143_2",
+  "svatba": {
+   "text": "29. 7. 1907",
+   "rok": 1907,
+   "typ": "přesně",
+   "datum": "1907-07-29"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "sp1vac-sp1vac_1",
+  "otec": "sp1vac",
+  "matka": "sp1vac_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "x-pd555",
+  "otec": null,
+  "matka": "pd555",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "pd552-pd552_1",
+  "otec": "pd552",
+  "matka": "pd552_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd550-pd550_1",
+  "otec": "pd550",
+  "matka": "pd550_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd587-pd587_1",
+  "otec": "pd587",
+  "matka": "pd587_1",
+  "svatba": {
+   "text": "1888",
+   "rok": 1888,
+   "typ": "přesně"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "sp2jan-sp2jan_1",
+  "otec": "sp2jan",
+  "matka": "sp2jan_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "x-sp2bar",
+  "otec": null,
+  "matka": "sp2bar",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "su1mar-su1mar_1",
+  "otec": "su1mar",
+  "matka": "su1mar_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd311-pd311_1",
+  "otec": "pd311",
+  "matka": "pd311_1",
+  "svatba": {
+   "text": "12. 2. 1833",
+   "rok": 1833,
+   "typ": "přesně",
+   "datum": "1833-02-12"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd309_1-pd309",
+  "otec": "pd309_1",
+  "matka": "pd309",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd298_1-pd298",
+  "otec": "pd298_1",
+  "matka": "pd298",
+  "svatba": {
+   "text": "24. 11. 1829",
+   "rok": 1829,
+   "typ": "přesně",
+   "datum": "1829-11-24"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd285-pd285_1",
+  "otec": "pd285",
+  "matka": "pd285_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd343_1-pd343",
+  "otec": "pd343_1",
+  "matka": "pd343",
+  "svatba": {
+   "text": "5. 7. 1801",
+   "rok": 1801,
+   "typ": "přesně",
+   "datum": "1801-07-05"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd344_1-pd344",
+  "otec": "pd344_1",
+  "matka": "pd344",
+  "svatba": {
+   "text": "7. 5. 1813",
+   "rok": 1813,
+   "typ": "přesně",
+   "datum": "1813-05-07"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd447-pd447_1",
+  "otec": "pd447",
+  "matka": "pd447_1",
+  "svatba": {
+   "text": "19. 7. 1836",
+   "rok": 1836,
+   "typ": "přesně",
+   "datum": "1836-07-19"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd458-pd458_1",
+  "otec": "pd458",
+  "matka": "pd458_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd570_1-pd570",
+  "otec": "pd570_1",
+  "matka": "pd570",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd609_1-pd609",
+  "otec": "pd609_1",
+  "matka": "pd609",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd614-pd614_1",
+  "otec": "pd614",
+  "matka": "pd614_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd20-x",
+  "otec": "pd20",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "pd45-x",
+  "otec": "pd45",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "x-ce1an1",
+  "otec": null,
+  "matka": "ce1an1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "pd225-pd225_1",
+  "otec": "pd225",
+  "matka": "pd225_1",
+  "svatba": {
+   "text": "25. 1. 1789",
+   "rok": 1789,
+   "typ": "přesně",
+   "datum": "1789-01-25"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd225-pd225_2",
+  "otec": "pd225",
+  "matka": "pd225_2",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd208-pd208_1",
+  "otec": "pd208",
+  "matka": "pd208_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd325_1-pd325",
+  "otec": "pd325_1",
+  "matka": "pd325",
+  "svatba": {
+   "text": "10. 2. 1789",
+   "rok": 1789,
+   "typ": "přesně",
+   "datum": "1789-02-10"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd481-pd376",
+  "otec": "pd481",
+  "matka": "pd376",
+  "svatba": {
+   "text": "14. 6. 1801",
+   "rok": 1801,
+   "typ": "přesně",
+   "datum": "1801-06-14"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd377_1-pd377",
+  "otec": "pd377_1",
+  "matka": "pd377",
+  "svatba": {
+   "text": "27. 6. 1802",
+   "rok": 1802,
+   "typ": "přesně",
+   "datum": "1802-06-27"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd378_1-pd378",
+  "otec": "pd378_1",
+  "matka": "pd378",
+  "svatba": {
+   "text": "25. 2. 1810",
+   "rok": 1810,
+   "typ": "přesně",
+   "datum": "1810-02-25"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd380-pd380_1",
+  "otec": "pd380",
+  "matka": "pd380_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd405_1-pd405",
+  "otec": "pd405_1",
+  "matka": "pd405",
+  "svatba": {
+   "text": "podzim 1813",
+   "rok": 1813,
+   "typ": "přesně"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd426_1-pd426",
+  "otec": "pd426_1",
+  "matka": "pd426",
+  "svatba": {
+   "text": "15. 5. 1809",
+   "rok": 1809,
+   "typ": "přesně",
+   "datum": "1809-05-15"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd480_1-pd480",
+  "otec": "pd480_1",
+  "matka": "pd480",
+  "svatba": {
+   "text": "12. 10. 1800",
+   "rok": 1800,
+   "typ": "přesně",
+   "datum": "1800-10-12"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd491-pd491_1",
+  "otec": "pd491",
+  "matka": "pd491_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd491-pd491_2",
+  "otec": "pd491",
+  "matka": "pd491_2",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd491-x",
+  "otec": "pd491",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "ks480w-ks480w_1",
+  "otec": "ks480w",
+  "matka": "ks480w_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd203_1-pd203",
+  "otec": "pd203_1",
+  "matka": "pd203",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd200_1-pd200",
+  "otec": "pd200_1",
+  "matka": "pd200",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd199_1-pd199",
+  "otec": "pd199_1",
+  "matka": "pd199",
+  "svatba": {
+   "text": "23. 6. 1772",
+   "rok": 1772,
+   "typ": "přesně",
+   "datum": "1772-06-23"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd329-pd329_1",
+  "otec": "pd329",
+  "matka": "pd329_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd419_1-pd419",
+  "otec": "pd419_1",
+  "matka": "pd419",
+  "svatba": {
+   "text": "2. 11. 1760",
+   "rok": 1760,
+   "typ": "přesně",
+   "datum": "1760-11-02"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd420_1-pd420",
+  "otec": "pd420_1",
+  "matka": "pd420",
+  "svatba": {
+   "text": "8. 11. 1761",
+   "rok": 1761,
+   "typ": "přesně",
+   "datum": "1761-11-08"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd151-pd151_1",
+  "otec": "pd151",
+  "matka": "pd151_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd313_1-pd313",
+  "otec": "pd313_1",
+  "matka": "pd313",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd300_1-pd300",
+  "otec": "pd300_1",
+  "matka": "pd300",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd287-pd287_1",
+  "otec": "pd287",
+  "matka": "pd287_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd287-x",
+  "otec": "pd287",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "pd291-pd291_1",
+  "otec": "pd291",
+  "matka": "pd291_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd455_1-pd455",
+  "otec": "pd455_1",
+  "matka": "pd455",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd611-pd611_1",
+  "otec": "pd611",
+  "matka": "pd611_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd229-pd229_1",
+  "otec": "pd229",
+  "matka": "pd229_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd229-pd229_2",
+  "otec": "pd229",
+  "matka": "pd229_2",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd249_1-pd249",
+  "otec": "pd249_1",
+  "matka": "pd249",
+  "svatba": {
+   "text": "8. 11. 1825",
+   "rok": 1825,
+   "typ": "přesně",
+   "datum": "1825-11-08"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd252-pd252_1",
+  "otec": "pd252",
+  "matka": "pd252_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd252-pd252_2",
+  "otec": "pd252",
+  "matka": "pd252_2",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd264-pd264_1",
+  "otec": "pd264",
+  "matka": "pd264_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd264-pd264_2",
+  "otec": "pd264",
+  "matka": "pd264_2",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd274-pd274_1",
+  "otec": "pd274",
+  "matka": "pd274_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd209_1-pd209",
+  "otec": "pd209_1",
+  "matka": "pd209",
+  "svatba": {
+   "text": "14. 11. 1826",
+   "rok": 1826,
+   "typ": "přesně",
+   "datum": "1826-11-14"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd212_1-pd212",
+  "otec": "pd212_1",
+  "matka": "pd212",
+  "svatba": {
+   "text": "20. 5. 1828",
+   "rok": 1828,
+   "typ": "přesně",
+   "datum": "1828-05-20"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd224_1-pd224",
+  "otec": "pd224_1",
+  "matka": "pd224",
+  "svatba": {
+   "text": "20. 5. 1828",
+   "rok": 1828,
+   "typ": "přesně",
+   "datum": "1828-05-20"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd382-pd382_1",
+  "otec": "pd382",
+  "matka": "pd382_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd388_1-pd388",
+  "otec": "pd388_1",
+  "matka": "pd388",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd401-pd401_1",
+  "otec": "pd401",
+  "matka": "pd401_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd407_1-pd407",
+  "otec": "pd407_1",
+  "matka": "pd407",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd409-pd409_1",
+  "otec": "pd409",
+  "matka": "pd409_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd411_1-pd411",
+  "otec": "pd411_1",
+  "matka": "pd411",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd414-pd414_1",
+  "otec": "pd414",
+  "matka": "pd414_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd482-pd482_1",
+  "otec": "pd482",
+  "matka": "pd482_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd492_1-pd492",
+  "otec": "pd492_1",
+  "matka": "pd492",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd504-pd231",
+  "otec": "pd504",
+  "matka": "pd231",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd534-pd534_1",
+  "otec": "pd534",
+  "matka": "pd534_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "x-pd517",
+  "otec": null,
+  "matka": "pd517",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "pd519-pd519_1",
+  "otec": "pd519",
+  "matka": "pd519_1",
+  "svatba": {
+   "text": "12. 2. 1866",
+   "rok": 1866,
+   "typ": "přesně",
+   "datum": "1866-02-12"
+  },
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "x-pd527",
+  "otec": null,
+  "matka": "pd527",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [],
+  "bezSvatby": true
+ },
+ {
+  "id": "pd529-pd529_1",
+  "otec": "pd529",
+  "matka": "pd529_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd235-pd235_1",
+  "otec": "pd235",
+  "matka": "pd235_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd241-pd241_1",
+  "otec": "pd241",
+  "matka": "pd241_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd213_1-pd213",
+  "otec": "pd213_1",
+  "matka": "pd213",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd287-pd223",
+  "otec": "pd287",
+  "matka": "pd223",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd493-pd493_1",
+  "otec": "pd493",
+  "matka": "pd493_1",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "pd496_1-pd496",
+  "otec": "pd496_1",
+  "matka": "pd496",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
  }
 ]
