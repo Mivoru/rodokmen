@@ -5538,7 +5538,12 @@
   "id": "a252-a253",
   "otec": "a252",
   "matka": "a253",
-  "svatba": null,
+  "svatba": {
+   "text": "24. 11. 1840 Libínky (Hrušovany)",
+   "rok": 1840,
+   "typ": "přesně",
+   "datum": "1840-11-24"
+  },
   "stav": "D",
   "nalezy": []
  },
@@ -8660,6 +8665,62 @@
   "id": "a1016-x",
   "otec": "a1016",
   "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1016-a1017",
+  "otec": "a1016",
+  "matka": "a1017",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1012-a1013",
+  "otec": "a1012",
+  "matka": "a1013",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1014-a1015",
+  "otec": "a1014",
+  "matka": "a1015",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a506-a507",
+  "otec": "a506",
+  "matka": "a507",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a504-a505",
+  "otec": "a504",
+  "matka": "a505",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a988-a989",
+  "otec": "a988",
+  "matka": "a989",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a990-a991",
+  "otec": "a990",
+  "matka": "a991",
   "svatba": null,
   "stav": "D",
   "nalezy": []

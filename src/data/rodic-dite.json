@@ -10155,8 +10155,38 @@
   "stav": "D"
  },
  {
-  "rodina": "a1016-x",
+  "rodina": "a1016-a1017",
   "dite": "a508",
   "stav": "D"
+ },
+ {
+  "rodina": "a1012-a1013",
+  "dite": "a506",
+  "stav": "D"
+ },
+ {
+  "rodina": "a1014-a1015",
+  "dite": "a507",
+  "stav": "D"
+ },
+ {
+  "rodina": "a506-a507",
+  "dite": "a253",
+  "stav": "D"
+ },
+ {
+  "rodina": "a504-a505",
+  "dite": "a252",
+  "stav": "D"
+ },
+ {
+  "rodina": "a988-a989",
+  "dite": "a494",
+  "stav": "P"
+ },
+ {
+  "rodina": "a990-a991",
+  "dite": "a495",
+  "stav": "P"
  }
 ]

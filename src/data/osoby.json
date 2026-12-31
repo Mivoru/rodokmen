@@ -5685,7 +5685,9 @@
   "popis": "Dymokury",
   "stav": "D",
   "prameny": "Městec Králové 05 sken 116, otec nevěsty Kateřiny; asi totožný s chalupníkem Janem Havelkou, častým svatebním svědkem",
-  "nalezy": [],
+  "nalezy": [
+   "N1795"
+  ],
   "povolani": [],
   "mista": [
    "Dymokury"
@@ -8910,10 +8912,11 @@
   },
   "popis": "domkář, Malý Hubenov 10",
   "stav": "D",
-  "prameny": "otcovství uznal při svatbě; ebad. 7639/158",
+  "prameny": "otcovství uznal při svatbě; ebad. 7639/158; křest Polepy 14. 1. 1841",
   "nalezy": [
    "N1171",
-   "N1723"
+   "N1723",
+   "N1789"
   ],
   "povolani": [
    "domkář"
@@ -9272,9 +9275,10 @@
   "linie": "ksir",
   "vetev": 31,
   "narozeni": {
-   "text": "asi 1805 (49 let při úmrtí)",
-   "rok": 1805,
-   "typ": "asi"
+   "text": "31. 10. 1806 Langenbruck (Dlouhý Most)",
+   "rok": 1806,
+   "typ": "přesně",
+   "datum": "1806-10-31"
   },
   "umrti": {
    "text": "4. 1. 1855 Malý Hubenov 10, 49 let",
@@ -9285,10 +9289,12 @@
   },
   "popis": "domkář, Malý Hubenov 10",
   "stav": "D",
-  "prameny": "matka Josefa neuvedena; ebad. 7632/71",
+  "prameny": "matka Josefa neuvedena; ebad. 7632/71; svatba Hrušovany 1820–1851, snímek 197",
   "nalezy": [
    "N1171",
-   "N1724"
+   "N1724",
+   "N1788",
+   "N1789"
   ],
   "povolani": [
    "domkář"
@@ -9297,7 +9303,7 @@
    "Malý Hubenov"
   ],
   "prijmeni": "Neumann",
-  "rokRazeni": 1805,
+  "rokRazeni": 1806,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -9629,7 +9635,8 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1773"
+   "N1773",
+   "N1793"
   ],
   "povolani": [
    "domkář"
@@ -9658,7 +9665,8 @@
   "stav": "D",
   "prameny": "příjmení nejisté; svatba dcery 1820, Chcebuz 60/13 sken 52",
   "nalezy": [
-   "N1774"
+   "N1774",
+   "N1793"
   ],
   "povolani": [],
   "mista": [
@@ -46040,7 +46048,12 @@
   "generace": 8,
   "linie": "ksir",
   "vetev": 30,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 5. 4. 1750 (křest)",
+   "rok": 1750,
+   "typ": "asi",
+   "datum": "1750-04-05"
+  },
   "umrti": {
    "text": "před 19. 7. 1821",
    "rok": 1821,
@@ -46048,11 +46061,12 @@
   },
   "popis": "zedník, Mlazice",
   "stav": "D",
-  "prameny": "ebad. 13218/56 (Pšovka 14, fol. 105)",
+  "prameny": "ebad. 13218/56 (Pšovka 14, fol. 105); možný křest ebad. 13226/57",
   "nalezy": [
    "N1168",
    "N1727",
-   "N1759"
+   "N1759",
+   "N1790"
   ],
   "povolani": [
    "zedník"
@@ -46062,7 +46076,6 @@
   ],
   "prijmeni": "Skalník",
   "rokRazeni": 1750,
-  "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -46075,23 +46088,28 @@
   "generace": 8,
   "linie": "ksir",
   "vetev": 30,
-  "narozeni": null,
+  "narozeni": {
+   "text": "15. 10. 1758 (křest)",
+   "rok": 1758,
+   "typ": "přesně",
+   "datum": "1758-10-15"
+  },
   "umrti": null,
   "popis": "",
   "stav": "D",
-  "prameny": "ebad. 13218/56 (Pšovka 14, fol. 105)",
+  "prameny": "ebad. 13218/56 (Pšovka 14, fol. 105); křest ebad. 13226/92",
   "nalezy": [
    "N1168",
    "N1727",
-   "N1759"
+   "N1759",
+   "N1791"
   ],
   "povolani": [],
   "mista": [
    "Mlazice"
   ],
   "prijmeni": "Veselá",
-  "rokRazeni": 1750,
-  "rokOdhad": true,
+  "rokRazeni": 1758,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -46241,9 +46259,10 @@
   "linie": "ksir",
   "vetev": 31,
   "narozeni": {
-   "text": "asi 1811–1812 (68 let při úmrtí)",
-   "rok": 1811,
-   "typ": "asi"
+   "text": "21. 8. 1807 Libínky 19 (křest 22. 8.)",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-08-21"
   },
   "umrti": {
    "text": "14. 2. 1880 Malý Hubenov 10, 68 let",
@@ -46254,17 +46273,20 @@
   },
   "popis": "z Libenken (?) 17, okres Úštěk",
   "stav": "D",
-  "prameny": "ebad. 7639/38",
+  "prameny": "ebad. 7639/38; křest Hrušovany 1803–1835, snímek 371",
   "nalezy": [
    "N1171",
-   "N1725"
+   "N1725",
+   "N1787",
+   "N1788",
+   "N1789"
   ],
   "povolani": [],
   "mista": [
    "Malý Hubenov"
   ],
   "prijmeni": "Richterová",
-  "rokRazeni": 1811,
+  "rokRazeni": 1807,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -46278,9 +46300,11 @@
   "linie": "ksir",
   "vetev": 31,
   "narozeni": {
-   "text": "asi 1754 (věk při úmrtí)",
-   "rok": 1754,
-   "typ": "asi"
+   "text": "2. 3. 1755 Ješovice",
+   "rok": 1755,
+   "typ": "přesně",
+   "datum": "1755-03-02",
+   "misto": "Ješovice"
   },
   "umrti": {
    "text": "7. 9. 1846 Ješovice 10, 92 let",
@@ -46291,11 +46315,12 @@
   },
   "popis": "chalupník a výměnkář, Ješovice 10",
   "stav": "D",
-  "prameny": "",
+  "prameny": "křest Chcebuz 1747–1784, snímek 55",
   "nalezy": [
    "N1172",
    "N1419",
-   "N1780"
+   "N1780",
+   "N1786"
   ],
   "povolani": [
    "chalupník a familiant"
@@ -46304,7 +46329,7 @@
    "Ješovice"
   ],
   "prijmeni": "Stohr",
-  "rokRazeni": 1754,
+  "rokRazeni": 1755,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -54368,7 +54393,8 @@
   "nalezy": [
    "N1361",
    "N1712",
-   "N1713"
+   "N1713",
+   "N1794"
   ],
   "povolani": [
    "domkář"
@@ -58625,7 +58651,7 @@
    "Boží Voda"
   ],
   "prijmeni": "Stohr",
-  "rokRazeni": 1782,
+  "rokRazeni": 1783,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -58650,7 +58676,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Riedlová",
-  "rokRazeni": 1782,
+  "rokRazeni": 1783,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -80572,7 +80598,8 @@
   "nalezy": [
    "N1682",
    "N1684",
-   "N1687"
+   "N1687",
+   "N1792"
   ],
   "povolani": [
    "domkář"
@@ -83607,7 +83634,8 @@
   "stav": "D",
   "prameny": "svatba syna Chcebuz 1747–1784, snímek 347",
   "nalezy": [
-   "N1780"
+   "N1780",
+   "N1786"
   ],
   "povolani": [
    "sedlák"
@@ -83616,9 +83644,359 @@
    "Ješovice"
   ],
   "prijmeni": "Stohr",
-  "rokRazeni": 1726,
+  "rokRazeni": 1727,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
+ },
+ {
+  "id": "a1017",
+  "jmeno": "Dorothea (Grafová?)",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 1017,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Ješovic; matka Josepha (508); příjmení nejisté (svatba Stohr × Grafin 27. 10. 1748)",
+  "stav": "D",
+  "prameny": "křest syna 1755",
+  "nalezy": [
+   "N1786"
+  ],
+  "povolani": [],
+  "mista": [
+   "Ješovice"
+  ],
+  "prijmeni": "Dorothea",
+  "rokRazeni": 1727,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a506",
+  "jmeno": "Franz Richter",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 506,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "chalupník, Libínky (Liebenken) 19, později 17",
+  "stav": "D",
+  "prameny": "křest dcery 1807, svatba dcery 1840",
+  "nalezy": [
+   "N1787",
+   "N1788"
+  ],
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [],
+  "prijmeni": "Richter",
+  "rokRazeni": 1779,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a507",
+  "jmeno": "Anna Maria Richterová roz. Markertová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 507,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Vrbice (Werbitz) 30, panství Liběšice",
+  "stav": "D",
+  "prameny": "křest dcery 1807",
+  "nalezy": [
+   "N1787",
+   "N1788"
+  ],
+  "povolani": [],
+  "mista": [
+   "Vrbice"
+  ],
+  "prijmeni": "Markertová",
+  "rokRazeni": 1779,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1012",
+  "jmeno": "Johann Christoph Richter",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 1012,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 22. 8. 1807",
+   "rok": 1807,
+   "typ": "před"
+  },
+  "popis": "chalupník, Libínky 19",
+  "stav": "D",
+  "prameny": "křest vnučky 1807",
+  "nalezy": [
+   "N1787"
+  ],
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [],
+  "prijmeni": "Richter",
+  "rokRazeni": 1751,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1013",
+  "jmeno": "Anna Elisabeth Richterová roz. Kündin (?)",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 1013,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Libínek 2; příjmení čteno nejistě",
+  "stav": "D",
+  "prameny": "křest vnučky 1807",
+  "nalezy": [
+   "N1787"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kündin",
+  "rokRazeni": 1751,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1014",
+  "jmeno": "Johann Markert (Merkert)",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 1014,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "švec, Vrbice (Werbitz) 30",
+  "stav": "D",
+  "prameny": "křest vnučky 1807",
+  "nalezy": [
+   "N1787"
+  ],
+  "povolani": [
+   "švec a obuvník"
+  ],
+  "mista": [
+   "Vrbice"
+  ],
+  "prijmeni": "Markert",
+  "rokRazeni": 1751,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1015",
+  "jmeno": "Anna Dorothea Markertová roz. Schüllerová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 1015,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Vrbice 18",
+  "stav": "D",
+  "prameny": "křest vnučky 1807",
+  "nalezy": [
+   "N1787"
+  ],
+  "povolani": [],
+  "mista": [
+   "Vrbice"
+  ],
+  "prijmeni": "Schüllerová",
+  "rokRazeni": 1751,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a504",
+  "jmeno": "Karl Neumann st.",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 504,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "tkadlec a domkář, Langenbruck (Dlouhý Most) 46, později Malý Hubenov",
+  "stav": "D",
+  "prameny": "svatba syna 1840, křest vnuka 1841",
+  "nalezy": [
+   "N1788"
+  ],
+  "povolani": [
+   "tkadlec",
+   "domkář"
+  ],
+  "mista": [
+   "Malý Hubenov"
+  ],
+  "prijmeni": "Neumann",
+  "rokRazeni": 1778,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a505",
+  "jmeno": "Apollonia Neumannová roz. Zimmermannová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 505,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Horního Hanychova (Oberhanichen) 1, panství Liberec",
+  "stav": "D",
+  "prameny": "svatba syna 1840, křest vnuka 1841",
+  "nalezy": [
+   "N1788"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Zimmermannová",
+  "rokRazeni": 1778,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a988",
+  "jmeno": "Thomas Skalník",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 988,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Pšovka, „ex vineis“ (vinice), poddaný Černínů",
+  "stav": "P",
+  "prameny": "křest ebad. 13226/57",
+  "nalezy": [
+   "N1790"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Skalník",
+  "rokRazeni": 1722,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a989",
+  "jmeno": "Catharina Skalníková",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 989,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z vinic u Pšovky",
+  "stav": "P",
+  "prameny": "křest ebad. 13226/57",
+  "nalezy": [
+   "N1790"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Skalníková",
+  "rokRazeni": 1722,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a990",
+  "jmeno": "Georg Veselý (Wesely)",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 990,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "vinař, „ex vineis“, poddaný Lobkoviců z Mělníka",
+  "stav": "P",
+  "prameny": "křest ebad. 13226/92",
+  "nalezy": [
+   "N1791"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Veselý",
+  "rokRazeni": 1730,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a991",
+  "jmeno": "Dorothea Veselá",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 991,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z vinic u Mělníka",
+  "stav": "P",
+  "prameny": "křest ebad. 13226/92",
+  "nalezy": [
+   "N1791"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Veselá",
+  "rokRazeni": 1730,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
  }
 ]
