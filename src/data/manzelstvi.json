@@ -1358,7 +1358,13 @@
   "id": "a56-a57",
   "otec": "a56",
   "matka": "a57",
-  "svatba": null,
+  "svatba": {
+   "text": "3. 6. 1871 Veselá 14",
+   "rok": 1871,
+   "typ": "přesně",
+   "datum": "1871-06-03",
+   "misto": "Veselá 14"
+  },
   "stav": "D",
   "nalezy": []
  },

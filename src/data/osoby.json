@@ -7442,12 +7442,13 @@
    "misto": "Veselá 14"
   },
   "umrti": null,
-  "popis": "kovář, Veselá",
+  "popis": "havíř (1871), později kovář, Veselá 14",
   "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mirosov 09 (ID 30065825), snímek 0720",
   "nalezy": [
    "N1649",
-   "N1650"
+   "N1650",
+   "N1694"
   ],
   "povolani": [
    "kovář"
@@ -7470,9 +7471,9 @@
   "linie": "spachman",
   "vetev": 28,
   "narozeni": {
-   "text": "nejspíš 16. 10. 1843 Zdemyslice 32",
+   "text": "16. 10. 1843 Zdemyslice 32",
    "rok": 1843,
-   "typ": "asi",
+   "typ": "přesně",
    "datum": "1843-10-16",
    "misto": "Zdemyslice"
   },
@@ -7483,11 +7484,13 @@
   "nalezy": [
    "N1650",
    "N1651",
-   "N1652"
+   "N1652",
+   "N1694"
   ],
   "povolani": [],
   "mista": [
-   "Zdemyslice"
+   "Zdemyslice",
+   "Veselá"
   ],
   "prijmeni": "Černá",
   "rokRazeni": 1843,
@@ -7584,7 +7587,8 @@
   "stav": "D",
   "prameny": "Porta, Mirošov 06",
   "nalezy": [
-   "N1649"
+   "N1649",
+   "N1694"
   ],
   "povolani": [
    "zámečník",
@@ -7617,7 +7621,8 @@
   "stav": "D",
   "prameny": "Porta, Mirošov 10",
   "nalezy": [
-   "N1649"
+   "N1649",
+   "N1694"
   ],
   "povolani": [],
   "mista": [
@@ -7648,7 +7653,8 @@
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 25 (ID 30060346), snímek 0560",
   "nalezy": [
    "N1651",
-   "N1653"
+   "N1653",
+   "N1694"
   ],
   "povolani": [
    "domkář",
@@ -7664,7 +7670,7 @@
  },
  {
   "id": "a115",
-  "jmeno": "Kateřina Špilhánková",
+  "jmeno": "Kateřina Šilhánková (Špilhánková)",
   "pohlavi": "F",
   "predek": true,
   "cislo": 115,
@@ -7678,21 +7684,22 @@
    "typ": "před"
   },
   "popis": "z Hradiště 11",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690",
   "nalezy": [
    "N1651",
-   "N1652"
+   "N1652",
+   "N1694"
   ],
   "povolani": [],
   "mista": [
    "Hradiště u Blovic"
   ],
-  "prijmeni": "Špilhánková",
+  "prijmeni": "Šilhánková",
   "rokRazeni": 1813,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a224",
@@ -46135,19 +46142,24 @@
   "generace": 8,
   "linie": "ksir",
   "vetev": 31,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš křest 21. 11. 1754 Stračí",
+   "rok": 1754,
+   "typ": "asi",
+   "datum": "1754-11-21"
+  },
   "umrti": null,
   "popis": "ze Stračí 13",
   "stav": "D",
-  "prameny": "",
+  "prameny": "křest Štětí 161-4 snímek 54 (FamilySearch)",
   "nalezy": [
-   "N1172"
+   "N1172",
+   "N1689"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Kralová",
   "rokRazeni": 1754,
-  "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -58215,19 +58227,26 @@
   "linie": "ksir",
   "vetev": 31,
   "narozeni": null,
-  "umrti": null,
-  "popis": "chalupník, Stračí",
+  "umrti": {
+   "text": "před 21. 11. 1774",
+   "rok": 1774,
+   "typ": "před"
+  },
+  "popis": "domkář, Stračí 13",
   "stav": "D",
-  "prameny": "",
+  "prameny": "svatby dcer 1774 a 1779, Štětí 161-5 (FamilySearch)",
   "nalezy": [
-   "N1418"
+   "N1418",
+   "N1689",
+   "N1690",
+   "N1691"
   ],
   "povolani": [
-   "chalupník a familiant"
+   "domkář"
   ],
   "mista": [],
   "prijmeni": "Král",
-  "rokRazeni": 1726,
+  "rokRazeni": 1723,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -58245,14 +58264,16 @@
   "umrti": null,
   "popis": "Stračí",
   "stav": "D",
-  "prameny": "",
+  "prameny": "křty dětí 1753 a 1754, Štětí 161-4 (FamilySearch)",
   "nalezy": [
-   "N1418"
+   "N1418",
+   "N1689",
+   "N1691"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Elisabeth",
-  "rokRazeni": 1726,
+  "rokRazeni": 1723,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -65438,10 +65459,8 @@
   "prijmeni": "Špilhánek",
   "rokRazeni": 1785,
   "rokOdhad": true,
-  "pres": [
-   "a115"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a231",
@@ -65468,10 +65487,8 @@
   "prijmeni": "Hamitová",
   "rokRazeni": 1785,
   "rokOdhad": true,
-  "pres": [
-   "a115"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a232",
@@ -80409,6 +80426,164 @@
   ],
   "prijmeni": "Kussebauchová",
   "rokRazeni": 1733,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "kr1018w",
+  "jmeno": "Johann Wenzel Král",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "křest 22. 4. 1751 Stračí",
+   "rok": 1751,
+   "typ": "přesně",
+   "datum": "1751-04-22"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1691"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Král",
+  "rokRazeni": 1751,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kr1018g",
+  "jmeno": "Agnes Kralová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "křest 21. 11. 1753 Stračí",
+   "rok": 1753,
+   "typ": "přesně",
+   "datum": "1753-11-21"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1691"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kralová",
+  "rokRazeni": 1753,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "kr1018k",
+  "jmeno": "Johann Carl Král",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "křest 27. 5. 1757 Stračí",
+   "rok": 1757,
+   "typ": "přesně",
+   "datum": "1757-05-27"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1691"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Král",
+  "rokRazeni": 1757,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kr1018j",
+  "jmeno": "Joseph Král ml.",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "domkář, Stračí 13; manželka Anna Elisabetha",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1691"
+  ],
+  "povolani": [
+   "domkář"
+  ],
+  "mista": [],
+  "prijmeni": "Král",
+  "rokRazeni": 1751,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kr1018m",
+  "jmeno": "Anna Maria Kralová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "provdaná 21. 11. 1774 za Wenzela Homa z Schönau",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1690"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kralová",
+  "rokRazeni": 1751,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "kr1018e",
+  "jmeno": "Anna Elisabetha Kralová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "provdaná 7. 11. 1779 za Josepha Judla (?), Počeplice 37",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1690"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kralová",
+  "rokRazeni": 1751,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"

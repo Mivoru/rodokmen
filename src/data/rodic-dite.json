@@ -2872,7 +2872,7 @@
  {
   "rodina": "a114-a115",
   "dite": "a57",
-  "stav": "P"
+  "stav": "D"
  },
  {
   "rodina": "a114-a115",
@@ -7631,7 +7631,37 @@
  },
  {
   "rodina": "a1018-a1019",
+  "dite": "kr1018w",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1018-a1019",
+  "dite": "kr1018g",
+  "stav": "D"
+ },
+ {
+  "rodina": "a1018-a1019",
   "dite": "a509",
+  "stav": "D"
+ },
+ {
+  "rodina": "a1018-a1019",
+  "dite": "kr1018k",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1018-a1019",
+  "dite": "kr1018j",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1018-a1019",
+  "dite": "kr1018m",
+  "stav": "D"
+ },
+ {
+  "rodina": "a1018-a1019",
+  "dite": "kr1018e",
   "stav": "D"
  },
  {
