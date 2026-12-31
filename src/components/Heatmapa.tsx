@@ -2,9 +2,9 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import L from 'leaflet';
 import { HeatLayer } from 'leaflet.heat';
 import 'leaflet/dist/leaflet.css';
-import { O, cz } from '../lib/data';
+import { O, cz, vetve } from '../lib/data';
 import { profil } from '../lib/cesty';
-import { SOURADNICE, type Bod, type TypUdalosti } from '../lib/statistiky';
+import { SOURADNICE, klicPrijmeni, seznamPrijmeni, type Bod, type TypUdalosti } from '../lib/statistiky';
 import { Ikona } from './ui';
 
 const TYPY: [TypUdalosti | 'vse', string][] = [['narozeni', 'Narození'], ['umrti', 'Úmrtí'], ['svatba', 'Sňatky'], ['vse', 'Všechny události']];
@@ -27,7 +27,10 @@ function bublina(obec: string, ev: Bod[]) {
 export default function Heatmapa({ udalosti }: { udalosti: Bod[] }) {
   const [typ, setTyp] = useState<TypUdalosti | 'vse'>('vse'); const [rezim, setRezim] = useState<'heat' | 'body'>('heat');
   const box = useRef<HTMLDivElement>(null); const mapa = useRef<L.Map | null>(null);
-  const zvolene = useMemo(() => udalosti.filter(u => typ === 'vse' || u.typ === typ), [udalosti, typ]);
+  // vybrané větve (číslo) a příjmení (klíč) se sčítají
+  const [vyb, setVyb] = useState<number[]>([]); const [jmena, setJmena] = useState<string[]>([]);
+  const prijmeni = useMemo(() => seznamPrijmeni().filter(p => p.n >= 3).sort((a, b) => a.nazev.localeCompare(b.nazev, 'cs')), []);
+  const zvolene = useMemo(() => udalosti.filter(u => (typ === 'vse' || u.typ === typ) && ((!vyb.length && !jmena.length) || u.osoby.some(id => { const o = O.get(id)!; return vyb.includes(o.vetev!) || jmena.includes(klicPrijmeni(o.prijmeni)); }))), [udalosti, typ, vyb, jmena]);
   const obce = useMemo(() => [...Map.groupBy(zvolene.filter(u => u.obec), u => u.obec!)], [zvolene]);
   const naMape = obce.reduce((n, [, l]) => n + l.length, 0);
 
@@ -78,6 +81,14 @@ export default function Heatmapa({ udalosti }: { udalosti: Bod[] }) {
       <div className="filtry">
         <div className="skupina" role="group" aria-label="Druh události">{TYPY.map(([k, t]) => <button key={k} className="cip bez" aria-pressed={typ === k} onClick={() => setTyp(k)}>{k !== 'vse' && <Ikona n={k} />}{t}</button>)}</div>
         <div className="skupina" role="group" aria-label="Zobrazení mapy"><button className="cip bez" aria-pressed={rezim === 'heat'} onClick={() => setRezim('heat')}>Heatmapa</button><button className="cip bez" aria-pressed={rezim === 'body'} onClick={() => setRezim('body')}><Ikona n="misto" />Obce</button></div>
+      </div>
+      <div className="filtry">
+        <div className="skupina" role="group" aria-label="Větve na mapě">{vetve.map(v => <button key={v.cislo} className="cip" style={{ '--b': v.barva } as React.CSSProperties} aria-pressed={vyb.includes(v.cislo)} onClick={() => setVyb(x => (x.includes(v.cislo) ? x.filter(y => y !== v.cislo) : [...x, v.cislo]))}>{v.nazev}</button>)}</div>
+        <div className="skupina" role="group" aria-label="Příjmení na mapě">
+          <select aria-label="Přidat příjmení na mapu" value="" onChange={e => { if (e.target.value) setJmena(x => [...x, e.target.value]); }}><option value="">Přidat příjmení</option>{prijmeni.filter(p => !jmena.includes(p.k)).map(p => <option key={p.k} value={p.k}>{p.nazev} ({p.n})</option>)}</select>
+          {jmena.map(k => <button key={k} className="cip bez" aria-pressed onClick={() => setJmena(x => x.filter(y => y !== k))}>{prijmeni.find(p => p.k === k)!.nazev} ×</button>)}
+          {(vyb.length > 0 || jmena.length > 0) && <button onClick={() => { setVyb([]); setJmena([]); }}>Všechny větve</button>}
+        </div>
       </div>
       <div ref={box} className="mapa-platno" />
       <p className="tiche st-n" role="status">Na mapě {naMape} z {cz(zvolene.length, 'události', 'událostí', 'událostí')}, bez určeného místa {zvolene.length - naMape}. Obcí: {obce.length}. {rezim === 'heat' ? 'Tmavší barva znamená víc událostí.' : 'Kliknutím na obec se ukážou lidé, kliknutím na shluk se mapa přiblíží.'}</p>

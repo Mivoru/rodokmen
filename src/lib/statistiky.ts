@@ -26,11 +26,14 @@ export function vekDoziti(o: Osoba) {
 }
 
 export type Filtr = { rozsah: 'vse' | 'predci' | 'pokrevni'; strana: '' | 'o' | 'm'; prijmeni: string; vychozi: string; od: number; do: number };
-export const klicPrijmeni = (p: string) => bezDiakritiky(p).replace(/ova$/, '').replace(/[ay]$/, '');
+// pohyblivé e: Čapek a Čapková, Němec a Němcová
+export const klicPrijmeni = (p: string) => bezDiakritiky(p).replace(/ova$/, '').replace(/[ay]$/, '').replace(/e([kc])$/, '$1');
 export function seznamPrijmeni(zdroj = osoby) {
   const m = new Map<string, { n: number; tvary: Map<string, number> }>();
+  // u lidí bez známého příjmení je posledním slovem křestní jméno; ženská křestní jména se proto vynechávají
+  const krestni = new Set(osoby.filter(o => o.pohlavi === 'F').map(o => o.jmeno.split(/[ ,]/)[0]));
   for (const o of zdroj) {
-    if (!/^\p{Lu}\p{Ll}{2,}/u.test(o.prijmeni)) continue;
+    if (krestni.has(o.prijmeni) || !/^\p{Lu}\p{Ll}{2,}/u.test(o.prijmeni)) continue;
     const k = klicPrijmeni(o.prijmeni); const x = m.get(k) ?? { n: 0, tvary: new Map() }; m.set(k, x); x.n++;
     // jako popisek má přednost mužský tvar
     x.tvary.set(o.prijmeni, (x.tvary.get(o.prijmeni) ?? 0) + (o.pohlavi === 'M' ? 1000 : 1));
@@ -172,8 +175,14 @@ export function spocti(f: Filtr) {
       uplnost.push({ g, moznych: 2 ** g / (f.strana ? 4 : 1), nalezeno: osoby.filter(o => o.generace === g && k.has(o.id) && (set.has(o.id) || (o.id === 'a6732' && set.has('a13672')))).length });
   }
 
+  const podlePohlavi = (['M', 'F'] as const).map(p => {
+    const l = lide.filter(o => o.pohlavi === p), veky = l.map(vekDoziti).filter((v): v is number => v !== null), d = veky.filter(v => v >= 15);
+    const cesty = l.flatMap(o => { const a = obec(o.narozeni), b = obec(o.umrti); return a && b ? [vzdalenost(SOURADNICE[a], SOURADNICE[b])] : []; });
+    return { n: l.length, veky, dospeli: d, umrtnost: umrtnost(detiVse.filter(o => o.pohlavi === p)), svatba: svatbaVek[p], prvni: rodicVek[p].prvni.map(x => x.vek), posledni: rodicVek[p].posledni.map(x => x.vek), cesty };
+  });
+
   return {
-    lide, rod, ev,
+    lide, rod, ev, podlePohlavi,
     generaci: new Set(lide.map(o => o.generace)).size,
     doziti: doziti.map(x => x.vek), nejstarsi,
     sDetmi: sDetmi.length, prumerDeti: prumer(sDetmi.map(r => r.deti.length)), rozlozeniDeti, nejvetsi,

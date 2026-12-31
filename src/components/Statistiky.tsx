@@ -50,9 +50,10 @@ function Cary({ data }: { data: { od: number; n: number; vse: number; n15: numbe
   );
 }
 
+type Radek = [string, (x: ReturnType<typeof spocti>['podlePohlavi'][number]) => [ReactNode, number?]];
 const MESICE = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 const UMR: Record<number, string> = { 1: 'Do 1 roku', 5: 'Do 5 let', 15: 'Do 15 let' };
-const pct = (a: number, n: number) => (n ? `${c((a / n) * 100)} %` : '–');
+const pct = (a: number, n: number) => (n ? `${c((a / n) * 100)}\u00a0%` : '–');
 const krajni = (a: Vek[], smer: 1 | -1) => a.reduce<Vek | null>((m, x) => (!m || (x.vek - m.vek) * smer > 0 ? x : m), null);
 
 export default function Statistiky() {
@@ -91,10 +92,29 @@ export default function Statistiky() {
         <Cislo t="Osob" v={s.lide.length.toLocaleString('cs')} />
         <Cislo t="Rodin" v={s.rod.length.toLocaleString('cs')} />
         <Cislo t="Generací" v={s.generaci} />
-        <Cislo t="Průměrný věk dožití" v={c(prumer(s.doziti))} n={s.doziti.length} pod={<>po 15. roce {c(prumer(doz15))} (n = {doz15.length}), medián {c(median(s.doziti))}</>} />
+        <Cislo t="Věk dožití po 15. roce" v={c(prumer(doz15))} n={doz15.length} pod={<>medián {c(median(doz15))}; muži {c(prumer(s.podlePohlavi[0].dospeli))}, ženy {c(prumer(s.podlePohlavi[1].dospeli))}<br />včetně dětí {c(prumer(s.doziti))} (n = {s.doziti.length}), medián {c(median(s.doziti))}</>} />
         <Cislo t="Dětí v rodině" v={c(prumer(s.rod.filter(r => r.deti.length).map(r => r.deti.length)))} n={s.sDetmi} pod="průměr známých dětí" />
         <Cislo t="Nejvyšší dožitý věk" v={s.nejstarsi ? s.nejstarsi.vek : '–'} pod={s.nejstarsi && <><Jm id={s.nejstarsi.id} />, {leta(O.get(s.nejstarsi.id)!)}</>} n={s.doziti.length} />
       </section>
+
+      <p className="st-pozn">Průměr včetně dětí vychází nízko a neříká, jak dlouho se tehdy běžně žilo: úmrtí malých dětí jsou v datech dohledaná mnohem častěji než úmrtí těch, kdo dospěli.</p>
+
+      <h2>Muži a ženy</h2>
+      <Blok t="Srovnání" siroky>
+        <table><thead><tr><th /><th scope="col">Muži</th><th scope="col">Ženy</th></tr></thead><tbody>
+          {([
+            ['Osob', x => [x.n.toLocaleString('cs')]],
+            ['Věk dožití po 15. roce', x => [c(prumer(x.dospeli)), x.dospeli.length]],
+            ['Medián po 15. roce', x => [c(median(x.dospeli)), x.dospeli.length]],
+            ['Nejvyšší dožitý věk', x => [x.veky.length ? Math.max(...x.veky) : '–', x.veky.length]],
+            ...[1, 5, 15].map((k, i): Radek => [`Zemřelo ${UMR[k].toLowerCase()}`, x => [pct(x.umrtnost[i].zemrelo, x.umrtnost[i].n), x.umrtnost[i].n]]),
+            ['Věk při prvním známém sňatku', x => [c(prumer(x.svatba)), x.svatba.length]],
+            ['Věk při prvním známém dítěti', x => [c(prumer(x.prvni)), x.prvni.length]],
+            ['Věk při posledním známém dítěti', x => [c(prumer(x.posledni)), x.posledni.length]],
+            ['Zemřeli v obci, kde se narodili', x => [pct(x.cesty.filter(k => k === 0).length, x.cesty.length), x.cesty.length]],
+          ] as Radek[]).map(([t, f]) => <tr key={t}><th scope="row">{t}</th>{s.podlePohlavi.map((x, i) => { const [v, n] = f(x); return <td key={i}>{v} {n !== undefined && <N n={n} />}</td>; })}</tr>)}
+        </tbody></table>
+      </Blok>
 
       <h2>Rodina a děti</h2>
       <div className="st-mrizka">
