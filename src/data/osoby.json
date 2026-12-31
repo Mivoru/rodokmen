@@ -80621,20 +80621,26 @@
   "linie": "ksir",
   "vetev": 31,
   "narozeni": {
-   "text": "nejspíš 25. 1. 1737 Perstein (farnost Dubá)",
+   "text": "25. 1. 1737 Perstein (farnost Dubá)",
    "rok": 1737,
-   "typ": "asi",
+   "typ": "přesně",
    "datum": "1737-01-25"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "zapsána 11. 6. 1772, Medonosy 17, 35 let",
+   "rok": 1772,
+   "typ": "přesně",
+   "datum": "1772-06-11"
+  },
   "popis": "z Dubé (Dauba), po svatbě Medonosy",
   "stav": "D",
-  "prameny": "křest syna 1764 a vnučky 1800, Chcebuz (FamilySearch); svatba Chcebuz 1747–1784 snímek 318; křest Dubá L34-3, snímek 84 (FamilySearch)",
+  "prameny": "křest syna 1764 a vnučky 1800, Chcebuz (FamilySearch); svatba Chcebuz 1747–1784 snímek 318; křest Dubá L34-3, snímek 84 (FamilySearch); úmrtí Chcebuz 1747–1784, snímek 406, s. 804 (FamilySearch)",
   "nalezy": [
    "N1682",
    "N1684",
    "N1687",
-   "N1797"
+   "N1797",
+   "N1800"
   ],
   "povolani": [],
   "mista": [],
@@ -84016,12 +84022,13 @@
   "narozeni": null,
   "umrti": null,
   "popis": "sládek v Persteinu, farnost Dubá; syn Christopha Kreibiga, sládka v Hausce",
-  "stav": "P",
+  "stav": "D",
   "prameny": "křest dcery 1737, Dubá L34-3 (FamilySearch); svatba 1728, Dubá L34-10, snímek 12; křty dětí 1729–1743, L34-3",
   "nalezy": [
    "N1797",
    "N1798",
-   "N1799"
+   "N1799",
+   "N1800"
   ],
   "povolani": [],
   "mista": [],
@@ -84029,7 +84036,7 @@
   "rokRazeni": 1702,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a2043",
@@ -84043,12 +84050,13 @@
   "narozeni": null,
   "umrti": null,
   "popis": "Perstein, farnost Dubá; roz. Ungermann, dcera Johanna Ungermanna st. z Dubé",
-  "stav": "P",
+  "stav": "D",
   "prameny": "křest dcery 1737, Dubá L34-3 (FamilySearch); svatba 1728, Dubá L34-10, snímek 12; křty dětí 1729–1743, L34-3",
   "nalezy": [
    "N1797",
    "N1798",
-   "N1799"
+   "N1799",
+   "N1800"
   ],
   "povolani": [],
   "mista": [],
@@ -84056,7 +84064,7 @@
   "rokRazeni": 1702,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "krbfra29",
@@ -84195,6 +84203,56 @@
   "mista": [],
   "prijmeni": "Kreibich",
   "rokRazeni": 1743,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a4084",
+  "jmeno": "Christoph Kreibich (Kreibig)",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 4084,
+  "generace": 11,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "sládek v Hausce",
+  "stav": "D",
+  "prameny": "otec při svatbě syna 1728, Dubá L34-10, snímek 12 (FamilySearch)",
+  "nalezy": [
+   "N1798"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kreibich",
+  "rokRazeni": 1674,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a4086",
+  "jmeno": "Johann Ungermann st.",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 4086,
+  "generace": 11,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Dubé",
+  "stav": "D",
+  "prameny": "otec nevěsty při svatbě 1728, Dubá L34-10, snímek 12 (FamilySearch)",
+  "nalezy": [
+   "N1798"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Ungermann",
+  "rokRazeni": 1674,
+  "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
  }

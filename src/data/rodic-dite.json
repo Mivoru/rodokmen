@@ -10207,7 +10207,7 @@
  {
   "rodina": "a2042-a2043",
   "dite": "a1021",
-  "stav": "P"
+  "stav": "D"
  },
  {
   "rodina": "a2042-a2043",
@@ -10217,6 +10217,16 @@
  {
   "rodina": "a2042-a2043",
   "dite": "krbwen43",
+  "stav": "D"
+ },
+ {
+  "rodina": "a4084-x",
+  "dite": "a2042",
+  "stav": "D"
+ },
+ {
+  "rodina": "a4086-x",
+  "dite": "a2043",
   "stav": "D"
  }
 ]

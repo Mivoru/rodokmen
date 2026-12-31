@@ -8739,5 +8739,21 @@
   "nalezy": [
    "1798"
   ]
+ },
+ {
+  "id": "a4084-x",
+  "otec": "a4084",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a4086-x",
+  "otec": "a4086",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
  }
 ]
