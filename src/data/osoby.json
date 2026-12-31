@@ -5170,7 +5170,9 @@
   "stav": "D",
   "prameny": "190-3 sken 197, otec nevěsty Kateřiny; svatba 190-8 sken 70",
   "nalezy": [
-   "304"
+   "304",
+   "N1801",
+   "N1802"
   ],
   "povolani": [
    "sedlák"
@@ -5741,7 +5743,9 @@
   "popis": "Červeněves",
   "stav": "P",
   "prameny": "148-2 sken 130, závisí na křtu 1682; svatba 148-1 sken 187",
-  "nalezy": [],
+  "nalezy": [
+   "N1803"
+  ],
   "povolani": [],
   "mista": [
    "Červeněves"
@@ -7203,7 +7207,9 @@
   "popis": "?",
   "stav": "P",
   "prameny": "148-1 sken 193, závisí na 6837",
-  "nalezy": [],
+  "nalezy": [
+   "N1805"
+  ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Šafář",
@@ -31094,25 +31100,32 @@
   "generace": 12,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "odhad před 1650 (syn Matěj * asi 1668)",
+   "rok": 1650,
+   "typ": "před"
+  },
   "umrti": {
-   "text": "po 28. 9. 1692",
-   "rok": 1692,
+   "text": "po 19. 3. 1697",
+   "rok": 1697,
    "typ": "po"
   },
-  "popis": "soused, Dymokury",
+  "popis": "kostelník a rychtář, soused, Dymokury",
   "stav": "P",
   "prameny": "křest syna Poděbrady 02 (ID 11831) sken 56",
   "nalezy": [
-   "N926"
+   "N926",
+   "N1806",
+   "N1808"
   ],
-  "povolani": [],
+  "povolani": [
+   "rychtář"
+  ],
   "mista": [
    "Dymokury"
   ],
   "prijmeni": "Mrákota",
-  "rokRazeni": 1664,
-  "rokOdhad": true,
+  "rokRazeni": 1650,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -31135,14 +31148,15 @@
   "stav": "P",
   "prameny": "křest syna Poděbrady 02 (ID 11831) sken 56",
   "nalezy": [
-   "N926"
+   "N926",
+   "N1808"
   ],
   "povolani": [],
   "mista": [
    "Dymokury"
   ],
   "prijmeni": "Anna",
-  "rokRazeni": 1664,
+  "rokRazeni": 1650,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -31156,25 +31170,32 @@
   "generace": 12,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
-  "umrti": {
-   "text": "po 30. 9. 1691",
-   "rok": 1691,
-   "typ": "po"
+  "narozeni": {
+   "text": "asi 1652 (věk při úmrtí)",
+   "rok": 1652,
+   "typ": "asi"
   },
-  "popis": "Dymokury",
+  "umrti": {
+   "text": "15. 3. 1724 Dymokury, 72 let",
+   "rok": 1724,
+   "typ": "přesně",
+   "datum": "1724-03-15",
+   "misto": "Dymokury"
+  },
+  "popis": "soused, Dymokury",
   "stav": "P",
-  "prameny": "křest syna Poděbrady 02 (ID 11831) sken 53",
+  "prameny": "křest syna Poděbrady 02 (ID 11831) sken 53; úmrtí Městec Králové 11 (ID 8480) sken 186",
   "nalezy": [
-   "N927"
+   "N927",
+   "N1807",
+   "N1809"
   ],
   "povolani": [],
   "mista": [
    "Dymokury"
   ],
   "prijmeni": "Řeháček",
-  "rokRazeni": 1663,
-  "rokOdhad": true,
+  "rokRazeni": 1652,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -31187,25 +31208,31 @@
   "generace": 12,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1660 (věk při úmrtí)",
+   "rok": 1660,
+   "typ": "asi"
+  },
   "umrti": {
-   "text": "po 30. 9. 1691",
-   "rok": 1691,
-   "typ": "po"
+   "text": "13. 3. 1696 Dymokury, asi 36 let",
+   "rok": 1696,
+   "typ": "přesně",
+   "datum": "1696-03-13",
+   "misto": "Dymokury"
   },
   "popis": "Dymokury",
   "stav": "P",
-  "prameny": "křest syna Poděbrady 02 (ID 11831) sken 53",
+  "prameny": "křest syna Poděbrady 02 (ID 11831) sken 53; úmrtí Městec Králové 11 (ID 8480) sken 129",
   "nalezy": [
-   "N927"
+   "N927",
+   "N1809"
   ],
   "povolani": [],
   "mista": [
    "Dymokury"
   ],
   "prijmeni": "Ludmila",
-  "rokRazeni": 1663,
-  "rokOdhad": true,
+  "rokRazeni": 1660,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -40308,25 +40335,30 @@
   "generace": 14,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1634 (věk při úmrtí)",
+   "rok": 1634,
+   "typ": "asi"
+  },
   "umrti": {
-   "text": "před 5. 6. 1695",
-   "rok": 1695,
-   "typ": "před"
+   "text": "listopad 1694 Starý Bydžov, zapsáno asi 60 let",
+   "rok": 1694,
+   "typ": "přesně",
+   "misto": "Starý Bydžov"
   },
   "popis": "Starý Bydžov",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N1078"
+   "N1078",
+   "N1804"
   ],
   "povolani": [],
   "mista": [
    "Starý Bydžov"
   ],
   "prijmeni": "Sládek",
-  "rokRazeni": 1632,
-  "rokOdhad": true,
+  "rokRazeni": 1634,
   "pres": [
    "a13680",
    "a6840"
@@ -40359,7 +40391,7 @@
    "Starý Bydžov"
   ],
   "prijmeni": "Rozina",
-  "rokRazeni": 1632,
+  "rokRazeni": 1634,
   "rokOdhad": true,
   "pres": [
    "a13680",
@@ -40514,7 +40546,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Sládková",
-  "rokRazeni": 1660,
+  "rokRazeni": 1662,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -40538,7 +40570,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Sládková",
-  "rokRazeni": 1660,
+  "rokRazeni": 1662,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -40617,7 +40649,7 @@
    "Starý Bydžov"
   ],
   "prijmeni": "Štejnar",
-  "rokRazeni": 1660,
+  "rokRazeni": 1662,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -40642,7 +40674,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Dyml",
-  "rokRazeni": 1660,
+  "rokRazeni": 1662,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -40667,7 +40699,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Capoušková",
-  "rokRazeni": 1632,
+  "rokRazeni": 1634,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -84252,6 +84284,276 @@
   "mista": [],
   "prijmeni": "Ungermann",
   "rokRazeni": 1674,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a6728",
+  "jmeno": "Pavel Severa st.",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 6728,
+  "generace": 12,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1608 (věk při úmrtí)",
+   "rok": 1608,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "10. 12. 1693 Červeněves, zapsáno asi 85 let",
+   "rok": 1693,
+   "typ": "přesně",
+   "datum": "1693-12-10",
+   "misto": "Červeněves"
+  },
+  "popis": "Červeněves",
+  "stav": "P",
+  "prameny": "148-1 sken 262 (list 260), úmrtí v originálu; otcovství jen odvozené",
+  "nalezy": [
+   "N1803"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves"
+  ],
+  "prijmeni": "Severa",
+  "rokRazeni": 1608,
+  "pres": [
+   "a3364"
+  ],
+  "jistota": "hypoteza"
+ },
+ {
+  "id": "mr4mat",
+  "jmeno": "Matěj Mrákota",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1668 (věk při úmrtí)",
+   "rok": 1668,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "10. 5. 1720 Dymokury, 52 let",
+   "rok": 1720,
+   "typ": "přesně",
+   "datum": "1720-05-10",
+   "misto": "Dymokury"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1808"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dymokury"
+  ],
+  "prijmeni": "Mrákota",
+  "rokRazeni": 1668,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "mr4mat_1",
+  "jmeno": "Alžběta Šorfová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1668 (věk při úmrtí)",
+   "rok": 1668,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "nejspíš 19. 2. 1725 Dymokury, asi 57 let",
+   "rok": 1725,
+   "typ": "asi",
+   "datum": "1725-02-19",
+   "misto": "Dymokury"
+  },
+  "popis": "dcera nebožtíka Matěje Šorfa z Liskovic",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1808"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Dymokury"
+  ],
+  "prijmeni": "Šorfová",
+  "rokRazeni": 1668,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "mr4ann",
+  "jmeno": "Anna Mrákotová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 11. 5. 1690 (věk při úmrtí)",
+   "rok": 1690,
+   "typ": "asi",
+   "datum": "1690-05-11"
+  },
+  "umrti": {
+   "text": "15. 5. 1690 Dymokury, 4 dny",
+   "rok": 1690,
+   "typ": "přesně",
+   "datum": "1690-05-15",
+   "misto": "Dymokury"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1808"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dymokury"
+  ],
+  "prijmeni": "Mrákotová",
+  "rokRazeni": 1690,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "mr4jan",
+  "jmeno": "Jan Mrákota",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi červen 1696 (věk při úmrtí)",
+   "rok": 1696,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "19. 3. 1697 Dymokury, 39 týdnů",
+   "rok": 1697,
+   "typ": "přesně",
+   "datum": "1697-03-19",
+   "misto": "Dymokury"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1808"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dymokury"
+  ],
+  "prijmeni": "Mrákota",
+  "rokRazeni": 1696,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a7092_1",
+  "jmeno": "Magdalena Titová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 12,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "17. 1. 1718 Dymokury",
+   "rok": 1718,
+   "typ": "přesně",
+   "datum": "1718-01-17",
+   "misto": "Dymokury"
+  },
+  "popis": "dcera nebožtíka Matěje Tita z Dymokur; druhá žena",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1809"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Dymokury"
+  ],
+  "prijmeni": "Titová",
+  "rokRazeni": 1652,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "re4kat",
+  "jmeno": "Kateřina Řeháčková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "po 25. 1. 1711",
+   "rok": 1711,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1809"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Řeháčková",
+  "rokRazeni": 1688,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "re4kat_1",
+  "jmeno": "Vilém Vojtíšek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "po 25. 1. 1711",
+   "rok": 1711,
+   "typ": "po"
+  },
+  "popis": "syn nebožtíka Jana Vojtíška ze Starého Bydžova",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1809"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Vojtíšek",
+  "rokRazeni": 1688,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"

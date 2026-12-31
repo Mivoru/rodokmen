@@ -8755,5 +8755,72 @@
   "svatba": null,
   "stav": "D",
   "nalezy": []
+ },
+ {
+  "id": "a6728-x",
+  "otec": "a6728",
+  "matka": null,
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [
+   "N1803"
+  ]
+ },
+ {
+  "id": "mr4mat-mr4mat_1",
+  "otec": "mr4mat",
+  "matka": "mr4mat_1",
+  "svatba": {
+   "text": "25. 11. 1696 Dymokury",
+   "rok": 1696,
+   "typ": "přesně",
+   "datum": "1696-11-25",
+   "misto": "Dymokury"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1808"
+  ]
+ },
+ {
+  "id": "a7088-x",
+  "otec": "a7088",
+  "matka": null,
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [
+   "N1808"
+  ]
+ },
+ {
+  "id": "a7092-a7092_1",
+  "otec": "a7092",
+  "matka": "a7092_1",
+  "svatba": {
+   "text": "20. 5. 1696 Dymokury",
+   "rok": 1696,
+   "typ": "přesně",
+   "datum": "1696-05-20",
+   "misto": "Dymokury"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1809"
+  ]
+ },
+ {
+  "id": "re4kat_1-re4kat",
+  "otec": "re4kat_1",
+  "matka": "re4kat",
+  "svatba": {
+   "text": "25. 1. 1711",
+   "rok": 1711,
+   "typ": "přesně",
+   "datum": "1711-01-25"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1809"
+  ]
  }
 ]
