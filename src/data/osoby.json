@@ -80606,7 +80606,7 @@
   ],
   "mista": [],
   "prijmeni": "Taschner",
-  "rokRazeni": 1733,
+  "rokRazeni": 1737,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -80620,21 +80620,26 @@
   "generace": 9,
   "linie": "ksir",
   "vetev": 31,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš 25. 1. 1737 Perstein (farnost Dubá)",
+   "rok": 1737,
+   "typ": "asi",
+   "datum": "1737-01-25"
+  },
   "umrti": null,
   "popis": "z Dubé (Dauba), po svatbě Medonosy",
   "stav": "D",
-  "prameny": "křest syna 1764 a vnučky 1800, Chcebuz (FamilySearch); svatba Chcebuz 1747–1784 snímek 318",
+  "prameny": "křest syna 1764 a vnučky 1800, Chcebuz (FamilySearch); svatba Chcebuz 1747–1784 snímek 318; křest Dubá L34-3, snímek 84 (FamilySearch)",
   "nalezy": [
    "N1682",
    "N1684",
-   "N1687"
+   "N1687",
+   "N1797"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Kreybichová",
-  "rokRazeni": 1733,
-  "rokOdhad": true,
+  "rokRazeni": 1737,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -83998,5 +84003,199 @@
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a2042",
+  "jmeno": "Christian Kreibich (Kreibig)",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 2042,
+  "generace": 10,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "sládek v Persteinu, farnost Dubá; syn Christopha Kreibiga, sládka v Hausce",
+  "stav": "P",
+  "prameny": "křest dcery 1737, Dubá L34-3 (FamilySearch); svatba 1728, Dubá L34-10, snímek 12; křty dětí 1729–1743, L34-3",
+  "nalezy": [
+   "N1797",
+   "N1798",
+   "N1799"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kreibich",
+  "rokRazeni": 1702,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a2043",
+  "jmeno": "Anna Elisabetha Kreibichová, roz. Ungermann",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 2043,
+  "generace": 10,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Perstein, farnost Dubá; roz. Ungermann, dcera Johanna Ungermanna st. z Dubé",
+  "stav": "P",
+  "prameny": "křest dcery 1737, Dubá L34-3 (FamilySearch); svatba 1728, Dubá L34-10, snímek 12; křty dětí 1729–1743, L34-3",
+  "nalezy": [
+   "N1797",
+   "N1798",
+   "N1799"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kreibichová",
+  "rokRazeni": 1702,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krbfra29",
+  "jmeno": "Joannes Franciscus Carolus Kreibich",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "pokřtěn 3. 10. 1729 Unter Neu-Perstein",
+   "rok": 1729,
+   "typ": "přesně",
+   "datum": "1729-10-03"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1799"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kreibich",
+  "rokRazeni": 1729,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "krbann31",
+  "jmeno": "Maria Anna Francisca Joanna Kreibichová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "pokřtěna 27. 3. 1731 Unter Perstein",
+   "rok": 1731,
+   "typ": "přesně",
+   "datum": "1731-03-27"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1799"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kreibichová",
+  "rokRazeni": 1731,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "krbwen32",
+  "jmeno": "Joannes Wenceslaus Kreibich",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "16. 7. 1732 Perstein",
+   "rok": 1732,
+   "typ": "přesně",
+   "datum": "1732-07-16"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1799"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kreibich",
+  "rokRazeni": 1732,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "krbann40",
+  "jmeno": "Anna Francisca Kreibichová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "3. 3. 1740 Perstein",
+   "rok": 1740,
+   "typ": "přesně",
+   "datum": "1740-03-03"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1799"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kreibichová",
+  "rokRazeni": 1740,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "krbwen43",
+  "jmeno": "Wenceslaus Ambrosius Felix Kreibich",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "14. 1. 1743 Perstein",
+   "rok": 1743,
+   "typ": "přesně",
+   "datum": "1743-01-14"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1799"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kreibich",
+  "rokRazeni": 1743,
+  "pres": [],
+  "jistota": "dolozeno"
  }
 ]

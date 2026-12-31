@@ -8724,5 +8724,20 @@
   "svatba": null,
   "stav": "D",
   "nalezy": []
+ },
+ {
+  "id": "a2042-a2043",
+  "otec": "a2042",
+  "matka": "a2043",
+  "svatba": {
+   "text": "27. 4. 1728 Dubá",
+   "rok": 1728,
+   "typ": "přesně",
+   "datum": "1728-04-27"
+  },
+  "stav": "D",
+  "nalezy": [
+   "1798"
+  ]
  }
 ]
