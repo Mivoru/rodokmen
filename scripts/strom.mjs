@@ -26,15 +26,27 @@ function kresli(rozbalene) {
     s.push(`<g transform="translate(${X} ${u.y})"><rect y="${-VYSKA / 2}" width="${KARTA}" height="${VYSKA}" rx="${z ? VYSKA / 2 : 5}" fill="${u.kopie ? '#fff' : mix(b, u.predek ? .2 : .07)}" stroke="${b}" stroke-width="${u.predek ? 2 : 1.5}"${o.jistota === 'dolozeno' ? '' : ' stroke-dasharray="7 4"'}/><rect x="5" y="-15" width="27" height="30" rx="${z ? 13.5 : 4}" fill="${u.predek ? b : 'none'}" stroke="${b}" stroke-width="1.5"/><text x="18.500" y="5.500" class="c"${u.predek ? ' style="fill:#fff"' : ''}>${o.generace}</text><text x="39" y="-3" class="j"${jm.length > 22 ? ` textLength="152" lengthAdjust="spacingAndGlyphs"` : ''}>${esc(jm)}</text><text x="39" y="13" class="r">${esc(leta(o))}</text></g>`);
   }
   const ch = L.uzly.filter((u, i) => L.uzly.some((q, j) => j > i && q.g === u.g && Math.abs(q.y - u.y) < VYSKA)); if (ch.length) throw new Error('Překryté karty: ' + ch.map(u => u.id));
-  return { w, h, n: new Set(L.uzly.map(u => u.id)).size, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x0} ${y0} ${w} ${h}" width="${w}" height="${h}"><title>Rodokmen</title><style>${styl}</style><rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="#f4f1e6"/>${s.join('')}</svg>` };
+  return { w, h, n: new Set(L.uzly.map(u => u.id)).size, ids: new Set(L.uzly.map(u => u.id)), svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x0} ${y0} ${w} ${h}" width="${w}" height="${h}"><title>Rodokmen</title><style>${styl}</style><rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="#f4f1e6"/>${s.join('')}</svg>` };
 }
 fs.mkdirSync('public/strom', { recursive: true });
 const predci = osoby.filter(o => o.predek).map(o => o.cislo), verze = [['predci', kresli(new Set())], ['vsichni', kresli(new Set(predci))]];
-await vite.close(); if (verze[1][1].n !== osoby.length) throw new Error(`Ve stromu je ${verze[1][1].n} osob z ${osoby.length}`);
+await vite.close(); 
+// Rodiče a sourozenci přiženěných partnerů ve stromu místo nemají, mají jen vlastní stránku. Chybějící předek je ale chyba.
+const vStromu = verze[1][1].ids, chybi = osoby.filter(o => !vStromu.has(o.id));
+if (chybi.some(o => o.predek) || chybi.length > osoby.length / 20) throw new Error(`Ve stromu je ${vStromu.size} osob z ${osoby.length}`);
+if (chybi.length) console.log(`mimo strom ${chybi.length} osob z rodin přiženěných partnerů: ${chybi.map(o => o.jmeno).join(', ')}`);
 const br = await chromium.launch({ channel: 'chrome' });
 await Promise.all(verze.map(async ([n, v]) => {
   fs.writeFileSync(`public/strom/rodokmen-${n}.svg`, v.svg); const p = await br.newPage({ viewport: { width: Math.ceil(v.w), height: 1000 } });
   await p.setContent(`<!doctype html><style>@page{size:${v.w}px ${v.h}px;margin:0}body{margin:0}svg{display:block}</style>${v.svg}`); await p.evaluate(() => document.fonts.ready);
-  await p.pdf({ path: `public/strom/rodokmen-${n}.pdf`, width: v.w + 'px', height: Math.ceil(v.h) + 1 + 'px', printBackground: true }); await p.screenshot({ path: `public/strom/rodokmen-${n}.png`, fullPage: true }); console.log(n, v.n, 'osob', Math.round(v.w), '×', Math.round(v.h));
+  const k = Math.min(1, 19000 / v.h); // stránka PDF smí mít nejvýš 14 400 bodů (19 200 px), vyšší strom se zmenší, text zůstane vektorový
+  await p.pdf({ path: `public/strom/rodokmen-${n}.pdf`, width: Math.ceil(v.w * k) + 'px', height: Math.ceil(v.h * k) + 1 + 'px', scale: k, printBackground: true });
+  // Snímek stránky se nad 16 384 px opakuje, proto obrázek kreslí plátno.
+  const png = await p.evaluate(async ({ svg, w, h }) => {
+    const i = new Image(); i.src = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' })); await i.decode();
+    const c = document.createElement('canvas'); c.width = Math.ceil(w); c.height = Math.ceil(h); c.getContext('2d').drawImage(i, 0, 0);
+    const f = new FileReader(); f.readAsDataURL(await new Promise(r => c.toBlob(r, 'image/png'))); await new Promise(r => { f.onload = r; }); return f.result.split(',')[1];
+  }, { svg: v.svg, w: v.w, h: v.h });
+  fs.writeFileSync(`public/strom/rodokmen-${n}.png`, Buffer.from(png, 'base64')); console.log(n, v.n, 'osob', Math.round(v.w), '×', Math.round(v.h));
 }));
 await br.close();

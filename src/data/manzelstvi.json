@@ -7250,7 +7250,7 @@
    "typ": "přesně",
    "datum": "1789-09-27"
   },
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7272,7 +7272,7 @@
    "datum": "1765-06-12",
    "misto": "Mešno"
   },
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7310,7 +7310,7 @@
   "otec": "a476",
   "matka": "a477",
   "svatba": null,
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7348,7 +7348,7 @@
   "otec": "a932",
   "matka": "a933",
   "svatba": null,
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7356,7 +7356,7 @@
   "otec": "a934",
   "matka": "a935",
   "svatba": null,
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7389,7 +7389,7 @@
   "otec": "a956",
   "matka": "a957",
   "svatba": null,
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {

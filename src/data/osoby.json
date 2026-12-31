@@ -65637,13 +65637,14 @@
   },
   "umrti": null,
   "popis": "domkář, Kakejcov 1",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1220",
   "nalezy": [
    "N1514",
    "N1656",
    "N1661",
-   "N1663"
+   "N1663",
+   "N1679"
   ],
   "povolani": [
    "domkář"
@@ -65654,7 +65655,7 @@
   "prijmeni": "Dvořák",
   "rokRazeni": 1763,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a239",
@@ -65674,13 +65675,14 @@
   },
   "umrti": null,
   "popis": "",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1260",
   "nalezy": [
    "N1515",
    "N1656",
    "N1661",
-   "N1664"
+   "N1664",
+   "N1679"
   ],
   "povolani": [],
   "mista": [
@@ -65689,7 +65691,7 @@
   "prijmeni": "Kasalová",
   "rokRazeni": 1763,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a464",
@@ -65775,7 +65777,8 @@
   "nalezy": [
    "N1518",
    "N1659",
-   "N1673"
+   "N1673",
+   "N1678"
   ],
   "povolani": [
    "šenkýř"
@@ -65806,11 +65809,12 @@
   },
   "umrti": null,
   "popis": "",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 1540",
   "nalezy": [
    "N1519",
-   "N1674"
+   "N1674",
+   "N1678"
   ],
   "povolani": [],
   "mista": [
@@ -65820,7 +65824,7 @@
   "prijmeni": "Soukupová",
   "rokRazeni": 1743,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a468",
@@ -65995,7 +65999,7 @@
    "typ": "před"
   },
   "popis": "krejčí, šenkýř a rychtář, Kakejcov",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1220",
   "nalezy": [
    "N1525",
@@ -66013,10 +66017,8 @@
   "prijmeni": "Dvořák",
   "rokRazeni": 1728,
   "rokOdhad": true,
-  "pres": [
-   "a238"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a477",
@@ -66036,7 +66038,7 @@
   },
   "umrti": null,
   "popis": "",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0200",
   "nalezy": [
    "N1526",
@@ -66050,10 +66052,8 @@
   ],
   "prijmeni": "Poustková",
   "rokRazeni": 1728,
-  "pres": [
-   "a238"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a478",
@@ -66073,13 +66073,14 @@
   },
   "umrti": null,
   "popis": "sedlák, Kakejcov",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0190",
   "nalezy": [
    "N1527",
    "N1664",
    "N1669",
-   "N1670"
+   "N1670",
+   "N1679"
   ],
   "povolani": [
    "sedlák"
@@ -66089,10 +66090,8 @@
   ],
   "prijmeni": "Kasal",
   "rokRazeni": 1728,
-  "pres": [
-   "a239"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a479",
@@ -66106,7 +66105,7 @@
   "narozeni": null,
   "umrti": null,
   "popis": "z Mirošova",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mirosov 05 (ID 30065821), snímek 0520",
   "nalezy": [
    "N1528",
@@ -66120,10 +66119,8 @@
   "prijmeni": "Honzelínová",
   "rokRazeni": 1728,
   "rokOdhad": true,
-  "pres": [
-   "a239"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a928",
@@ -66142,7 +66139,8 @@
   "nalezy": [
    "N1529",
    "N1675",
-   "N1676"
+   "N1676",
+   "N1680"
   ],
   "povolani": [
    "sedlák"
@@ -66184,7 +66182,7 @@
  },
  {
   "id": "a930",
-  "jmeno": "Jakub Lauřin (?)",
+  "jmeno": "Jakub Lauržim",
   "pohlavi": "M",
   "predek": true,
   "cislo": 930,
@@ -66193,12 +66191,12 @@
   "vetev": 29,
   "narozeni": null,
   "umrti": {
-   "text": "před lednem 1769",
+   "text": "před 12. 1. 1769",
    "rok": 1769,
    "typ": "před"
   },
   "popis": "šafář, Šťáhlavy",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1680",
   "nalezy": [
    "N1531"
@@ -66209,11 +66207,11 @@
   "mista": [
    "Šťáhlavy"
   ],
-  "prijmeni": "Lauřin",
+  "prijmeni": "Lauržim",
   "rokRazeni": 1709,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a932",
@@ -66231,11 +66229,12 @@
    "typ": "přesně"
   },
   "popis": "šenkýř, Mešno",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0210",
   "nalezy": [
    "N1532",
-   "N1673"
+   "N1673",
+   "N1678"
   ],
   "povolani": [
    "šenkýř"
@@ -66247,7 +66246,7 @@
   "rokRazeni": 1700,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a933",
@@ -66261,7 +66260,7 @@
   "narozeni": null,
   "umrti": null,
   "popis": "jeho žena; od roku 1734 vdova",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0210",
   "nalezy": [
    "N1533",
@@ -66273,7 +66272,7 @@
   "rokRazeni": 1700,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a934",
@@ -66291,11 +66290,12 @@
    "typ": "před"
   },
   "popis": "šenkýř, Příkosice",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 1540",
   "nalezy": [
    "N1534",
-   "N1674"
+   "N1674",
+   "N1678"
   ],
   "povolani": [
    "šenkýř"
@@ -66306,10 +66306,8 @@
   "prijmeni": "Soukup",
   "rokRazeni": 1712,
   "rokOdhad": true,
-  "pres": [
-   "a467"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a935",
@@ -66323,7 +66321,7 @@
   "narozeni": null,
   "umrti": null,
   "popis": "jeho žena, psaná také Marie Magdalena",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 1540",
   "nalezy": [
    "N1535",
@@ -66334,10 +66332,8 @@
   "prijmeni": "Soukupová",
   "rokRazeni": 1712,
   "rokOdhad": true,
-  "pres": [
-   "a467"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a948",
@@ -66446,7 +66442,7 @@
    "typ": "před"
   },
   "popis": "sedlák, Mešno",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1660",
   "nalezy": [
    "N1539",
@@ -66462,11 +66458,8 @@
   "prijmeni": "Poustka",
   "rokRazeni": 1700,
   "rokOdhad": true,
-  "pres": [
-   "a477",
-   "a238"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a955",
@@ -66491,11 +66484,8 @@
   "prijmeni": "Poustková",
   "rokRazeni": 1700,
   "rokOdhad": true,
-  "pres": [
-   "a477",
-   "a238"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a956",
@@ -66513,7 +66503,7 @@
    "typ": "před"
   },
   "popis": "sedlák, Kakejcov",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mirosov 05 (ID 30065821), snímek 0520",
   "nalezy": [
    "N1541",
@@ -66529,11 +66519,8 @@
   "prijmeni": "Kasal",
   "rokRazeni": 1700,
   "rokOdhad": true,
-  "pres": [
-   "a478",
-   "a239"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a957",
@@ -66547,7 +66534,7 @@
   "narozeni": null,
   "umrti": null,
   "popis": "jeho žena",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0190",
   "nalezy": [
    "N1542",
@@ -66558,11 +66545,8 @@
   "prijmeni": "Kasalová",
   "rokRazeni": 1700,
   "rokOdhad": true,
-  "pres": [
-   "a478",
-   "a239"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a958",
@@ -66580,7 +66564,7 @@
    "typ": "před"
   },
   "popis": "rychtář, Mirošov",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mirosov 05 (ID 30065821), snímek 0520",
   "nalezy": [
    "N1543",
@@ -66595,11 +66579,8 @@
   "prijmeni": "Honzelín",
   "rokRazeni": 1700,
   "rokOdhad": true,
-  "pres": [
-   "a479",
-   "a239"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "pd196",
@@ -69806,7 +69787,8 @@
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N1574"
+   "N1574",
+   "N1680"
   ],
   "povolani": [],
   "mista": [],
@@ -75652,7 +75634,9 @@
   "popis": "Kornatice",
   "stav": "P",
   "prameny": "",
-  "nalezy": [],
+  "nalezy": [
+   "N1680"
+  ],
   "prizeny": true,
   "povolani": [],
   "mista": [
