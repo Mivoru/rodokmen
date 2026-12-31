@@ -7270,11 +7270,6 @@
   "stav": "P"
  },
  {
-  "rodina": "a966-x",
-  "dite": "a483",
-  "stav": "D"
- },
- {
   "rodina": "ne1dorm2-ne1dor",
   "dite": "ne1dorb1",
   "stav": "P"
@@ -9783,5 +9778,20 @@
   "rodina": "pd496_1-pd496",
   "dite": "pd498",
   "stav": "P"
+ },
+ {
+  "rodina": "a1020-a1021",
+  "dite": "a510",
+  "stav": "D"
+ },
+ {
+  "rodina": "a1022-a1023",
+  "dite": "a511",
+  "stav": "P"
+ },
+ {
+  "rodina": "a966-a967",
+  "dite": "a483",
+  "stav": "D"
  }
 ]

@@ -5529,9 +5529,17 @@
   "id": "a510-a511",
   "otec": "a510",
   "matka": "a511",
-  "svatba": null,
+  "svatba": {
+   "text": "18. 1. 1791 Fröhlichsdorf 4",
+   "rok": 1791,
+   "typ": "přesně",
+   "datum": "1791-01-18",
+   "misto": "Fröhlichsdorf 4"
+  },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1683"
+  ]
  },
  {
   "id": "er0vac-er0vac_2",
@@ -8250,5 +8258,44 @@
   "svatba": null,
   "stav": "P",
   "nalezy": []
+ },
+ {
+  "id": "a1020-a1021",
+  "otec": "a1020",
+  "matka": "a1021",
+  "svatba": {
+   "text": "7. 10. 1759 Medonosy",
+   "rok": 1759,
+   "typ": "přesně",
+   "datum": "1759-10-07"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1687"
+  ]
+ },
+ {
+  "id": "a1022-a1023",
+  "otec": "a1022",
+  "matka": "a1023",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "a966-a967",
+  "otec": "a966",
+  "matka": "a967",
+  "svatba": {
+   "text": "20. 11. 1759 Radouň",
+   "rok": 1759,
+   "typ": "přesně",
+   "datum": "1759-11-20",
+   "misto": "Radouň"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1688"
+  ]
  }
 ]

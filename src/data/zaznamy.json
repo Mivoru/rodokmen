@@ -8538,5 +8538,54 @@
   "text": "Mešno: František, syn † Matěje Šilhánka, chalupníka z Kornatic × Marie Anna, dcera Martina Smolíka, sedláka z Mešna, oba poddaní šťáhlavští. Družba Jakub, syn † Michala Soukupa, šenkýře z Příkosic, družička Marie Anna, dcera Václava Poustky, rychtáře mešenského.",
   "zdroj": "Porta, Spálené Poříčí 11 (30068439), snímek 0820 (s. 156)",
   "predek": 928
+ },
+ "N1682": {
+  "nadpis": "Katharina Taschnerová (255): narození 8. 11. 1800",
+  "stav": "D",
+  "text": "Fröhlichsdorf 4, * 8. 11. 1800, křest 9. 11. Otec Joseph Tatschner, domkář, syn Josepha Tatschnera, domkáře, a Johanny, z Medonos, panství Chcebuz. Matka Anna Dorothea, dcera Joh. Georga Weiseho (?), domkáře, a Anny Marie, z Rochy, panství Libešice. Sedí otec, dům i věk 59 let při úmrtí 1859.",
+  "zdroj": "FamilySearch, sbírka 1804263, Chcebuz 60-6 (křty 1800–1817), snímek 48, Fröhlichsdorf fol. 1",
+  "predek": 255
+ },
+ "N1683": {
+  "nadpis": "Joseph Taschner × Dorothea, vdova: svatba 18. 1. 1791",
+  "stav": "D",
+  "text": "Fröhlichsdorf 4: Joseph Tatschner z Medonos 17, 26 let, svobodný, × Dorothea, vdova z Fröhlichsdorfu, 26 let; příjmení čtené nejistě „Pros…in“, zřejmě po prvním muži. Svědci Joseph Killich (?), soused z Rachy, a Wenzel Richter, domkář z Brocna.",
+  "zdroj": "FamilySearch, sbírka 1804263, Chcebuz 60-12 (svatby 1784–1817), snímek 27, Fröhlichsdorf s. 2",
+  "predek": 510
+ },
+ "N1684": {
+  "nadpis": "Joseph Taschner (510): křest 15. 4. 1764",
+  "stav": "D",
+  "text": "Medonosy: Joseph, rodiče Joseph Tatschner a Johanna. Sedí obec, oba rodiče (křest dcery 1800) i věk 26 let při svatbě v lednu 1791. Úmrtí dítěte téhož jména v dalších letech nebylo hledáno.",
+  "zdroj": "FamilySearch, sbírka 1804263, Chcebuz 1747–1784, snímek 112, s. 219",
+  "predek": 510
+ },
+ "N1685": {
+  "nadpis": "Anna Maria Sanderová (483): křest 16. 4. 1761, matka Dorothea",
+  "stav": "D",
+  "text": "Radouň: Anna Maria, rodiče Joseph Sander a Dorothea. NOVÁ PŘEDKYNĚ Dorothea (967). Sedí obec, otec i věk 81 let při úmrtí 29. 3. 1842. Úmrtí dítěte téhož jména v dalších letech nebylo hledáno.",
+  "zdroj": "FamilySearch, sbírka 1804263, Chcebuz 1747–1784, snímek 91, s. 176",
+  "predek": 483
+ },
+ "N1686": {
+  "nadpis": "Anna Dorothea (511): rozpor v příjmení, obec Rocha",
+  "stav": "P",
+  "text": "Křest vnučky 1842 ji uvádí jako rozenou Holzerovou z Rochy 10, panství Libešice (dříve čteno „Autha“). Křest dcery 1800 ji uvádí jako dceru Joh. Georga Weiseho (?), domkáře, a Anny Marie, také z Rochy. Obec souhlasí, příjmení ne. Při svatbě 1791 byla vdova. Rozhodne její křest asi 1764–1765 nebo první svatba.",
+  "zdroj": "ebad. 7620/102; FamilySearch, sbírka 1804263, Chcebuz 60-6, snímek 48",
+  "predek": 511
+ },
+ "N1687": {
+  "nadpis": "Joseph Taschner st. × Johanna Kreybichová: svatba 7. 10. 1759",
+  "stav": "D",
+  "text": "Medonosy: Joseph Tatschner z Medonos × Johanna Kreybichin z Dauby (Dubá). Svědci Joseph Pinckert z Brocna, Joseph Schubert, Theresia Christ a Catharina Walter z Medonos. Sedí jména obou manželů a obec s křtem syna 1764. Rodiče zápis neuvádí.",
+  "zdroj": "FamilySearch, sbírka 1804263, Chcebuz 1747–1784, snímek 318, s. 628",
+  "predek": 1020
+ },
+ "N1688": {
+  "nadpis": "Joseph Sander × Anna Dorothea Kussebauchová: svatba 20. 11. 1759",
+  "stav": "D",
+  "text": "Radouň: Joseph Sander z Radouně × Anna Dorothea Kußebauchin z obce Czakowitz (nejspíš Čakovice u Štětí). Svědkyně Rosina Rößlin z Radouně je i kmotrou dcery Anny Marie 16. 4. 1761, což manžele potvrzuje. Rodiče zápis neuvádí.",
+  "zdroj": "FamilySearch, sbírka 1804263, Chcebuz 1747–1784, snímek 318, s. 628",
+  "predek": 966
  }
 }

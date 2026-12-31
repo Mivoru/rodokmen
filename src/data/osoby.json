@@ -9242,9 +9242,11 @@
   "linie": "ksir",
   "vetev": 31,
   "narozeni": {
-   "text": "asi 1800 (věk při úmrtí)",
+   "text": "8. 11. 1800 Fröhlichsdorf 4",
    "rok": 1800,
-   "typ": "asi"
+   "typ": "přesně",
+   "datum": "1800-11-08",
+   "misto": "Fröhlichsdorf 4"
   },
   "umrti": {
    "text": "24. 1. 1859 Ješovice 10, 59 let",
@@ -9255,16 +9257,17 @@
   },
   "popis": "z Fröhlichsdorfu 4 u Štětí; dříve chybně Euchlerová",
   "stav": "D",
-  "prameny": "",
+  "prameny": "křest Chcebuz 60-6 snímek 48 (FamilySearch)",
   "nalezy": [
    "N1171",
    "N1172",
-   "N1421"
+   "N1421",
+   "N1682"
   ],
   "povolani": [],
   "mista": [
-   "Ješovice",
-   "Fröhlichsdorf"
+   "Fröhlichsdorf",
+   "Ješovice"
   ],
   "prijmeni": "Taschnerová",
   "rokRazeni": 1800,
@@ -9388,9 +9391,11 @@
   "linie": "ksir",
   "vetev": 30,
   "narozeni": {
-   "text": "asi 1761 (věk při úmrtí)",
+   "text": "křest 16. 4. 1761 Radouň",
    "rok": 1761,
-   "typ": "asi"
+   "typ": "přesně",
+   "datum": "1761-04-16",
+   "misto": "Radouň"
   },
   "umrti": {
    "text": "29. 3. 1842 Želízy 15, 81 let",
@@ -9401,14 +9406,15 @@
   },
   "popis": "z Radouně",
   "stav": "D",
-  "prameny": "",
+  "prameny": "křest Chcebuz 1747–1784 snímek 91 (FamilySearch)",
   "nalezy": [
-   "N1392"
+   "N1392",
+   "N1685"
   ],
   "povolani": [],
   "mista": [
-   "Želízy",
-   "Radouň"
+   "Radouň",
+   "Želízy"
   ],
   "prijmeni": "Sanderová",
   "rokRazeni": 1761,
@@ -46154,13 +46160,21 @@
   "generace": 8,
   "linie": "ksir",
   "vetev": 31,
-  "narozeni": null,
+  "narozeni": {
+   "text": "křest 15. 4. 1764 Medonosy",
+   "rok": 1764,
+   "typ": "přesně",
+   "datum": "1764-04-15"
+  },
   "umrti": null,
-  "popis": "domkář, Fröhlichsdorf 4",
+  "popis": "domkář, Fröhlichsdorf 4; původem z Medonos 17",
   "stav": "D",
-  "prameny": "",
+  "prameny": "křest Chcebuz 1747–1784 snímek 112; svatba 60-12 snímek 27 (FamilySearch)",
   "nalezy": [
-   "N1172"
+   "N1172",
+   "N1682",
+   "N1683",
+   "N1684"
   ],
   "povolani": [
    "domkář"
@@ -46169,8 +46183,7 @@
    "Fröhlichsdorf"
   ],
   "prijmeni": "Taschner",
-  "rokRazeni": 1772,
-  "rokOdhad": true,
+  "rokRazeni": 1764,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -46183,19 +46196,27 @@
   "generace": 8,
   "linie": "ksir",
   "vetev": 31,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1765 (26 let při svatbě 1791)",
+   "rok": 1765,
+   "typ": "asi"
+  },
   "umrti": null,
-  "popis": "z Authy (?) 10, panství Libešice",
+  "popis": "z Rochy 10, panství Libešice; r. 1791 vdova; podle křtu dcery 1800 rozená Weiseová (?)",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1172"
+   "N1172",
+   "N1682",
+   "N1683",
+   "N1686"
   ],
   "povolani": [],
-  "mista": [],
+  "mista": [
+   "Fröhlichsdorf"
+  ],
   "prijmeni": "Holzerová",
-  "rokRazeni": 1772,
-  "rokOdhad": true,
+  "rokRazeni": 1765,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -54187,9 +54208,11 @@
   "umrti": null,
   "popis": "domkář, Radouň 53",
   "stav": "D",
-  "prameny": "",
+  "prameny": "křest dcery 1761, Chcebuz snímek 91 (FamilySearch); svatba Chcebuz 1747–1784 snímek 318",
   "nalezy": [
-   "N1362"
+   "N1362",
+   "N1685",
+   "N1688"
   ],
   "povolani": [
    "domkář"
@@ -80252,5 +80275,142 @@
   "rokRazeni": 1859,
   "pres": [],
   "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a1020",
+  "jmeno": "Joseph Taschner st.",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 1020,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "domkář, Medonosy, nejspíš č. 17",
+  "stav": "D",
+  "prameny": "křest syna 1764 a vnučky 1800, Chcebuz (FamilySearch); svatba Chcebuz 1747–1784 snímek 318",
+  "nalezy": [
+   "N1682",
+   "N1684",
+   "N1687"
+  ],
+  "povolani": [
+   "domkář"
+  ],
+  "mista": [],
+  "prijmeni": "Taschner",
+  "rokRazeni": 1733,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1021",
+  "jmeno": "Johanna Kreybichová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 1021,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Dubé (Dauba), po svatbě Medonosy",
+  "stav": "D",
+  "prameny": "křest syna 1764 a vnučky 1800, Chcebuz (FamilySearch); svatba Chcebuz 1747–1784 snímek 318",
+  "nalezy": [
+   "N1682",
+   "N1684",
+   "N1687"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kreybichová",
+  "rokRazeni": 1733,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1022",
+  "jmeno": "Johann Georg Weise (?)",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 1022,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "domkář, Rocha, panství Libešice",
+  "stav": "P",
+  "prameny": "křest vnučky 1800, Chcebuz 60-6 snímek 48; r. 1842 je dcera psaná Holzerová",
+  "nalezy": [
+   "N1682",
+   "N1686"
+  ],
+  "povolani": [
+   "domkář"
+  ],
+  "mista": [],
+  "prijmeni": "Weise",
+  "rokRazeni": 1737,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a1023",
+  "jmeno": "Anna Maria",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 1023,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Rocha, panství Libešice; rodné příjmení neznámé",
+  "stav": "P",
+  "prameny": "křest vnučky 1800, Chcebuz 60-6 snímek 48",
+  "nalezy": [
+   "N1682"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Maria",
+  "rokRazeni": 1737,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a967",
+  "jmeno": "Anna Dorothea Kussebauchová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 967,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z obce Czakowitz, nejspíš Čakovice u Štětí; po svatbě Radouň",
+  "stav": "D",
+  "prameny": "křest dcery 1761, Chcebuz 1747–1784 snímek 91 (FamilySearch); svatba Chcebuz 1747–1784 snímek 318",
+  "nalezy": [
+   "N1685",
+   "N1688"
+  ],
+  "povolani": [],
+  "mista": [
+   "Radouň"
+  ],
+  "prijmeni": "Kussebauchová",
+  "rokRazeni": 1733,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
  }
 ]
