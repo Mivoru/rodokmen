@@ -155,8 +155,28 @@
   "stav": "D"
  },
  {
+  "rodina": "a104-a105",
+  "dite": "pr41",
+  "stav": "D"
+ },
+ {
   "rodina": "a106-a107",
   "dite": "a53",
+  "stav": "D"
+ },
+ {
+  "rodina": "a106-a107",
+  "dite": "m61",
+  "stav": "D"
+ },
+ {
+  "rodina": "a106-a107",
+  "dite": "m62",
+  "stav": "D"
+ },
+ {
+  "rodina": "a106-a107",
+  "dite": "m63",
   "stav": "D"
  },
  {
@@ -182,12 +202,12 @@
  {
   "rodina": "a210-a211",
   "dite": "prfr",
-  "stav": "P"
+  "stav": "D"
  },
  {
   "rodina": "a210-a211",
   "dite": "prjo",
-  "stav": "P"
+  "stav": "D"
  },
  {
   "rodina": "a210-a211",
@@ -216,7 +236,22 @@
  },
  {
   "rodina": "a212-a213",
+  "dite": "maann",
+  "stav": "D"
+ },
+ {
+  "rodina": "a212-a213",
   "dite": "majo1",
+  "stav": "D"
+ },
+ {
+  "rodina": "a212-a213",
+  "dite": "mamar",
+  "stav": "D"
+ },
+ {
+  "rodina": "a212-a213",
+  "dite": "mafr2",
   "stav": "D"
  },
  {
@@ -585,11 +620,6 @@
   "stav": "D"
  },
  {
-  "rodina": "a436-x",
-  "dite": "a218",
-  "stav": "D"
- },
- {
   "rodina": "a438-a439",
   "dite": "a219",
   "stav": "D"
@@ -835,6 +865,11 @@
   "stav": "P"
  },
  {
+  "rodina": "a842-a843",
+  "dite": "a842d1b",
+  "stav": "P"
+ },
+ {
   "rodina": "a844-a845",
   "dite": "k8mar",
   "stav": "P"
@@ -877,6 +912,11 @@
  {
   "rodina": "a846-a847",
   "dite": "st5k1",
+  "stav": "P"
+ },
+ {
+  "rodina": "a846-a847",
+  "dite": "a846d1b",
   "stav": "P"
  },
  {
@@ -1042,6 +1082,11 @@
  {
   "rodina": "a858-a859",
   "dite": "ci1vac",
+  "stav": "D"
+ },
+ {
+  "rodina": "a858-a859",
+  "dite": "ci1s",
   "stav": "D"
  },
  {
@@ -1490,6 +1535,11 @@
   "stav": "P"
  },
  {
+  "rodina": "a1692-a1693",
+  "dite": "a1692d1",
+  "stav": "P"
+ },
+ {
   "rodina": "a1706-a1707",
   "dite": "a853",
   "stav": "D"
@@ -1641,13 +1691,28 @@
  },
  {
   "rodina": "a1718-a1719",
+  "dite": "ne1vac",
+  "stav": "D"
+ },
+ {
+  "rodina": "a1718-a1719",
+  "dite": "ne1ja2",
+  "stav": "D"
+ },
+ {
+  "rodina": "a1718-a1719",
+  "dite": "ne1ann",
+  "stav": "D"
+ },
+ {
+  "rodina": "a1718-a1719",
   "dite": "a859",
   "stav": "D"
  },
  {
-  "rodina": "a1736-a1737",
-  "dite": "a868",
-  "stav": "P"
+  "rodina": "a1718-a1719",
+  "dite": "ne1dor",
+  "stav": "D"
  },
  {
   "rodina": "a1736-a1737",
@@ -1656,12 +1721,17 @@
  },
  {
   "rodina": "a1736-a1737",
-  "dite": "zd1ann",
+  "dite": "zd1vac",
   "stav": "P"
  },
  {
   "rodina": "a1736-a1737",
-  "dite": "zd1vac",
+  "dite": "a868",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1736-a1737",
+  "dite": "zd1ann",
   "stav": "P"
  },
  {
@@ -1701,8 +1771,18 @@
  },
  {
   "rodina": "a1740-a1741",
+  "dite": "er1ann",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1740-a1741",
   "dite": "a870",
   "stav": "D"
+ },
+ {
+  "rodina": "a1740-a1741",
+  "dite": "er1kat",
+  "stav": "P"
  },
  {
   "rodina": "a1740-a1741",
@@ -1717,6 +1797,11 @@
  {
   "rodina": "a1740-a1741",
   "dite": "er1dka",
+  "stav": "P"
+ },
+ {
+  "rodina": "a1742-a1743",
+  "dite": "rgdor",
   "stav": "P"
  },
  {
@@ -1892,6 +1977,11 @@
  {
   "rodina": "a3418-a3419",
   "dite": "m1jan",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3418-a3419",
+  "dite": "a3418d1",
   "stav": "P"
  },
  {
@@ -2122,6 +2212,11 @@
  {
   "rodina": "a3438-a3439",
   "dite": "a1719",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3480-a3481",
+  "dite": "er0alz",
   "stav": "P"
  },
  {
@@ -2751,13 +2846,38 @@
  },
  {
   "rodina": "pran_1-pran",
+  "dite": "bufr",
+  "stav": "D"
+ },
+ {
+  "rodina": "pran_1-pran",
+  "dite": "bujo",
+  "stav": "D"
+ },
+ {
+  "rodina": "pran_1-pran",
+  "dite": "bujan",
+  "stav": "D"
+ },
+ {
+  "rodina": "pran_1-pran",
   "dite": "buan",
+  "stav": "P"
+ },
+ {
+  "rodina": "buva-buva_1",
+  "dite": "bu1",
+  "stav": "P"
+ },
+ {
+  "rodina": "buva-buva_1",
+  "dite": "bu2",
   "stav": "P"
  },
  {
   "rodina": "x-p4an",
   "dite": "p5dor",
-  "stav": "P"
+  "stav": "D"
  },
  {
   "rodina": "x-p4an",
@@ -2790,6 +2910,16 @@
   "stav": "P"
  },
  {
+  "rodina": "p4jan-p4jan_1",
+  "dite": "pjmar",
+  "stav": "P"
+ },
+ {
+  "rodina": "p4jan-p4jan_1",
+  "dite": "pjfra",
+  "stav": "P"
+ },
+ {
   "rodina": "pjbar_1-pjbar",
   "dite": "kabar",
   "stav": "P"
@@ -2802,6 +2932,16 @@
  {
   "rodina": "pjbar_1-pjbar",
   "dite": "kamar",
+  "stav": "P"
+ },
+ {
+  "rodina": "pjbar_1-pjbar",
+  "dite": "kajoi",
+  "stav": "P"
+ },
+ {
+  "rodina": "pjbar_1-pjbar",
+  "dite": "kajkr",
   "stav": "P"
  },
  {
@@ -2836,7 +2976,32 @@
  },
  {
   "rodina": "pjan2_1-pjan2",
+  "dite": "dufrt",
+  "stav": "P"
+ },
+ {
+  "rodina": "pjan2_1-pjan2",
   "dite": "duann",
+  "stav": "P"
+ },
+ {
+  "rodina": "pjan2_1-pjan2",
+  "dite": "du6",
+  "stav": "P"
+ },
+ {
+  "rodina": "pjan2_1-pjan2",
+  "dite": "du7",
+  "stav": "P"
+ },
+ {
+  "rodina": "pjan2_1-pjan2",
+  "dite": "du8",
+  "stav": "P"
+ },
+ {
+  "rodina": "pjan2_1-pjan2",
+  "dite": "du9",
   "stav": "P"
  },
  {
@@ -2860,6 +3025,31 @@
   "stav": "P"
  },
  {
+  "rodina": "pjan2_1-pjan2",
+  "dite": "du4",
+  "stav": "P"
+ },
+ {
+  "rodina": "pjan2_1-pjan2",
+  "dite": "du5",
+  "stav": "P"
+ },
+ {
+  "rodina": "duann_1-duann",
+  "dite": "duc1",
+  "stav": "P"
+ },
+ {
+  "rodina": "duann_1-duann",
+  "dite": "duc2",
+  "stav": "P"
+ },
+ {
+  "rodina": "duann_1-duann",
+  "dite": "duc3",
+  "stav": "P"
+ },
+ {
   "rodina": "p4fr-p4fr_1",
   "dite": "pfjos",
   "stav": "P"
@@ -2871,12 +3061,32 @@
  },
  {
   "rodina": "a840-a840_1",
+  "dite": "a840d1b",
+  "stav": "P"
+ },
+ {
+  "rodina": "a840-a840_1",
+  "dite": "a840d2b",
+  "stav": "P"
+ },
+ {
+  "rodina": "a840-a840_1",
+  "dite": "a840d3",
+  "stav": "P"
+ },
+ {
+  "rodina": "a840-a840_1",
   "dite": "a840d1",
   "stav": "P"
  },
  {
   "rodina": "a840-a840_1",
   "dite": "a840d2",
+  "stav": "P"
+ },
+ {
+  "rodina": "sejan-sejan_1",
+  "dite": "sejan_1d1",
   "stav": "P"
  },
  {
@@ -3045,6 +3255,11 @@
   "stav": "P"
  },
  {
+  "rodina": "v8ann_1-v8ann",
+  "dite": "plann",
+  "stav": "D"
+ },
+ {
   "rodina": "v8dor_1-v8dor",
   "dite": "zean",
   "stav": "D"
@@ -3091,7 +3306,22 @@
  },
  {
   "rodina": "w1fra_1-w1fra",
+  "dite": "w1fan",
+  "stav": "D"
+ },
+ {
+  "rodina": "w1fra_1-w1fra",
   "dite": "w1fce",
+  "stav": "D"
+ },
+ {
+  "rodina": "w1ant_1-w1kat",
+  "dite": "w1k1",
+  "stav": "D"
+ },
+ {
+  "rodina": "w1ant_1-w1kat",
+  "dite": "w1k2",
   "stav": "D"
  },
  {
@@ -3376,7 +3606,17 @@
  },
  {
   "rodina": "rsann_1-rsann",
+  "dite": "flann",
+  "stav": "D"
+ },
+ {
+  "rodina": "rsann_1-rsann",
   "dite": "flmar",
+  "stav": "D"
+ },
+ {
+  "rodina": "rsann_1-rsann",
+  "dite": "flbar",
   "stav": "D"
  },
  {
@@ -3395,14 +3635,19 @@
   "stav": "D"
  },
  {
-  "rodina": "rsann_1-rsann",
-  "dite": "flbar",
-  "stav": "P"
- },
- {
   "rodina": "x-flfra",
   "dite": "fl2",
   "stav": "D"
+ },
+ {
+  "rodina": "x-flfra",
+  "dite": "fl3",
+  "stav": "D"
+ },
+ {
+  "rodina": "fljan-fljan_1",
+  "dite": "fj9",
+  "stav": "P"
  },
  {
   "rodina": "x-rsbar",
@@ -3422,6 +3667,11 @@
  {
   "rodina": "a868-a868_1",
   "dite": "zddor",
+  "stav": "D"
+ },
+ {
+  "rodina": "erjan-erjan_1",
+  "dite": "erj1",
   "stav": "D"
  },
  {
@@ -3621,7 +3871,17 @@
  },
  {
   "rodina": "krjos-krjos_1",
+  "dite": "krba2",
+  "stav": "P"
+ },
+ {
+  "rodina": "krjos-krjos_1",
   "dite": "krsk2",
+  "stav": "P"
+ },
+ {
+  "rodina": "krjos-krjos_1",
+  "dite": "krjo2",
   "stav": "P"
  },
  {
@@ -3637,6 +3897,16 @@
  {
   "rodina": "krjos-krjos_1",
   "dite": "krjn2",
+  "stav": "P"
+ },
+ {
+  "rodina": "krjos-krjos_1",
+  "dite": "krfr2",
+  "stav": "P"
+ },
+ {
+  "rodina": "krjos-krjos_1",
+  "dite": "krel2",
   "stav": "P"
  },
  {
@@ -3667,6 +3937,11 @@
  {
   "rodina": "a1742-a1742_2",
   "dite": "rgkat",
+  "stav": "D"
+ },
+ {
+  "rodina": "a864-a864_1",
+  "dite": "mi1jos",
   "stav": "D"
  },
  {
@@ -3782,7 +4057,7 @@
  {
   "rodina": "x-flbar",
   "dite": "fb1",
-  "stav": "P"
+  "stav": "D"
  },
  {
   "rodina": "x-flbar",
@@ -3812,31 +4087,6 @@
  {
   "rodina": "x-w1kat",
   "dite": "w1kka",
-  "stav": "D"
- },
- {
-  "rodina": "fljan-x",
-  "dite": "fj1",
-  "stav": "D"
- },
- {
-  "rodina": "fljan-x",
-  "dite": "fj2",
-  "stav": "D"
- },
- {
-  "rodina": "fljan-x",
-  "dite": "fj3",
-  "stav": "D"
- },
- {
-  "rodina": "fljan-x",
-  "dite": "fj4",
-  "stav": "D"
- },
- {
-  "rodina": "fljan-x",
-  "dite": "fj5",
   "stav": "D"
  },
  {
@@ -3915,6 +4165,16 @@
   "stav": "P"
  },
  {
+  "rodina": "k63_1-k63",
+  "dite": "k63d1",
+  "stav": "P"
+ },
+ {
+  "rodina": "k63_1-k63",
+  "dite": "k63d2",
+  "stav": "P"
+ },
+ {
   "rodina": "k66_1-k66",
   "dite": "herm1",
   "stav": "P"
@@ -3942,6 +4202,11 @@
  {
   "rodina": "k66_1-k66",
   "dite": "herm5",
+  "stav": "P"
+ },
+ {
+  "rodina": "k66_1-k66",
+  "dite": "k66d1b",
   "stav": "P"
  },
  {
@@ -4010,6 +4275,11 @@
   "stav": "P"
  },
  {
+  "rodina": "sl3kr-sl3kr_1",
+  "dite": "sl3kr_1d1",
+  "stav": "P"
+ },
+ {
   "rodina": "st62-st62_1",
   "dite": "st62_1d1",
   "stav": "P"
@@ -4055,6 +4325,11 @@
   "stav": "P"
  },
  {
+  "rodina": "s3t3_1-s3t3",
+  "dite": "s3t3d1b",
+  "stav": "P"
+ },
+ {
   "rodina": "s3t2_1-s3t2",
   "dite": "s3t2d1",
   "stav": "P"
@@ -4070,8 +4345,18 @@
   "stav": "P"
  },
  {
-  "rodina": "s3t2_1-s3t2",
-  "dite": "s3t2d1b",
+  "rodina": "s3t5-s3t5_1",
+  "dite": "s3t5_1d1bb",
+  "stav": "P"
+ },
+ {
+  "rodina": "s3t5-s3t5_1",
+  "dite": "s3t5_1d2b",
+  "stav": "P"
+ },
+ {
+  "rodina": "s3t5-s3t5_1",
+  "dite": "s3t5_1d3b",
   "stav": "P"
  },
  {
@@ -4102,6 +4387,21 @@
  {
   "rodina": "s3t5-s3t5_1",
   "dite": "s3t5_1d1b",
+  "stav": "P"
+ },
+ {
+  "rodina": "s3j4_1-s3j4",
+  "dite": "s3j4d1",
+  "stav": "P"
+ },
+ {
+  "rodina": "s3j4_1-s3j4",
+  "dite": "s3j4d2",
+  "stav": "P"
+ },
+ {
+  "rodina": "s3j1-s3j1_1",
+  "dite": "s4a0",
   "stav": "P"
  },
  {
@@ -4155,6 +4455,16 @@
   "stav": "P"
  },
  {
+  "rodina": "k3k7_1-k3k7",
+  "dite": "k3k7d1",
+  "stav": "P"
+ },
+ {
+  "rodina": "k3k7_1-k3k7",
+  "dite": "k3k7d2",
+  "stav": "P"
+ },
+ {
   "rodina": "s3t5-x",
   "dite": "s3t51",
   "stav": "P"
@@ -4177,6 +4487,31 @@
  {
   "rodina": "k3k2d6_1-k3k2d6",
   "dite": "k3k2d6d2b",
+  "stav": "P"
+ },
+ {
+  "rodina": "krvac7-krvac7_1",
+  "dite": "krva3",
+  "stav": "P"
+ },
+ {
+  "rodina": "krvac7-krvac7_1",
+  "dite": "krva6",
+  "stav": "P"
+ },
+ {
+  "rodina": "krvac7-krvac7_1",
+  "dite": "krva4",
+  "stav": "P"
+ },
+ {
+  "rodina": "krvac7-krvac7_1",
+  "dite": "krva5",
+  "stav": "P"
+ },
+ {
+  "rodina": "krvac7-krvac7_1",
+  "dite": "krva7",
   "stav": "P"
  },
  {
@@ -4530,6 +4865,11 @@
   "stav": "P"
  },
  {
+  "rodina": "lm2-lm2_1",
+  "dite": "lm2_1d1",
+  "stav": "P"
+ },
+ {
   "rodina": "lm4_1-lm4",
   "dite": "lm4d1",
   "stav": "P"
@@ -4785,6 +5125,11 @@
   "stav": "P"
  },
  {
+  "rodina": "ho1jir-ho1jir_1",
+  "dite": "ho1jir_1d1",
+  "stav": "P"
+ },
+ {
   "rodina": "lmk4-lmk4_1",
   "dite": "lmk4_1d1",
   "stav": "P"
@@ -4792,6 +5137,11 @@
  {
   "rodina": "lmk4-lmk4_1",
   "dite": "lmk4_1d2",
+  "stav": "P"
+ },
+ {
+  "rodina": "lmk4-lmk4_1",
+  "dite": "lmk4_1d1bb",
   "stav": "P"
  },
  {
@@ -4822,6 +5172,26 @@
  {
   "rodina": "lmk7_1-lmk7",
   "dite": "lmk7d3",
+  "stav": "P"
+ },
+ {
+  "rodina": "m2s4-m2s4_1",
+  "dite": "m2s4_1d1bb",
+  "stav": "P"
+ },
+ {
+  "rodina": "m2s4-m2s4_1",
+  "dite": "m2s4_1d2b",
+  "stav": "P"
+ },
+ {
+  "rodina": "m2s4-m2s4_1",
+  "dite": "m2s4_1d3b",
+  "stav": "P"
+ },
+ {
+  "rodina": "m2s4-m2s4_1",
+  "dite": "m2s4_1d4b",
   "stav": "P"
  },
  {
@@ -5136,12 +5506,22 @@
  },
  {
   "rodina": "sl5hed1-sl5hed1_1",
+  "dite": "sl5hed1_1d1b",
+  "stav": "P"
+ },
+ {
+  "rodina": "sl5hed1-sl5hed1_1",
   "dite": "sl5hed1_1d1",
   "stav": "P"
  },
  {
   "rodina": "sl5hed1-sl5hed1_1",
   "dite": "sl5hed1_1d2",
+  "stav": "P"
+ },
+ {
+  "rodina": "sl5hed1-sl5hed1_1",
+  "dite": "sl5hed1_1d2b",
   "stav": "P"
  },
  {
@@ -5200,6 +5580,11 @@
   "stav": "P"
  },
  {
+  "rodina": "v8jos_1_o-v8jos_1_m",
+  "dite": "v8jfr",
+  "stav": "D"
+ },
+ {
   "rodina": "pjbar_1_o-pjbar_1_m",
   "dite": "pjbar_1",
   "stav": "P"
@@ -5208,6 +5593,11 @@
   "rodina": "pran_1_o-pran_1_m",
   "dite": "pran_1",
   "stav": "P"
+ },
+ {
+  "rodina": "pran_1_o-pran_1_m",
+  "dite": "c6fra_1",
+  "stav": "D"
  },
  {
   "rodina": "kojan_1_o-x",
@@ -5222,6 +5612,11 @@
  {
   "rodina": "a3480-x",
   "dite": "er0mag",
+  "stav": "P"
+ },
+ {
+  "rodina": "a3480-x",
+  "dite": "er0kat",
   "stav": "P"
  },
  {
@@ -5258,5 +5653,365 @@
   "rodina": "a510-a511",
   "dite": "a255",
   "stav": "D"
+ },
+ {
+  "rodina": "x-w1fan",
+  "dite": "w1fan1",
+  "stav": "D"
+ },
+ {
+  "rodina": "p5dor_2-p5dor",
+  "dite": "p5dm1",
+  "stav": "D"
+ },
+ {
+  "rodina": "p5dor_2-p5dor",
+  "dite": "p5dm2",
+  "stav": "D"
+ },
+ {
+  "rodina": "fljan-fljan_0",
+  "dite": "fj0",
+  "stav": "D"
+ },
+ {
+  "rodina": "fljan-fljan_0",
+  "dite": "fj1",
+  "stav": "P"
+ },
+ {
+  "rodina": "fljan-fljan_0",
+  "dite": "fj2",
+  "stav": "P"
+ },
+ {
+  "rodina": "fljan-fljan_0",
+  "dite": "fj3",
+  "stav": "P"
+ },
+ {
+  "rodina": "fljan-fljan_0",
+  "dite": "fj4",
+  "stav": "P"
+ },
+ {
+  "rodina": "fljan-fljan_0",
+  "dite": "fj5",
+  "stav": "P"
+ },
+ {
+  "rodina": "fljan-fljan_0",
+  "dite": "fj6",
+  "stav": "D"
+ },
+ {
+  "rodina": "fljan-fljan_0",
+  "dite": "fj7",
+  "stav": "D"
+ },
+ {
+  "rodina": "fljan-fljan_0",
+  "dite": "fj8",
+  "stav": "D"
+ },
+ {
+  "rodina": "flkar-x",
+  "dite": "flk1",
+  "stav": "D"
+ },
+ {
+  "rodina": "s3t5_1d1bb_1-s3t5_1d1bb",
+  "dite": "s3t5_1d1bbd1",
+  "stav": "P"
+ },
+ {
+  "rodina": "s3t5_1d1bb_1-s3t5_1d1bb",
+  "dite": "s3t5_1d1bbd2",
+  "stav": "P"
+ },
+ {
+  "rodina": "s3t5_1d1bb_1-s3t5_1d1bb",
+  "dite": "s3t5_1d1bbd3",
+  "stav": "P"
+ },
+ {
+  "rodina": "s3t5_1d1bb_1-s3t5_1d1bb",
+  "dite": "s3t5_1d1bbd4",
+  "stav": "P"
+ },
+ {
+  "rodina": "w1mar_1-w1mar",
+  "dite": "w1mvac",
+  "stav": "D"
+ },
+ {
+  "rodina": "w1mar_1-w1mar",
+  "dite": "w1mfr",
+  "stav": "D"
+ },
+ {
+  "rodina": "w1mar_1-w1mar",
+  "dite": "w1man",
+  "stav": "D"
+ },
+ {
+  "rodina": "w1mar_1-w1mar",
+  "dite": "w1mmm",
+  "stav": "D"
+ },
+ {
+  "rodina": "x-w1man",
+  "dite": "w1man1",
+  "stav": "D"
+ },
+ {
+  "rodina": "krva6-krva6_1",
+  "dite": "krva61",
+  "stav": "P"
+ },
+ {
+  "rodina": "prfr-prfr_1",
+  "dite": "prfrann",
+  "stav": "D"
+ },
+ {
+  "rodina": "prfr-prfr_1",
+  "dite": "prfr2",
+  "stav": "D"
+ },
+ {
+  "rodina": "prfr-prfr_1",
+  "dite": "prfr3",
+  "stav": "D"
+ },
+ {
+  "rodina": "prfr-prfr_1",
+  "dite": "prfr4",
+  "stav": "D"
+ },
+ {
+  "rodina": "prjo-prjo_1",
+  "dite": "prjo1",
+  "stav": "D"
+ },
+ {
+  "rodina": "prjo-prjo_1",
+  "dite": "prjo2",
+  "stav": "D"
+ },
+ {
+  "rodina": "pjmar_1-pjmar",
+  "dite": "pjmar1",
+  "stav": "P"
+ },
+ {
+  "rodina": "pjmar_1-pjmar",
+  "dite": "pjmar2",
+  "stav": "P"
+ },
+ {
+  "rodina": "pjmar_1-pjmar",
+  "dite": "pjmar3",
+  "stav": "P"
+ },
+ {
+  "rodina": "c6fra-c6fra_1",
+  "dite": "c6f1",
+  "stav": "D"
+ },
+ {
+  "rodina": "c6fra-c6fra_1",
+  "dite": "c6f2",
+  "stav": "D"
+ },
+ {
+  "rodina": "flbar_1-flbar",
+  "dite": "fb3",
+  "stav": "D"
+ },
+ {
+  "rodina": "c6ann_1-c6ann",
+  "dite": "c6ann1",
+  "stav": "D"
+ },
+ {
+  "rodina": "v8jfr-v8jfr_1",
+  "dite": "v8jfr1",
+  "stav": "D"
+ },
+ {
+  "rodina": "v8jfr-v8jfr_1",
+  "dite": "duann_1",
+  "stav": "D"
+ },
+ {
+  "rodina": "v8jfr-v8jfr_1",
+  "dite": "v8jfr2",
+  "stav": "D"
+ },
+ {
+  "rodina": "a488-a489",
+  "dite": "a244",
+  "stav": "D"
+ },
+ {
+  "rodina": "a490-a491",
+  "dite": "a245",
+  "stav": "D"
+ },
+ {
+  "rodina": "x-pjfra",
+  "dite": "pjf1",
+  "stav": "P"
+ },
+ {
+  "rodina": "x-pjfra",
+  "dite": "pjf2",
+  "stav": "P"
+ },
+ {
+  "rodina": "c7jan_2d1-c7jan_2d1_1",
+  "dite": "cjvac",
+  "stav": "P"
+ },
+ {
+  "rodina": "c7jan_2d1-c7jan_2d1_1",
+  "dite": "cjma1",
+  "stav": "P"
+ },
+ {
+  "rodina": "c7jan_2d1-c7jan_2d1_1",
+  "dite": "cjfra",
+  "stav": "P"
+ },
+ {
+  "rodina": "c7jan_2d1-c7jan_2d1_1",
+  "dite": "cjmar",
+  "stav": "P"
+ },
+ {
+  "rodina": "c7jan_2d1-c7jan_2d1_1",
+  "dite": "cjbar",
+  "stav": "P"
+ },
+ {
+  "rodina": "cjbar_1-cjbar",
+  "dite": "cjb1",
+  "stav": "P"
+ },
+ {
+  "rodina": "cjfra_1-cjfra",
+  "dite": "cjf1",
+  "stav": "P"
+ },
+ {
+  "rodina": "cjfra_1-cjfra",
+  "dite": "cjf2",
+  "stav": "P"
+ },
+ {
+  "rodina": "cjfra_1-cjfra",
+  "dite": "cjf3",
+  "stav": "P"
+ },
+ {
+  "rodina": "cjfra_1-cjfra",
+  "dite": "cjf4",
+  "stav": "P"
+ },
+ {
+  "rodina": "cjfra_1-cjfra",
+  "dite": "cjf5",
+  "stav": "P"
+ },
+ {
+  "rodina": "cjmar_1-cjmar",
+  "dite": "cjm1",
+  "stav": "P"
+ },
+ {
+  "rodina": "cjmar_1-cjmar",
+  "dite": "cjm2",
+  "stav": "P"
+ },
+ {
+  "rodina": "ne1dor_1-ne1dor",
+  "dite": "ne1dord1",
+  "stav": "P"
+ },
+ {
+  "rodina": "ne1dor_1-ne1dor",
+  "dite": "ne1dord2",
+  "stav": "P"
+ },
+ {
+  "rodina": "a872-a873",
+  "dite": "pa872a",
+  "stav": "D"
+ },
+ {
+  "rodina": "a872-a873",
+  "dite": "pa872b",
+  "stav": "D"
+ },
+ {
+  "rodina": "a872-a873",
+  "dite": "pa872d",
+  "stav": "D"
+ },
+ {
+  "rodina": "a872-a873",
+  "dite": "a436",
+  "stav": "P"
+ },
+ {
+  "rodina": "a872-a873",
+  "dite": "pa872r",
+  "stav": "D"
+ },
+ {
+  "rodina": "a436-a437",
+  "dite": "pa436j",
+  "stav": "P"
+ },
+ {
+  "rodina": "a436-a437",
+  "dite": "pa436k1",
+  "stav": "P"
+ },
+ {
+  "rodina": "a436-a437",
+  "dite": "pa436k",
+  "stav": "D"
+ },
+ {
+  "rodina": "a436-a437",
+  "dite": "pa436m1",
+  "stav": "P"
+ },
+ {
+  "rodina": "a436-a437",
+  "dite": "pa436m2",
+  "stav": "P"
+ },
+ {
+  "rodina": "a436-a437",
+  "dite": "pa436m3",
+  "stav": "P"
+ },
+ {
+  "rodina": "a436-a437",
+  "dite": "a218",
+  "stav": "P"
+ },
+ {
+  "rodina": "x-pa872a",
+  "dite": "pa872a1",
+  "stav": "P"
+ },
+ {
+  "rodina": "x-pa872r",
+  "dite": "pa872r1",
+  "stav": "P"
  }
 ]

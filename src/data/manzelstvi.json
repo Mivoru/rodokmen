@@ -446,14 +446,6 @@
   "nalezy": []
  },
  {
-  "id": "a436-x",
-  "otec": "a436",
-  "matka": null,
-  "svatba": null,
-  "stav": "D",
-  "nalezy": []
- },
- {
   "id": "a438-a439",
   "otec": "a438",
   "matka": "a439",
@@ -947,12 +939,14 @@
   "otec": "a1736",
   "matka": "a1737",
   "svatba": {
-   "text": "před 24. 4. 1741",
-   "rok": 1741,
+   "text": "před 30. 1. 1736",
+   "rok": 1736,
    "typ": "před"
   },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1210"
+  ]
  },
  {
   "id": "a1738-a1739",
@@ -971,24 +965,28 @@
   "otec": "a1740",
   "matka": "a1741",
   "svatba": {
-   "text": "před 15. 12. 1739",
-   "rok": 1739,
+   "text": "před 26. 9. 1736",
+   "rok": 1736,
    "typ": "před"
   },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1191"
+  ]
  },
  {
   "id": "a1742-a1743",
   "otec": "a1742",
   "matka": "a1743",
   "svatba": {
-   "text": "před 19. 4. 1740",
-   "rok": 1740,
+   "text": "před 14. 8. 1736",
+   "rok": 1736,
    "typ": "před"
   },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1192"
+  ]
  },
  {
   "id": "a1768-a1769",
@@ -1177,12 +1175,14 @@
   "otec": "a3480",
   "matka": "a3481",
   "svatba": {
-   "text": "před 8. 9. 1713",
-   "rok": 1713,
+   "text": "před 23. 4. 1708",
+   "rok": 1708,
    "typ": "před"
   },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1243"
+  ]
  },
  {
   "id": "a3544-a3545",
@@ -1838,10 +1838,17 @@
   "id": "pran_1-pran",
   "otec": "pran_1",
   "matka": "pran",
-  "svatba": null,
+  "svatba": {
+   "text": "3. 11. 1860 Smidary",
+   "rok": 1860,
+   "typ": "přesně",
+   "datum": "1860-11-03",
+   "misto": "Smidary"
+  },
   "stav": "D",
   "nalezy": [
-   "13"
+   "13",
+   "N1255"
   ]
  },
  {
@@ -1879,7 +1886,7 @@
    "datum": "1850-02-03",
    "misto": "Chotělice"
   },
-  "stav": "P",
+  "stav": "D",
   "nalezy": [
    "46"
   ]
@@ -2427,13 +2434,16 @@
   "otec": "w1fra_1",
   "matka": "w1fra",
   "svatba": {
-   "text": "nejspíš srpen 1867",
+   "text": "18. 8. 1867 Smidary",
    "rok": 1867,
-   "typ": "asi"
+   "typ": "přesně",
+   "datum": "1867-08-18",
+   "misto": "Smidary"
   },
   "stav": "D",
   "nalezy": [
-   "65"
+   "65",
+   "N1260"
   ]
  },
  {
@@ -5586,5 +5596,739 @@
   "nalezy": [
    "N1182"
   ]
+ },
+ {
+  "id": "x-w1fan",
+  "otec": null,
+  "matka": "w1fan",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "p5dor_2-p5dor",
+  "otec": "p5dor_2",
+  "matka": "p5dor",
+  "svatba": {
+   "text": "15. 10. 1855 Smidary",
+   "rok": 1855,
+   "typ": "přesně",
+   "datum": "1855-10-15",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1223",
+   "N1257"
+  ]
+ },
+ {
+  "id": "fljan-fljan_0",
+  "otec": "fljan",
+  "matka": "fljan_0",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "N1224"
+  ]
+ },
+ {
+  "id": "flkar-x",
+  "otec": "flkar",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "s3t5_1d1bb_1-s3t5_1d1bb",
+  "otec": "s3t5_1d1bb_1",
+  "matka": "s3t5_1d1bb",
+  "svatba": {
+   "text": "7. 11. 1789 Smidary",
+   "rok": 1789,
+   "typ": "přesně",
+   "datum": "1789-11-07",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1227"
+  ]
+ },
+ {
+  "id": "s3t5_1d2b_1-s3t5_1d2b",
+  "otec": "s3t5_1d2b_1",
+  "matka": "s3t5_1d2b",
+  "svatba": {
+   "text": "26. 5. 1800 Smidary",
+   "rok": 1800,
+   "typ": "přesně",
+   "datum": "1800-05-26",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1227"
+  ]
+ },
+ {
+  "id": "s4a0_1-s4a0",
+  "otec": "s4a0_1",
+  "matka": "s4a0",
+  "svatba": {
+   "text": "1. 2. 1778 Smidary",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-02-01",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1227"
+  ]
+ },
+ {
+  "id": "w1mar_1-w1mar",
+  "otec": "w1mar_1",
+  "matka": "w1mar",
+  "svatba": {
+   "text": "3. 2. 1853 Smidary",
+   "rok": 1853,
+   "typ": "přesně",
+   "datum": "1853-02-03",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1234",
+   "N1258"
+  ]
+ },
+ {
+  "id": "x-w1man",
+  "otec": null,
+  "matka": "w1man",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a435_2-a435",
+  "otec": "a435_2",
+  "matka": "a435",
+  "svatba": {
+   "text": "19. 8. 1811 Robousy 23",
+   "rok": 1811,
+   "typ": "přesně",
+   "datum": "1811-08-19",
+   "misto": "Robousy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1238"
+  ]
+ },
+ {
+  "id": "krba2_1-krba2",
+  "otec": "krba2_1",
+  "matka": "krba2",
+  "svatba": {
+   "text": "21. 1. 1806 Robousy 41",
+   "rok": 1806,
+   "typ": "přesně",
+   "datum": "1806-01-21",
+   "misto": "Robousy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1239"
+  ]
+ },
+ {
+  "id": "kran2_1-kran2",
+  "otec": "kran2_1",
+  "matka": "kran2",
+  "svatba": {
+   "text": "1. 7. 1806 Robousy",
+   "rok": 1806,
+   "typ": "přesně",
+   "datum": "1806-07-01",
+   "misto": "Robousy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1239"
+  ]
+ },
+ {
+  "id": "krfr2_1-krfr2",
+  "otec": "krfr2_1",
+  "matka": "krfr2",
+  "svatba": {
+   "text": "10. 6. 1817 Robousy 5",
+   "rok": 1817,
+   "typ": "přesně",
+   "datum": "1817-06-10",
+   "misto": "Robousy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1239"
+  ]
+ },
+ {
+  "id": "krva3-krva3_1",
+  "otec": "krva3",
+  "matka": "krva3_1",
+  "svatba": {
+   "text": "18. 11. 1810 Robousy 34",
+   "rok": 1810,
+   "typ": "přesně",
+   "datum": "1810-11-18",
+   "misto": "Robousy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1240"
+  ]
+ },
+ {
+  "id": "krva4_1-krva4",
+  "otec": "krva4_1",
+  "matka": "krva4",
+  "svatba": {
+   "text": "22. 11. 1814 Robousy 18",
+   "rok": 1814,
+   "typ": "přesně",
+   "datum": "1814-11-22",
+   "misto": "Robousy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1240"
+  ]
+ },
+ {
+  "id": "krva5_1-krva5",
+  "otec": "krva5_1",
+  "matka": "krva5",
+  "svatba": {
+   "text": "8. 2. 1819 Robousy 18",
+   "rok": 1819,
+   "typ": "přesně",
+   "datum": "1819-02-08",
+   "misto": "Robousy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1240"
+  ]
+ },
+ {
+  "id": "krel2_1-krel2",
+  "otec": "krel2_1",
+  "matka": "krel2",
+  "svatba": {
+   "text": "19. 8. 1821 Robousy 29",
+   "rok": 1821,
+   "typ": "přesně",
+   "datum": "1821-08-19",
+   "misto": "Robousy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1242"
+  ]
+ },
+ {
+  "id": "krva6-krva6_1",
+  "otec": "krva6",
+  "matka": "krva6_1",
+  "svatba": {
+   "text": "16. 11. 1823 Robousy 6",
+   "rok": 1823,
+   "typ": "přesně",
+   "datum": "1823-11-16",
+   "misto": "Robousy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1242"
+  ]
+ },
+ {
+  "id": "krva7_1-krva7",
+  "otec": "krva7_1",
+  "matka": "krva7",
+  "svatba": {
+   "text": "9. 11. 1824 Robousy 6",
+   "rok": 1824,
+   "typ": "přesně",
+   "datum": "1824-11-09",
+   "misto": "Robousy"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1242"
+  ]
+ },
+ {
+  "id": "er0kat_1-er0kat",
+  "otec": "er0kat_1",
+  "matka": "er0kat",
+  "svatba": {
+   "text": "22. 11. 1716",
+   "rok": 1716,
+   "typ": "přesně",
+   "datum": "1716-11-22"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1250"
+  ]
+ },
+ {
+  "id": "prfr-prfr_1",
+  "otec": "prfr",
+  "matka": "prfr_1",
+  "svatba": {
+   "text": "1. 11. 1852 Smidary",
+   "rok": 1852,
+   "typ": "přesně",
+   "datum": "1852-11-01",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1253"
+  ]
+ },
+ {
+  "id": "prjo-prjo_1",
+  "otec": "prjo",
+  "matka": "prjo_1",
+  "svatba": {
+   "text": "9. 11. 1856 Smidary",
+   "rok": 1856,
+   "typ": "přesně",
+   "datum": "1856-11-09",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1254"
+  ]
+ },
+ {
+  "id": "pjmar_1-pjmar",
+  "otec": "pjmar_1",
+  "matka": "pjmar",
+  "svatba": {
+   "text": "9. 11. 1852 Smidary",
+   "rok": 1852,
+   "typ": "přesně",
+   "datum": "1852-11-09",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1256"
+  ]
+ },
+ {
+  "id": "vjvac-vjvac_1",
+  "otec": "vjvac",
+  "matka": "vjvac_1",
+  "svatba": {
+   "text": "18. 8. 1867 Smidary",
+   "rok": 1867,
+   "typ": "přesně",
+   "datum": "1867-08-18",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1261"
+  ]
+ },
+ {
+  "id": "plann_1-plann",
+  "otec": "plann_1",
+  "matka": "plann",
+  "svatba": {
+   "text": "3. 2. 1861 Smidary",
+   "rok": 1861,
+   "typ": "přesně",
+   "datum": "1861-02-03",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1262"
+  ]
+ },
+ {
+  "id": "c5mar_1-c5mar",
+  "otec": "c5mar_1",
+  "matka": "c5mar",
+  "svatba": {
+   "text": "11. 1. 1853 Smidary",
+   "rok": 1853,
+   "typ": "přesně",
+   "datum": "1853-01-11",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1263"
+  ]
+ },
+ {
+  "id": "c6fra-c6fra_1",
+  "otec": "c6fra",
+  "matka": "c6fra_1",
+  "svatba": {
+   "text": "24. 4. 1853 Smidary",
+   "rok": 1853,
+   "typ": "přesně",
+   "datum": "1853-04-24",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1264"
+  ]
+ },
+ {
+  "id": "c2vac_1b-c2vac_1",
+  "otec": "c2vac_1b",
+  "matka": "c2vac_1",
+  "svatba": {
+   "text": "6. 2. 1853 Smidary",
+   "rok": 1853,
+   "typ": "přesně",
+   "datum": "1853-02-06",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1265"
+  ]
+ },
+ {
+  "id": "flbar_1-flbar",
+  "otec": "flbar_1",
+  "matka": "flbar",
+  "svatba": {
+   "text": "24. 6. 1861 Smidary",
+   "rok": 1861,
+   "typ": "přesně",
+   "datum": "1861-06-24",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1266"
+  ]
+ },
+ {
+  "id": "flann_1-flann",
+  "otec": "flann_1",
+  "matka": "flann",
+  "svatba": {
+   "text": "28. 11. 1861 Smidary",
+   "rok": 1861,
+   "typ": "přesně",
+   "datum": "1861-11-28",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1267"
+  ]
+ },
+ {
+  "id": "c6ann_1-c6ann",
+  "otec": "c6ann_1",
+  "matka": "c6ann",
+  "svatba": {
+   "text": "30. 8. 1852 Smidary",
+   "rok": 1852,
+   "typ": "přesně",
+   "datum": "1852-08-30",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1270"
+  ]
+ },
+ {
+  "id": "v8jfr-v8jfr_1",
+  "otec": "v8jfr",
+  "matka": "v8jfr_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "N1276"
+  ]
+ },
+ {
+  "id": "a488-a489",
+  "otec": "a488",
+  "matka": "a489",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a490-a491",
+  "otec": "a490",
+  "matka": "a491",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "bufr-bufr_1",
+  "otec": "bufr",
+  "matka": "bufr_1",
+  "svatba": {
+   "text": "22. 8. 1882",
+   "rok": 1882,
+   "typ": "přesně",
+   "datum": "1882-08-22"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1292"
+  ]
+ },
+ {
+  "id": "x-pjfra",
+  "otec": null,
+  "matka": "pjfra",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "c7jan_2d1-c7jan_2d1_1",
+  "otec": "c7jan_2d1",
+  "matka": "c7jan_2d1_1",
+  "svatba": {
+   "text": "15. 2. 1808 Chotělice",
+   "rok": 1808,
+   "typ": "přesně",
+   "datum": "1808-02-15",
+   "misto": "Chotělice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1300"
+  ]
+ },
+ {
+  "id": "cjbar_1-cjbar",
+  "otec": "cjbar_1",
+  "matka": "cjbar",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [
+   "N1301"
+  ]
+ },
+ {
+  "id": "cjfra_1-cjfra",
+  "otec": "cjfra_1",
+  "matka": "cjfra",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [
+   "N1301"
+  ]
+ },
+ {
+  "id": "cjmar_1-cjmar",
+  "otec": "cjmar_1",
+  "matka": "cjmar",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [
+   "N1301"
+  ]
+ },
+ {
+  "id": "du9_1-du9",
+  "otec": "du9_1",
+  "matka": "du9",
+  "svatba": {
+   "text": "17. 1. 1882 Smidary",
+   "rok": 1882,
+   "typ": "přesně",
+   "datum": "1882-01-17",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1305"
+  ]
+ },
+ {
+  "id": "bujan-bujan_1",
+  "otec": "bujan",
+  "matka": "bujan_1",
+  "svatba": {
+   "text": "3. 6. 1884 Smidary",
+   "rok": 1884,
+   "typ": "přesně",
+   "datum": "1884-06-03",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1306"
+  ]
+ },
+ {
+  "id": "mamar_1-mamar",
+  "otec": "mamar_1",
+  "matka": "mamar",
+  "svatba": {
+   "text": "23. 2. 1886 Smidary",
+   "rok": 1886,
+   "typ": "přesně",
+   "datum": "1886-02-23",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1307"
+  ]
+ },
+ {
+  "id": "du8-du8_1",
+  "otec": "du8",
+  "matka": "du8_1",
+  "svatba": {
+   "text": "1. 6. 1886 Smidary",
+   "rok": 1886,
+   "typ": "přesně",
+   "datum": "1886-06-01",
+   "misto": "Smidary"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1308"
+  ]
+ },
+ {
+  "id": "mafr2-mafr2_1",
+  "otec": "mafr2",
+  "matka": "mafr2_1",
+  "svatba": {
+   "text": "31. 1. 1888 Smidary",
+   "rok": 1888,
+   "typ": "přesně",
+   "datum": "1888-01-31",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1309"
+  ]
+ },
+ {
+  "id": "ne1dor_1-ne1dor",
+  "otec": "ne1dor_1",
+  "matka": "ne1dor",
+  "svatba": {
+   "text": "11. 10. 1778 Chroustov",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-10-11",
+   "misto": "Chroustov"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1313"
+  ]
+ },
+ {
+  "id": "sl5t3-sl5t3_1",
+  "otec": "sl5t3",
+  "matka": "sl5t3_1",
+  "svatba": {
+   "text": "6. 6. 1771 Žlunice",
+   "rok": 1771,
+   "typ": "přesně",
+   "datum": "1771-06-06",
+   "misto": "Žlunice"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1314"
+  ]
+ },
+ {
+  "id": "a872-a873",
+  "otec": "a872",
+  "matka": "a873",
+  "svatba": {
+   "text": "před květnem 1739",
+   "rok": 1739,
+   "typ": "před"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1319"
+  ]
+ },
+ {
+  "id": "pa872d_1-pa872d",
+  "otec": "pa872d_1",
+  "matka": "pa872d",
+  "svatba": {
+   "text": "22. 1. 1769 Žlunice",
+   "rok": 1769,
+   "typ": "přesně",
+   "datum": "1769-01-22",
+   "misto": "Žlunice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1320"
+  ]
+ },
+ {
+  "id": "a436-a437",
+  "otec": "a436",
+  "matka": "a437",
+  "svatba": {
+   "text": "před zářím 1775",
+   "rok": 1775,
+   "typ": "před"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1324"
+  ]
+ },
+ {
+  "id": "x-pa872a",
+  "otec": null,
+  "matka": "pa872a",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "x-pa872r",
+  "otec": null,
+  "matka": "pa872r",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
  }
 ]

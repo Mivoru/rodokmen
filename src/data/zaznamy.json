@@ -5158,13 +5158,6 @@
   "zdroj": "rejstříky 148-6 sken 23, 148-6 sken 24, 148-6 sken 25",
   "predek": 1715
  },
- "N1159": {
-  "nadpis": "Děti: Václav Herman × Anna Severová",
-  "stav": "P",
-  "text": "Křty: Václav Herman 17. 8. 1780 Červeněves.",
-  "zdroj": "rejstříky 148-4 sken 18",
-  "predek": 3364
- },
  "N1160": {
   "nadpis": "Děti: Jan Kněžourek × Marie Kubištová",
   "stav": "P",
@@ -5311,5 +5304,915 @@
   "text": "31. 5. 1807 Anna, dcera Jana Mejdra z Chotělic 54, × Jan Kubín z Terezie Darů 4. Křest 1789 má dům č. 4, spojení je proto jen pravděpodobné.",
   "zdroj": "rejstřík 148-12 sken 52",
   "predek": 422
+ },
+ "N1183": {
+  "nadpis": "Děti: František Holý × Kateřina Jahodová",
+  "stav": "P",
+  "text": "Křty: Kateřina Holá 25. 3. 1776 Janovice 17.",
+  "zdroj": "rejstříky 148-4 sken 20",
+  "predek": 842
+ },
+ "N1184": {
+  "nadpis": "Děti: Jiří Procházka × Marie Huzová",
+  "stav": "P",
+  "text": "Křty: Barbora Procházková 9. 3. 1774 Chotělice, Josef Procházka 7. 6. 1776 Chotělice 56, Kateřina Procházková 7. 6. 1776 Chotělice 56.",
+  "zdroj": "rejstříky 148-4 sken 44",
+  "predek": 840
+ },
+ "N1185": {
+  "nadpis": "Děti: Václav Herman × Helena Kopecká",
+  "stav": "P",
+  "text": "Křty: Anna Hermanová 14. 10. 1775 Smidarská Lhota 30.",
+  "zdroj": "rejstříky 148-4 sken 20",
+  "predek": 1688
+ },
+ "N1186": {
+  "nadpis": "Děti: Matěj Kulich × Kateřina Severová",
+  "stav": "P",
+  "text": "Křty: Dorota Kulichová 12. 10. 1763 Skřivany.",
+  "zdroj": "rejstříky 148-4 sken 27",
+  "predek": 3364
+ },
+ "N1187": {
+  "nadpis": "Děti: Vilém Mikeš × Kateřina Severová",
+  "stav": "P",
+  "text": "Křty: Josef Mikeš 3. 3. 1768 Smidary, Jan Mikeš 4. 4. 1770 Smidary.",
+  "zdroj": "rejstříky 148-4 sken 36, 148-4 sken 37",
+  "predek": 3364
+ },
+ "N1188": {
+  "nadpis": "Děti: Jiří Holý × Marie Kavková",
+  "stav": "P",
+  "text": "Křty: Jiří (posth.) Holý 13. 8. 1775 Chotělice 32.",
+  "zdroj": "rejstříky 148-4 sken 20",
+  "predek": 1714
+ },
+ "N1189": {
+  "nadpis": "Děti: Petr Pavel Kubišta × Marie Eltová",
+  "stav": "P",
+  "text": "Křty: Marie Kubištová 6. 8. 1776 Starý Bydžov 40.",
+  "zdroj": "rejstříky 148-4 sken 32",
+  "predek": 13672
+ },
+ "N1190": {
+  "nadpis": "Václav Erban ml. a jeho manželky: úmrtí",
+  "stav": "P",
+  "text": "6. 8. 1714 pohřbena Ludmila Erbanová ze Lhoty (Robouské), nejspíš první žena Václava ml.; v červenci 1715 se Václav oženil s Dorotou Markovou. 5. 9. 1719 zemřel Václav Erban z Robous, věk čtu 32 let (méně jistě 22), takže jde o Václava ml., * asi 1687. Michal Polák z Moravčic, otec Ludmily, zemřel 10. 5. 1717. Úmrtí Václava st. (3480) v letech 1714–1719 v Robousích není.",
+  "zdroj": "70-31 skeny 41, 43 a 45",
+  "predek": 3480
+ },
+ "N1191": {
+  "nadpis": "Josef Erban (1740) a Dorota: dcera Anna 1736",
+  "stav": "P",
+  "text": "26. 9. 1736 Robousy, křest Anny, rodiče Josef Erban a Dorota. Svatba tedy byla před 26. 9. 1736. Rok plyne z pořadí stran, s. 105 je leden 1735 a s. 116 rok 1737.",
+  "zdroj": "70-16 sken 287 (s. 113)",
+  "predek": 1740
+ },
+ "N1192": {
+  "nadpis": "Jan Regman (1742) a Dorota: dcera Dorota 1736",
+  "stav": "P",
+  "text": "14. 8. 1736 Robousy, křest Doroty, rodiče Jan Regman a Dorota. Svatba tedy byla před 14. 8. 1736.",
+  "zdroj": "70-16 sken 287 (s. 112)",
+  "predek": 1742
+ },
+ "N1195": {
+  "nadpis": "Děti: Jan Štípek × Alžběta",
+  "stav": "P",
+  "text": "Křty: Marie Štípková 8. 6. 1774 Velké Hlušice 44.",
+  "zdroj": "rejstříky 148-4 sken 56",
+  "predek": 846
+ },
+ "N1196": {
+  "nadpis": "Děti: Josef Štípek × Alžběta Stříhalová",
+  "stav": "P",
+  "text": "Křty: František Štípek 28. 2. 1766 Velké Hlušice.",
+  "zdroj": "rejstříky 148-4 sken 54",
+  "predek": 1692
+ },
+ "N1197": {
+  "nadpis": "Děti: Jan Matys × Marie Kánská",
+  "stav": "P",
+  "text": "Křty: Matěj Matys 31. 1. 1738 Červeněves.",
+  "zdroj": "rejstříky 148-3 sken 31",
+  "predek": 3418
+ },
+ "N1198": {
+  "nadpis": "Děti: Jan Severa × Kateřina Šimůnková",
+  "stav": "P",
+  "text": "Křty: František Severa 10. 10. 1763 Janovice.",
+  "zdroj": "rejstříky 148-4 sken 49",
+  "predek": 1682
+ },
+ "N1199": {
+  "nadpis": "Děti: Jan Řada × Kateřina Kopecká",
+  "stav": "P",
+  "text": "Křty: Anna Radová 13. 2. 1757 Chotělice, Martyn Řada 18. 3. 1759 Chotělice.",
+  "zdroj": "rejstříky 148-4 sken 46",
+  "predek": 1688
+ },
+ "N1200": {
+  "nadpis": "Děti: Kryštof Sládek × Kateřina Kubištová",
+  "stav": "P",
+  "text": "Křty: Marie Sládková 31. 5. 1756 Starý Bydžov.",
+  "zdroj": "rejstříky 148-4 sken 48",
+  "predek": 6840
+ },
+ "N1201": {
+  "nadpis": "Děti: Jan Severa × Alžběta Pitrová",
+  "stav": "P",
+  "text": "Křty: Anna Severová 29. 3. 1761 Červeněves, Kateřina Barbora Severová 21. 3. 1763 Červeněves, Barbora Severová 17. 4. 1764 Červeněves.",
+  "zdroj": "rejstříky 148-4 sken 49",
+  "predek": 3364
+ },
+ "N1202": {
+  "nadpis": "Děti: Václav Řeháček × Alina Kánská",
+  "stav": "P",
+  "text": "Křty: Anna Řeháčková 2. 10. 1761 Loučná Hora, Václav Řeháček 14. 12. 1765 Loučná Hora.",
+  "zdroj": "rejstříky 148-4 sken 47",
+  "predek": 6838
+ },
+ "N1203": {
+  "nadpis": "Děti: Jiří Matys × Dorota Krajová",
+  "stav": "P",
+  "text": "Křty: Jiří Matys 8. 1. 1738 Červeněves.",
+  "zdroj": "rejstříky 148-3 sken 31",
+  "predek": 13672
+ },
+ "N1204": {
+  "nadpis": "Děti: Václav Slavík × Kateřina Šafaříková",
+  "stav": "P",
+  "text": "Křty: Jan Slavík 22. 1. 1760 Červeněves, Jan František Slavík 12. 12. 1760 Červeněves, Jiří Slavík 29. 4. 1762 Červeněves, Jan Slavík 20. 12. 1763 Červeněves.",
+  "zdroj": "rejstříky 148-4 sken 49",
+  "predek": 6836
+ },
+ "N1205": {
+  "nadpis": "Děti: Jan Votruba × Kateřina Matyášová",
+  "stav": "P",
+  "text": "Křty: Jan Vít Otruba 9. 6. 1746 Starý Bydžov, Lydmila Otrubová 27. 4. 1752 Starý Bydžov.",
+  "zdroj": "rejstříky 148-3 sken 37",
+  "predek": 27360
+ },
+ "N1206": {
+  "nadpis": "Kateřina Holá (úmrtí)",
+  "stav": "P",
+  "text": "Úmrtí 15. 5. 1776 Janovice 17; podle rejstříku „Holá Kateřina de.Františka Janovice č.17 2m 15.5.1776 1.179n“.",
+  "zdroj": "rejstřík 148-14 sken 30",
+  "predek": 842
+ },
+ "N1209": {
+  "nadpis": "Severovi ze Smidar: dvojčata 1763",
+  "stav": "P",
+  "text": "5. 8. 1763 křtěna dvojčata Františka a Anna, rodiče Jan a Anna; zemřela 14. 6. a 11. 7. 1764, věk „4 roky“ v rejstříku je nejspíš špatně čtený zlomek. Marie 23. 3. 1760. Mrtvě narozené děti 28. 3. 1756, 19. 10. 1757 a 30. 12. 1758.",
+  "zdroj": "rejstřík 148-4 skeny 48 a 49",
+  "predek": 3364
+ },
+ "N1210": {
+  "nadpis": "Václav Ždárský (1736) a Anna: synové Jan a Václav",
+  "stav": "P",
+  "text": "Křty Podůlší: Jan 30. 1. 1736, kmotr Jan Braul; Václav 24. 8. asi 1738, kmotr Jan Braul. Oba mají rodiče Václava Ždárského a Annu. Svatba tedy byla před 30. 1. 1736.",
+  "zdroj": "70-16 skeny 106 (s. 206) a 115 (s. 224)",
+  "predek": 1736
+ },
+ "N1212": {
+  "nadpis": "Františka Čapková, rozená Rosůlková (215): úmrtí",
+  "stav": "D",
+  "text": "30. 3. 1876 zemřela v Chotělicích 71 Františka Čapková, vdova po Antonínu Čapkovi, hajném, 73 let, tuberkulóza, pohřbena 1. 4. Podle křtu jí bylo 66 let. Shoda: jméno, manžel i jeho povolání.",
+  "zdroj": "148-3630 sken 134 (s. 262)",
+  "predek": 215
+ },
+ "N1213": {
+  "nadpis": "Antonie Benešová, rozená Vaníčková: úmrtí",
+  "stav": "D",
+  "text": "3. 5. 1875 Chotělice 56, manželka Františka Beneše, dělníka, 28 let, tuberkulóza plic.",
+  "zdroj": "148-3630 sken 133 (s. 260)",
+  "predek": 426
+ },
+ "N1214": {
+  "nadpis": "Kateřina Benešová, rozená Vaníčková: úmrtí a děti",
+  "stav": "D",
+  "text": "2. 2. 1881 zemřela v Chotělicích 87 na zánět plic, 31 let 9 měsíců 10 dní, v manželství 5 let 2 měsíce, dcera Františka Vaníčka, obuvníka v č. 56. Týž den zemřel předčasně narozený syn František, 2 dny. Dcera Anna zemřela 24. 7. 1876 v č. 56, 3 měsíce.",
+  "zdroj": "148-3630 skeny 134 a 140 (s. 263 a 274)",
+  "predek": 426
+ },
+ "N1215": {
+  "nadpis": "Anna Draštíková, dcera Františky Vaníčkové, a její syn František",
+  "stav": "D",
+  "text": "19. 3. 1881 zemřel v Chotělicích 59 František, 6 měsíců 9 dní, nemanželský syn Anny, dcery zemřelého dělníka Václava Draštíka a Františky, rozené Vaníčkové z Chotělic 56.",
+  "zdroj": "148-3630 sken 140 (s. 275)",
+  "predek": 426
+ },
+ "N1216": {
+  "nadpis": "Děti Václava Maláta (106) a Anny Čapkové (107)",
+  "stav": "D",
+  "text": "Václav zemřel 13. 12. 1874 v č. 17, 6 měsíců. Františka zemřela 15. 7. 1878 v č. 53, 4 měsíce 26 dní, otec dělník a hajný. Antonie zemřela 16. 10. 1880 v č. 38, 4 měsíce 19 dní, matka výslovně Anna, rozená Čapková z Chotělic 17.",
+  "zdroj": "148-3630 skeny 132, 137 a 139 (s. 259, 268 a 273)",
+  "predek": 106
+ },
+ "N1217": {
+  "nadpis": "Jan Přibyl, syn Václava Přibyla (104)",
+  "stav": "D",
+  "text": "5. 3. 1878 zemřel v Chotělicích 59 na psotník Jan, manželský syn dělníka Václava Přibyla, 1 rok 11 měsíců 13 dní.",
+  "zdroj": "148-3630 sken 136 (s. 266)",
+  "predek": 104
+ },
+ "N1218": {
+  "nadpis": "Jan Procházka a Anna, rozená Chlubnová, Chotělice 57: úmrtí",
+  "stav": "D",
+  "text": "Jan zemřel 18. 3. 1877, dělník a výměnkář v č. 57, 80 let. Anna, vdova po něm, dcera domkáře Jana Chlubny z č. 35, zemřela 20. 1. 1882, 80 let 8 měsíců 11 dní.",
+  "zdroj": "148-3630 skeny 135 a 142 (s. 265 a 278)",
+  "predek": 420
+ },
+ "N1219": {
+  "nadpis": "Anna Dušková, rozená Procházková, Chotělice 57: úmrtí a děti",
+  "stav": "D",
+  "text": "26. 2. 1877 zemřela v č. 57 na hlavničku Anna, manželka domkáře Václava Duška, 48 let. Děti: Barbora zemřela 26. 3. 1874, 2 dny; Antonín 30. 6. 1875, 1 měsíc 5 dní.",
+  "zdroj": "148-3630 skeny 132, 133 a 135 (s. 258, 261 a 264)",
+  "predek": 420
+ },
+ "N1220": {
+  "nadpis": "Děti Václava Čapka a Anny Duškové, Chotělice 61",
+  "stav": "P",
+  "text": "24. 1. 1876 mrtvě narozené děvče z dvojčat; Václav zemřel 18. 12. 1878, 1 rok 3 měsíce 19 dní; František zemřel 6. 1. 1879, 18 dní. Matka v zápisech není, rozhoduje dům a jméno otce. V témže domě zemřela 25. 8. 1878 Marie Čapková, rozená Chaloupková z č. 24, vdova po Františku Čapkovi, 64 let 8 měsíců, nejspíš matka Václava.",
+  "zdroj": "148-3630 skeny 134 a 137 (s. 262, 268 a 269)",
+  "predek": 420
+ },
+ "N1221": {
+  "nadpis": "Barbora Vaníčková, rozená Čapková: úmrtí",
+  "stav": "D",
+  "text": "27. 12. 1880 zemřela v Chotělicích 8 na srdeční vadu, manželka výměnkáře Josefa Vaníčka, rozená Čapková z č. 15, 61 let.",
+  "zdroj": "148-3630 sken 139 (s. 273)",
+  "predek": 852
+ },
+ "N1223": {
+  "nadpis": "Dorota Machková, rozená Procházková: úmrtí a druhý muž",
+  "stav": "D",
+  "text": "17. 7. 1880 zemřela v Chotělicích 37 na rakovinu, 61 let, manželka Jana Machka (vůbec Mafky), domkáře, 25 let v manželství; dříve provdaná za zemřelého domkáře Františka Vaníčka z č. 37.",
+  "zdroj": "148-3630 sken 139 (s. 272)",
+  "predek": 420
+ },
+ "N1224": {
+  "nadpis": "Flégrovi, Chotělice 46: první žena Jana a děti",
+  "stav": "D",
+  "text": "Marie Flégrová, manželka domkáře Jana Flégra, zemřela 1. 12. 1876 v č. 46, 42 let, tuberkulóza. Děti: Barbora zemřela 24. 1. 1873, 9 měsíců; František 18. 10. 1874, 1 rok 3 měsíce; Karel 7. 4. 1876, 8 měsíců. Z druhého manželství nejspíš Antonie, zemřela 24. 10. 1879 v č. 54, 1 rok 4 měsíce 12 dní. Alois, syn Karla Flégra z č. 85, zemřel 4. 10. 1874, 5 měsíců.",
+  "zdroj": "148-3630 skeny 131, 132, 134, 135 a 138",
+  "predek": 430
+ },
+ "N1225": {
+  "nadpis": "Děti Václava Bureše, nájemníka v Chotělicích",
+  "stav": "P",
+  "text": "Anna zemřela 17. 8. 1875 v č. 3, 21 dní; František 10. 8. 1877 v č. 40, 8 měsíců. Matka v zápisech není; nejspíš děti Václava Bureše a Alžběty Strnadové (svatba 1874).",
+  "zdroj": "148-3630 skeny 133 a 135 (s. 261 a 265)",
+  "predek": 210
+ },
+ "N1227": {
+  "nadpis": "Svatby dětí Jana Severy z Červeněvsi 9 a Jana Severy ze Smidar",
+  "stav": "P",
+  "text": "Anna Severová, dcera po zemřelém Janovi z Červeněvsi 9, × Jiří Roder, vdovec ze Smidar 36, 7. 11. 1789. Kateřina Severová, dcera po zemřelém Janovi z Červeněvsi 9, × Jan Šimůnek, vdovec ze Smidar 86, 26. 5. 1800. Marie Severová, dcera Jana, × Václav Brož, syn Martina ze Smidar 130, 1. 2. 1778.",
+  "zdroj": "rejstřík 148-12 skeny 72 a 73",
+  "predek": 3426
+ },
+ "N1228": {
+  "nadpis": "Barbora Severová (úmrtí)",
+  "stav": "P",
+  "text": "Úmrtí 11. 11. 1766 Červeněves, 3 roky; podle rejstříku „Severová Barbora dce.Jana Červeněves 3r 11.11.1766 1.106“.",
+  "zdroj": "rejstřík 148-14 sken 79",
+  "predek": 3364
+ },
+ "N1229": {
+  "nadpis": "Václav Řeháček (úmrtí)",
+  "stav": "P",
+  "text": "Úmrtí 19. 12. 1765 Loučná Hora; podle rejstříku „Řeháček Václav s.Václava L.Hora 8d 19.12.1765 1.101 s.200“.",
+  "zdroj": "rejstřík 148-14 sken 74",
+  "predek": 6838
+ },
+ "N1230": {
+  "nadpis": "Jan Slavík (úmrtí)",
+  "stav": "P",
+  "text": "Úmrtí 23. 1. 1760 Červeněves; podle rejstříku „Slavík Jan s.Václava Červeněves 3d 23.1.1760 1.78n“.",
+  "zdroj": "rejstřík 148-14 sken 77",
+  "predek": 6836
+ },
+ "N1231": {
+  "nadpis": "Jan Slavík (úmrtí)",
+  "stav": "P",
+  "text": "Úmrtí 24. 12. 1763 Červeněves; podle rejstříku „Slavík Jan s.Václava Červeněves 5d 24.12.1763 1.94“.",
+  "zdroj": "rejstřík 148-14 sken 78",
+  "predek": 6836
+ },
+ "N1232": {
+  "nadpis": "Kateřina Procházková (úmrtí)",
+  "stav": "P",
+  "text": "Úmrtí 3. 10. 1776 Chotělice 56; podle rejstříku „Procházková Kateřina de.Jiřího Chotělice č.S6 3m12d 3.10.1776 1.182“.",
+  "zdroj": "rejstřík 148-14 sken 69",
+  "predek": 840
+ },
+ "N1233": {
+  "nadpis": "Josef Flégr, Chotělice 46: úmrtí",
+  "stav": "D",
+  "text": "21. 1. 1883 zemřel v Chotělicích 84 sešlostí věkem Josef Fléger, žebrák, ženatý výměník na č. 46, 81 let. Žena Anna Rosůlková tedy ještě žila.",
+  "zdroj": "148-3630 sken 143 (s. 281)",
+  "predek": 430
+ },
+ "N1234": {
+  "nadpis": "Marie Hochmalová, rozená Vaníčková z Chotělic 56: muž, dcera a vnuk",
+  "stav": "D",
+  "text": "1. 6. 1883 zemřel v Chotělicích 88 Josef, 2 roky 5 měsíců 24 dní, nemanželský syn Anny Hochmalové, manželské dcery domkáře Jana Hochmala z č. 88 a Marie, rozené Vaníčkové z Chotělic 56.",
+  "zdroj": "148-3630 sken 144 (s. 283)",
+  "predek": 426
+ },
+ "N1235": {
+  "nadpis": "František Beneš, vdovec po Antonii a Kateřině Vaníčkových: úmrtí",
+  "stav": "D",
+  "text": "28. 7. 1883 zemřel dělník František Beneš, vdovec, Chotělice 34, 32 let 11 měsíců 20 dní, utopil se. Věk přesně odpovídá narození kolem 8. 8. 1850.",
+  "zdroj": "148-3630 sken 145 (s. 284)",
+  "predek": 426
+ },
+ "N1236": {
+  "nadpis": "František Čapek, zvaný Jan: úmrtí",
+  "stav": "D",
+  "text": "2. 3. 1884 zemřel v Chotělicích 51 František (vulgo Jan) Čapek, ženatý baráčník, 55 let 1 měsíc 2 dny, v manželství 31 let 11 měsíců. Věk přesně odpovídá křtu 31. 1. 1829; svatba byla asi v dubnu 1852.",
+  "zdroj": "148-3630 sken 146 (s. 286)",
+  "predek": 428
+ },
+ "N1238": {
+  "nadpis": "Kateřina, vdova po Janu Ždárském (435), a Jan Kautský",
+  "stav": "P",
+  "text": "19. 8. 1811 Robousy 23: Jan Kautský, nádeník, nejspíš z Dílců, 22 let, svobodný × Kateřina Ždárská, vdova po zemřelém Janu Ždárském, baráčníkovi, věk zapsán 23 let (nejspíš omylem, má být kolem 33). Jiný baráčník Jan Ždárský v Robousích není znám. Jan (434) tedy zemřel mezi 24. 10. 1807 a 19. 8. 1811. Dcera Anna (217) pak mohla vyrůstat v Dílcích.",
+  "zdroj": "70-32 sken 76 (s. 144)",
+  "predek": 435
+ },
+ "N1239": {
+  "nadpis": "Dcery Josefa Křišpína, sedláka v Robousích: svatby",
+  "stav": "P",
+  "text": "21. 1. 1806 Barbora, 17 let × Jiří Procházka, chalupník, č. 41. 1. 7. 1806 Anna, 20 let × Jakub Křídlo, chalupník z Hradíšťka, 29 let. 10. 6. 1817 Františka, 19 let × Jan Polák, chalupník, 24 let, č. 5.",
+  "zdroj": "70-32 skeny 74 a 78 (s. 140 a 148)",
+  "predek": 1738
+ },
+ "N1240": {
+  "nadpis": "Děti Václava Křišpína, sedláka a rychtáře v Robousích: svatby",
+  "stav": "P",
+  "text": "18. 11. 1810 č. 34 Josef, syn sedláka Václava Křišpína, 22 let × Ludmila, dcera Josefa Kmínka, familianta ze Dvorců 4, 19 let. 22. 11. 1814 č. 18 Václav Hurych, baráčník, 23 let × Anna, dcera sedláka a rychtáře Václava Křišpína, 18 let. 8. 2. 1819 č. 18 Václav Jenček, chalupník, 24 let × Kateřina, dcera Václava Křišpína, 19 let.",
+  "zdroj": "70-32 skeny 75, 77 a 78 (s. 143, 146 a 149)",
+  "predek": 1738
+ },
+ "N1242": {
+  "nadpis": "Křišpínovi z Robous, svatby 1821–1824",
+  "stav": "P",
+  "text": "19. 8. 1821 č. 29 Josef Ženatý, syn chalupníka Josefa z Vrbice(?), 20 let × Alžběta, dcera zemřelého sedláka Josefa Křišpína, 19 let. 16. 11. 1823 č. 6 Jan, syn sedláka Václava Křišpína, 28 let × Anna, dcera Václava Buchara, familianta ve Dvorcích 9, 21 let. 9. 11. 1824 č. 6 Jiří Skytek(?), sedlák z Hradíšťka 34, 33 let × Františka, dcera sedláka a rychtáře Václava Křišpína, 22 let. Rychtář Václav tedy seděl na č. 6 jako Jiří Křišpín (1738) a jeho synové.",
+  "zdroj": "70-32 skeny 80 a 81 (s. 152, 154 a 155)",
+  "predek": 1738
+ },
+ "N1243": {
+  "nadpis": "Alžběta Erbanová (* 1708), dcera Václava (3480) a Doroty (3481)",
+  "stav": "P",
+  "text": "23. 4. 1708 Robousy, otec Václav Erban, matka Dorota; kmotři Dorota Šádková, Dorota, žena Michala Poláka, a rychtář Jan Hurych. Nejstarší nalezené dítě páru; svatba tedy byla před 23. 4. 1708.",
+  "zdroj": "70-16 sken 234 (s. 5)",
+  "predek": 3480
+ },
+ "N1244": {
+  "nadpis": "Kateřina Erbanová (* 1742), dcera Josefa st. (1740) a Doroty (1741)",
+  "stav": "P",
+  "text": "narozena 21. 6., křest 22. 6. 1742 Robousy, otec Josef Erban, matka Dorota; kmotři Dorota Havlová, Matěj Šádek a Ludmila Šádková.",
+  "zdroj": "70-16 sken 299 (s. 136)",
+  "predek": 1740
+ },
+ "N1247": {
+  "nadpis": "Děti: Jiří Roder × Anna Severová",
+  "stav": "P",
+  "text": "Křty: Alžběta Dorota Rodrová 26. 10. 1792 Smidary 36, Dorota Marie Rodrová 2. 6. 1794 Červeněves 36, Rosalie Josefa Rodrová 21. 3. 1796 Červeněves 36, Alžběta Marie Kateřina Rodrová 21. 3. 1798 Červeněves 36.",
+  "zdroj": "rejstříky 148-6 sken 31",
+  "predek": 3364
+ },
+ "N1250": {
+  "nadpis": "Kateřina Erbanová × Jiří Soukup 1716",
+  "stav": "P",
+  "text": "22. 11. 1716 Jiří, syn zemřelého Tobiáše Soukupa z Dřevěnice, × Kateřina, dcera Václava Erbana z Robous; svědek Jan Hurych. Otcem je Václav starší (3480): Václav mladší, * asi 1687, by dospělou dceru mít nemohl. Matka není jmenována. Václav starší v listopadu 1716 nejspíš žil, protože u něj chybí slovo zemřelý.",
+  "zdroj": "70-31 sken 16 (s. 22)",
+  "predek": 3480
+ },
+ "N1253": {
+  "nadpis": "František Procházka × Františka Hlaváčková 1852",
+  "stav": "D",
+  "text": "1. 11. 1852 František Procházka, 28 let, podruh v Chotělicích 10, syn Jiřího Procházky a Anny Kopecké, × Františka Hlaváčková, 27 let, ze Zběře, dcera Josefa Hlaváčka a Marie, snad roz. Barboníkové.",
+  "zdroj": "148-13 sken 56 (s. 105–106)",
+  "predek": 210
+ },
+ "N1254": {
+  "nadpis": "Josef Procházka × Anna Vosáhlová 1856",
+  "stav": "D",
+  "text": "9. 11. 1856 Josef Procházka, 30 let, vysloužilý voják, syn Jiřího Procházky z č. 10 a Anny Kopecké, × Anna Vosáhlová, 29 let, dcera Václava Vosáhla, baráčníka ve Skochovicích 14, a Magdaleny Štěpánkové z Červeněvsi 30.",
+  "zdroj": "148-13 sken 62",
+  "predek": 210
+ },
+ "N1255": {
+  "nadpis": "Václav Bureš × Anna Procházková 1860",
+  "stav": "D",
+  "text": "3. 11. 1860 Václav Bureš, 31 let, * 10. 2. 1829 Žlunice, syn Františka Bureše a Anny Zdeňkové, × Anna Procházková, 29 let, * 8. 1. 1831 Chotělice 10, dcera Jiřího Procházky a Anny Kopecké.",
+  "zdroj": "148-13 sken 67",
+  "predek": 210
+ },
+ "N1256": {
+  "nadpis": "Josef Kánský × Marie Procházková 1852",
+  "stav": "P",
+  "text": "9. 11. 1852 Josef Kánský, 29 let, syn Františka Kánského z č. 3, × Marie Procházková, 19 let, dcera Jana Procházky, baráčníka č. 57, a Anny Chlubnové. Dosud neznámé dítě Jana Procházky (* asi 1798).",
+  "zdroj": "148-13 sken 56 (s. 105–106)",
+  "predek": 210
+ },
+ "N1257": {
+  "nadpis": "Jan Machek × Dorota Procházková 1855",
+  "stav": "D",
+  "text": "15. 10. 1855 Jan Machek, 29 let, * 11. 6. 1826 Kumburk, syn Josefa, × Dorota Vaníčková, 36 let, * 2. 7. 1819, vdova po Františku Vaníčkovi, baráčníkovi č. 55 († 6. 9. 1854), nemanželská dcera Anny Procházkové, dcery Václava Procházky. Tím je původ Doroty z rodu Procházkova doložen (dosud jen pravděpodobný).",
+  "zdroj": "148-13 sken 61",
+  "predek": 420
+ },
+ "N1258": {
+  "nadpis": "Jan Hochmal × Marie Vaníčková 1853",
+  "stav": "D",
+  "text": "3. 2. 1853 Jan Hochmal, 26 let, krejčí, nemanželský syn Anny Hochmalové z Domoslavic 28, × Marie Vaníčková, 22 let, dcera Františka Vaníčka z č. 56 a Anny Sušírové.",
+  "zdroj": "148-13 sken 57",
+  "predek": 426
+ },
+ "N1259": {
+  "nadpis": "Václav Malát × Barbora Vaníčková 1857, zápis v originále",
+  "stav": "D",
+  "text": "19. 10. 1857 Václav Malát, 32 let, dělník v č. 56, syn zemřelého Václava Maláta, pastevce ze Žantova 6, a Marie roz. Vosáhlové ze Žantova, × Barbora Vaníčková, 28 let, dcera Františka Vaníčka z č. 56 a Anny Sušírové. Ženich se tedy narodil asi 1825. Matka je zde Marie, jinde Magdalena.",
+  "zdroj": "148-13 sken 64",
+  "predek": 212
+ },
+ "N1260": {
+  "nadpis": "Václav Draštík × Františka Vaníčková 1867",
+  "stav": "D",
+  "text": "18. 8. 1867 Václav Draštík, 29 let, rezervník 18. pěšího pluku ze Smidarské Lhoty, syn zemřelého Jana Draštíka, baráčníka ve Lhotě 41 (?), a Anny Čermákové ze Lhoty 23, × Františka Vaníčková, 31 let, dcera Františka Vaníčka, obuvníka v č. 56, a Anny Sušírové z č. 7.",
+  "zdroj": "148-13 sken 76 (s. 145–146)",
+  "predek": 426
+ },
+ "N1261": {
+  "nadpis": "Václav Vaníček × Františka Machová 1867",
+  "stav": "D",
+  "text": "18. 8. 1867 Václav Vaníček, 26 let, * 1. 3. 1841, dovolenec 5. pluku dělostřelectva, syn Josefa Vaníčka, baráčníka č. 8, a Barbory Čapkové, × Františka Machová, 23 let, * 8. 12. 1843 Volanice, dcera Jana Macha, baráčníka ve Volanicích 64, a Barbory Sytné (?) z Volanic.",
+  "zdroj": "148-13 sken 76 (s. 145–146)",
+  "predek": 852
+ },
+ "N1262": {
+  "nadpis": "Josef Klíma × Anna Plášilová 1861",
+  "stav": "D",
+  "text": "3. 2. 1861 Josef Klíma, 23 let, syn Josefa Klímy z č. 43 a Anny Pavláskové z Dvořišť, × Anna Plášilová, 26 let, dcera Josefa Plášila z č. 44 a Anny Vaníčkové z č. 8. Dcera Anny, sestry Františka Vaníčka (426).",
+  "zdroj": "148-13 sken 68",
+  "predek": 852
+ },
+ "N1263": {
+  "nadpis": "Jan Svěcený × Marie Čapková 1853",
+  "stav": "D",
+  "text": "11. 1. 1853 Jan Svěcený, 38 let, z Loučné Hory 8, × Marie Čapková, 29 let, dcera zemřelého Jana Čapka, baráčníka č. 60, a Marie z Oseka.",
+  "zdroj": "148-13 sken 57",
+  "predek": 856
+ },
+ "N1264": {
+  "nadpis": "František Čapek × Kateřina Burešová 1853",
+  "stav": "D",
+  "text": "24. 4. 1853 František zvaný Jan Čapek, 24 let, baráčník č. 24, syn Josefa Čapka a Marie Čardové ze Lhoty, × Kateřina Burešová, 20 let, dcera Františka Bureše, panského pastýře v Kozojídkách, a Anny Zdeňkové ze Žlunic. Nevěsta je sestra Václava Bureše, muže Anny Procházkové.",
+  "zdroj": "148-13 sken 58",
+  "predek": 856
+ },
+ "N1265": {
+  "nadpis": "Hynek Hyšpler × Marie Čapková, vdova, 1853",
+  "stav": "D",
+  "text": "6. 2. 1853 Hynek Hyšpler, 56 let, ovčák, × Marie Čapková, 36 let, vdova, nemanželská dcera Barbory Doležalové. Její muž Václav Čapek (* 1802) tedy zemřel před únorem 1853.",
+  "zdroj": "148-13 sken 57",
+  "predek": 428
+ },
+ "N1266": {
+  "nadpis": "František Bureš × Barbora Flégrová 1861",
+  "stav": "D",
+  "text": "24. 6. 1861 František Bureš, 28 let, * 29. 3. 1833 Kozojídky, syn Františka Bureše a Anny Neumannové, × Barbora Flégrová, 29 let, * 31. 8. 1831, dcera Josefa Flégra, obuvníka č. 46, a Anny Rosůlkové z Nevratic.",
+  "zdroj": "148-13 sken 68",
+  "predek": 430
+ },
+ "N1267": {
+  "nadpis": "Jan Dvořák × Anna Flégrová 1861",
+  "stav": "D",
+  "text": "28. 11. 1861 Jan Dvořák, 37 let, zámečník z Kalné, × Anna Flégrová, 36 let, dcera Josefa Flégra z č. 46 a Anny Rosůlkové. Dosud neznámé dítě tohoto páru, * asi 1825.",
+  "zdroj": "148-13 sken 68",
+  "predek": 430
+ },
+ "N1270": {
+  "nadpis": "Anna Čapková × František Jandík 1852, syn František 1851",
+  "stav": "D",
+  "text": "2. 9. 1851 Chotělice 60 František, matka Anna Čapková, dcera Josefa Čapka, baráčníka č. 60, a Marie Čardové. K otcovství se vlastnoručně přihlásil František Jandík, syn Martina Jandíka, chalupníka z Janovic 5, a Anny Štípkové ze Smrkovic 9. Rodiče se vzali 30. 8. 1852 (kniha oddaných E, s. 13). Křestní list k sňatku vydán 1874. Kmotrou byla i Barbora Vaníčková z č. 56 (213).",
+  "zdroj": "148-9 sken 162 (s. 315–316)",
+  "predek": 856
+ },
+ "N1271": {
+  "nadpis": "Anna Procházková 1851, dcera Františka",
+  "stav": "D",
+  "text": "6. 3. 1851 Chotělice 13 (?) Anna, matka Františka Hlaváčková, dcera Josefa Hlaváčka, podruha ze Zběře 32, a Marie roz. Bartoníčkové; otec František Procházka, podruh, syn Jiřího Procházky z č. 10 a Anny Kopecké, se přihlásil a dítě bylo sňatkem rodičů uznáno za manželské.",
+  "zdroj": "148-9 sken 159 (s. 309–310)",
+  "predek": 210
+ },
+ "N1272": {
+  "nadpis": "František Dušek 1850",
+  "stav": "P",
+  "text": "29. 4. 1850 Chotělice 4 František, syn Václava Duška, baráčníka, syna Františka Duška z Hrobičan 8, a Anny, dcery Jana Procházky z č. 57 a Anny Chlubnové z č. 4. Původně psán omylem jako Františka.",
+  "zdroj": "148-9 sken 156 (s. 303–304)",
+  "predek": 420
+ },
+ "N1273": {
+  "nadpis": "Barbora Vaníčková 1851",
+  "stav": "D",
+  "text": "7. 10. 1851 Chotělice 8 Barbora, dcera Josefa Vaníčka, tkalce, syna Jana Vaníčka a Marie Kučerové, a Barbory, dcery Františka Čapka, poklasného z č. 1.",
+  "zdroj": "148-9 sken 162 (s. 315–316)",
+  "predek": 852
+ },
+ "N1274": {
+  "nadpis": "Anna Vaníčková 1852",
+  "stav": "D",
+  "text": "23. 4. 1852 Chotělice 56 Anna, nemanželská dcera Marie, dcery Františka Vaníčka z č. 56 a Anny Sušírové. Zemřela 11. 7. 1852.",
+  "zdroj": "148-9 sken 166 (s. 323–324)",
+  "predek": 426
+ },
+ "N1275": {
+  "nadpis": "Antonín Flégr 1852 a Václav Flégr 1853",
+  "stav": "D",
+  "text": "14. 12. 1852 Chotělice 46 Antonín, nemanželský syn Barbory, dcery Josefa Flégra, ševce č. 46, a Anny Rosůlkové z Nevratic; zemřel 1858. 4. 1. 1853 Chotělice 46 Václav, nemanželský syn Františky, dcery týchž; křestní list 1876, roku 1921 přestoupil k církvi československé, tehdy tedy žil.",
+  "zdroj": "148-9 skeny 170 a 171",
+  "predek": 430
+ },
+ "N1276": {
+  "nadpis": "František Čapek a Marie Chaloupková, Chotělice 61",
+  "stav": "P",
+  "text": "24. 6. 1851 Barbora, dcera Františka Čapka, podruha v č. 61, syna Františka Čapka, poklasného z č. 1, a Marie, dcery Matěje Chaloupky. František byl bratr Barbory, ženy Josefa Vaníčka. Z č. 61 pocházel i Václav Čapek (* 1853), muž Anny Duškové, nejspíš jejich syn.",
+  "zdroj": "148-9 sken 161 (s. 313–314)",
+  "predek": 852
+ },
+ "N1277": {
+  "nadpis": "Anna Malátová 1853",
+  "stav": "D",
+  "text": "5. 8. 1853 Chotělice 56 Anna, dcera Barbory Vaníčkové, dcery Františka Vaníčka z č. 56 a Anny Sušírové. K otcovství se přihlásil Václav Malát, dělník v č. 56, syn zemřelého Václava Maláta, pastevce ze Žantova 6, a Marie roz. Vosáhlové ze Žantova. Uznána za manželskou sňatkem rodičů 19. 10. 1857.",
+  "zdroj": "148-9 sken 176 (s. 343–344)",
+  "predek": 212
+ },
+ "N1278": {
+  "nadpis": "Václav Hochmal 1853",
+  "stav": "D",
+  "text": "22. 7. 1853 Chotělice 8 Václav, syn Jana Hochmala, krejčího, nemanželského syna Anny Hochmalové z Domoslavic 28, a Marie, dcery Františka Vaníčka z č. 56 a Anny Sušírové. Křestní list k sňatku vydán 26. 6. 1880.",
+  "zdroj": "148-9 sken 175 (s. 341–342)",
+  "predek": 426
+ },
+ "N1279": {
+  "nadpis": "František Kánský 1853",
+  "stav": "P",
+  "text": "7. 8. 1853 Chotělice 65 František, syn Josefa Kánského, podruha, syna Františka Kánského z č. 3 a Barbory Petirové (?) ze Smrkovic, a Marie, dcery Jana Procházky z č. 57 a Anny Chlubnové z č. 13. Křestní list vydán 1885.",
+  "zdroj": "148-9 sken 176 (s. 343–344)",
+  "predek": 420
+ },
+ "N1280": {
+  "nadpis": "Václav Čapek 1853, muž Anny Duškové",
+  "stav": "D",
+  "text": "26. 8. 1853 Chotělice 61 Václav, syn Františka Čapka, podruha, syna Františka Čapka, poklasného z č. 1, a Barbory Rajchové z Janovic 10, a Marie, dcery Matěje Chaloupky z č. 24 a Marie Heské z Vinar 10. Křestní listy 1875 a 1880.",
+  "zdroj": "148-9 sken 176 (s. 343–344)",
+  "predek": 420
+ },
+ "N1282": {
+  "nadpis": "Václav Beneš (122): křest 1828 a prarodiče",
+  "stav": "D",
+  "text": "31. 12. 1828 Vehlovice 81 Wenzel, otec Joseph Benesch, domkář, syn zemřelého Johanna Benesche, domkáře z Vehlovic 23, a zemřelé Anny Ottolka (čtení příjmení nejisté) z Vehlovic; matka Rosalia, dcera Josepha Nápravníka, zahradníka z Lysé, panství Mělník, a Ludmily roz. Černé z Mlazic.",
+  "zdroj": "ebad. 7617/254 (s. 528); výřez 14_Beneš_1828.jpg",
+  "predek": 122
+ },
+ "N1283": {
+  "nadpis": "Joseph Kschier (120): úmrtí",
+  "stav": "D",
+  "text": "4. 2. 1889 Želízy 15 Josef Kschir, dělník, zapsáno 73 let (podle křtu 71), sešlost věkem, pohřben 6. 2.",
+  "zdroj": "ebad. 7639/66 (folio 126); výřez 20_Kschier_1889.jpg",
+  "predek": 120
+ },
+ "N1284": {
+  "nadpis": "Theresia Kschierová, roz. Hellerová (121): úmrtí",
+  "stav": "D",
+  "text": "30. 6. 1893 Želízy 15 Theresia Kschier, vdova po Josefu Kschierovi, zapsáno 74 let (podle křtu 72), otok plic, pohřbena 2. 7.",
+  "zdroj": "ebad. 7639/84 (folio 162); výřez 20_Kschierová_1893.jpg",
+  "predek": 121
+ },
+ "N1285": {
+  "nadpis": "Děti Václava Duška a Anny Procházkové 1854–1858",
+  "stav": "P",
+  "text": "Chotělice 57: Václav * 22. 3. 1854 (podle poznámky z roku 1921 bez vyznání), Františka * 9. 5. 1856, Josef * 27. 5. 1858 (žil v březnu 1921, bez vyznání). Otec syn Františka Duška z Hrobičan 8, matka dcera Jana Procházky z č. 57 a Anny Chlubnové.",
+  "zdroj": "148-9 skeny 180, 188, 199",
+  "predek": 420
+ },
+ "N1286": {
+  "nadpis": "Děti Františka Procházky a Františky Hlaváčkové 1854–1860",
+  "stav": "D",
+  "text": "Chotělice 38: František * 14. 5. 1854 (křížek u jména), Jan * 14. 11. 1856, Václav * 30. 3. 1860 (křížek). Otec syn Jiřího Procházky z č. 10 a Anny Kopecké.",
+  "zdroj": "148-9 skeny 180, 191, 211",
+  "predek": 210
+ },
+ "N1287": {
+  "nadpis": "Děti Jana Kánského a Barbory Procházkové 1854–1859",
+  "stav": "P",
+  "text": "Chotělice 36: Josef Ignác * 31. 7. 1854, † 13. 11. 1923 Prasek; Jan Křtitel * 17. 6. 1856; František * 1. 1. 1859 (křížek); František * 29. 11. 1859, † 23. 2. 1865.",
+  "zdroj": "148-9 skeny 181, 189, 202, 209",
+  "predek": 420
+ },
+ "N1288": {
+  "nadpis": "Děti Jana Hochmala a Marie Vaníčkové 1855–1859",
+  "stav": "D",
+  "text": "František * 29. 5. 1855 Chotělice 5; Anna * 15. 9. 1857 Chotělice 44; Marie Magdalena * 20. 7. 1859 Chotělice 44. Matka dcera Františka Vaníčka z č. 56 a Anny Sušírové.",
+  "zdroj": "148-9 skeny 185, 195, 207",
+  "predek": 426
+ },
+ "N1289": {
+  "nadpis": "Děti Jana Machka a Doroty Procházkové",
+  "stav": "D",
+  "text": "Marie * 2. 7. 1856 Chotělice 55; František * 2. 9. 1858 Chotělice 37. Matka vdova po Františku Vaníčkovi, nemanželská dcera Anny Procházkové, dcery Václava Procházky.",
+  "zdroj": "148-9 skeny 189, 200",
+  "predek": 420
+ },
+ "N1290": {
+  "nadpis": "František Vaníček 1856",
+  "stav": "D",
+  "text": "16. 10. 1856 Chotělice 56 František, nemanželský syn Barbory Vaníčkové (213), dcery Františka Vaníčka a Anny Sušírové; tužkou dopsáno úmrtí 27. 10. 1856. Kmotrem Václav Dušek z č. 57 a Anna Jandíková.",
+  "zdroj": "148-9 sken 190 (s. 371–372)",
+  "predek": 213
+ },
+ "N1291": {
+  "nadpis": "Děti Josefa Procházky a Anny Vosáhlové",
+  "stav": "D",
+  "text": "Chotělice 24: Jan * 13. 8. 1857, Anna * 18. 6. 1859 (křížek u jména). Otec vysloužilý voják a nájemník, syn Jiřího Procházky a Anny Kopecké; matka dcera Václava Vosáhla ze Skochovic 14 a Magdaleny Štěpánkové z Červeněvsi.",
+  "zdroj": "148-9 skeny 195, 206",
+  "predek": 210
+ },
+ "N1292": {
+  "nadpis": "František a Josef Burešovi, synové Anny Procházkové",
+  "stav": "D",
+  "text": "František * 11. 2. 1857 Chotělice 25, oddán 22. 8. 1882 s Marií Smutnou, roz. Matějcovou z Lužce (* 29. 6. 1853); Josef * 1. 12. 1858 Chotělice 25. Oba uznáni sňatkem rodičů (kniha oddaných E, s. 128). Otec Václav Bureš.",
+  "zdroj": "148-9 skeny 192, 201",
+  "predek": 210
+ },
+ "N1293": {
+  "nadpis": "Františka Procházková a dvojčata 1857",
+  "stav": "P",
+  "text": "26. 5. 1857 Chotělice 57 dvojčata Anna a Dorota (u obou křížek), nemanželské dcery Františky, dcery Jana Procházky z č. 57 a Anny Chlubnové.",
+  "zdroj": "148-9 sken 194 (s. 379–380)",
+  "predek": 420
+ },
+ "N1294": {
+  "nadpis": "Antonín a Anna Kánských, děti Marie Procházkové",
+  "stav": "P",
+  "text": "Antonín * 2. 11. 1857 Chotělice 63; Anna * 27. 9. 1859 Chotělice 74, † 11. 3. 1864. Otec Josef Kánský, syn Františka z č. 3 a Barbory Pětivoké ze Smrkovic.",
+  "zdroj": "148-9 skeny 196, 208",
+  "predek": 420
+ },
+ "N1295": {
+  "nadpis": "Václav Flégr 1859 a rodné příjmení matky",
+  "stav": "D",
+  "text": "25. 6. 1859 Chotělice 46 Václav, otec Jan Flégr, syn Josefa Flégra a Anny Rosůlkové z Nevratic, matka Marie, dcera Františka Křoviny, baráčníka ze Starého Bydžova 50, a Barbory Vískové.",
+  "zdroj": "148-9 sken 207 (s. 405–406)",
+  "predek": 430
+ },
+ "N1296": {
+  "nadpis": "Antonie a Antonín, děti Barbory Flégrové",
+  "stav": "D",
+  "text": "Chotělice 46: Antonie * 28. 7. 1857 (křížek); Antonín * 6. 1. 1859, k otcovství se roku 1878 přihlásil František Bureš, domkář ze Smidar 181. Matka dcera Josefa Flégra a Anny Rosůlkové.",
+  "zdroj": "148-9 skeny 195, 202",
+  "predek": 430
+ },
+ "N1297": {
+  "nadpis": "Děti Františka zvaného Jan Čapka a Kateřiny Burešové",
+  "stav": "D",
+  "text": "Chotělice 60: František * 23. 10. 1856, † 3. 9. 1926; Josef * 23. 12. 1859, žil v březnu 1921 na Smíchově. Otec zapsán jako Jan, syn Josefa Čapka z č. 24 a Marie Cardové ze Lhoty.",
+  "zdroj": "148-9 skeny 191, 210",
+  "predek": 428
+ },
+ "N1298": {
+  "nadpis": "Barbora Čapková 1857",
+  "stav": "D",
+  "text": "25. 4. 1857 Chotělice 61 Barbora (křížek u jména), otec František Čapek, syn poklasného Františka z č. 1 a Barbory Rajchové, matka Marie Chaloupková.",
+  "zdroj": "148-9 sken 193 (s. 377–378)",
+  "predek": 426
+ },
+ "N1299": {
+  "nadpis": "Anna Draštíková 1858",
+  "stav": "D",
+  "text": "22. 8. 1858 Chotělice 56 Anna, dcera Františky Vaníčkové, dcery Františka z č. 56 a Anny Sušírové; otcem se přihlásil Václav Draštík ze Lhoty 40. Uznána sňatkem rodičů (kniha oddaných E, s. 145).",
+  "zdroj": "148-9 sken 200 (s. 391–392)",
+  "predek": 426
+ },
+ "N1300": {
+  "nadpis": "Josef Čapek z č. 47 × Marie Honcáková 1808",
+  "stav": "P",
+  "text": "15. 2. 1808 Josef Čapek z Chotělic (v rejstříku č. 38) × Marie, dcera Jana Honcáka z č. 24. Křty v č. 47: Marie * 10. 10. 1819 (otec syn zemřelého Jana), Františka * 30. 7. 1824, Marie * 4. 12. 1826; Václav † 10. 10. 1818 ve 14 dnech. Dům a otec Jan ukazují na Josefa * 1. 11. 1780. Zápis Čermák František 25. 6. 1822 v témže domě je nejspíš také Čapek.",
+  "zdroj": "148-12 sken 27; 148-7 sken 11; 148-15 sken 8",
+  "predek": 1712
+ },
+ "N1301": {
+  "nadpis": "Vnoučata Josefa Čapka z č. 47",
+  "stav": "P",
+  "text": "František Flégr z Třeměšnice × Barbora Čapková: Karel * 23. 8. 1854 Chotělice 38, † 19. 4. 1855. Josef Beneš, krejčí × Františka Čapková, Chotělice 47: Dorota * 7. 2. 1855, Františka * 24. 9. 1856, František * 15. 10. 1857, František * 16. 11. 1858, Cecilie * 1. 9. 1860 (u všech křížek). Vincenc Veselý, krejčí × Marie Čapková, Chotělice 6: Barbora * 21. 12. 1855, † 15. 2. 1863; Antonín * 17. 12. 1858. Matky jsou dcery Josefa Čapka a Marie Honzákové (Honcákové).",
+  "zdroj": "148-9 skeny 181, 184, 187, 190, 196, 201, 212",
+  "predek": 1712
+ },
+ "N1302": {
+  "nadpis": "Josef Křišpín 1792",
+  "stav": "D",
+  "text": "19. 1. 1792 Robousy 6 Josef, otec Josef Křišpín, sedlák, matka Dorota Erbanová z Robous 33.",
+  "zdroj": "70-12 sken 140 (s. 4)",
+  "predek": 1738
+ },
+ "N1303": {
+  "nadpis": "Jan Erban z č. 26, žena a syn",
+  "stav": "D",
+  "text": "Robousy 26: Jan Erban, sedlák, † 21. 7. 1837, 60 let; Ludmila Erbanová, selka, † 11. 9. 1828, 45 let; Josef, syn sedláka Jana Erbana, † 12. 8. 1828, 8 let. Věk Ludmily souhlasí s Ludmilou Budinovou (* asi 1783), ve stejném domě zemřel 1808 otec Josef Erban (870).",
+  "zdroj": "70-34 skeny 112, 113, 122",
+  "predek": 870
+ },
+ "N1304": {
+  "nadpis": "Anna Křišpínová 1830",
+  "stav": "P",
+  "text": "1. 3. 1830 Robousy 6 zemřela Anna, dcera sedláka Jana Křišpína, 3 roky.",
+  "zdroj": "70-34 sken 114 (s. 50)",
+  "predek": 1738
+ },
+ "N1305": {
+  "nadpis": "Cecilie Dušková × Jan Dejl 1882",
+  "stav": "P",
+  "text": "17. 1. 1882 Chotělice 57 Jan Dejl, služebný ve dvoře č. 25, * 15. 6. (?) 1856, nemanželský syn zemřelé Anny Dejlové z Chomutic 19 × Cecilie, * 20. 10. 1860, dcera Václava Duška z č. 57 a zemřelé Anny, dcery Jana Procházky z č. 57.",
+  "zdroj": "148-3628 sken 128 (s. 136)",
+  "predek": 420
+ },
+ "N1306": {
+  "nadpis": "Jan Bureš × Františka Řeháčková 1884",
+  "stav": "D",
+  "text": "3. 6. 1884 Jan Bureš, dělník v Chotělicích 7, * 7. 11. 1860, syn Václava Bureše a Anny Procházkové z č. 10 × Františka Řeháčková, * 4. 10. 1859, dcera zemřelého Františka Řeháčka z č. 26 a Anny Havelkové.",
+  "zdroj": "148-3628 sken 132 (s. 140)",
+  "predek": 210
+ },
+ "N1307": {
+  "nadpis": "Marie Malátová × Antonín Horáček 1886",
+  "stav": "D",
+  "text": "23. 2. 1886 Antonín Horáček, obuvník ve Smidarech 128, * 6. 6. (?) 1862, syn Antonína Horáčka ze Smidar 95 a Kristiny Brádlové z Roztok × Marie, * 21. 1. 1862 Chotělice 56, dcera Václava Maláta z č. 76 a Barbory Vaníčkové. Odkaz na křest: kniha H, s. 233.",
+  "zdroj": "148-3628 sken 135 (s. 143)",
+  "predek": 212
+ },
+ "N1308": {
+  "nadpis": "Josef Dušek × Josefa Serafínová 1886",
+  "stav": "P",
+  "text": "1. 6. 1886 Josef Dušek, dělník z Chotělic 56, * 27. 5. 1858, syn Václava Duška a Anny Procházkové × Josefa, * 20. 1. 1865, dcera Františka Serafína, nájemníka v Chotělicích 55, a Františky Hátlové z Újezda Sylvarova 37, okres Hořice.",
+  "zdroj": "148-3628 sken 135 (s. 143)",
+  "predek": 420
+ },
+ "N1309": {
+  "nadpis": "František Malát × Josefa Konečná 1888",
+  "stav": "D",
+  "text": "31. 1. 1888 František Malát, dělník v Chotělicích 76, * 9. 11. 1863 Chotělice, syn Václava Maláta a Barbory Vaníčkové × Josefa, * 23. 5. 1867 Veselská Lhota 24, dcera Jana Konečného, panského hlídače v Chotělicích 15, a Anny Vítkové z Volanic. Svědkové Václav Malát z č. 88 a Antonín Horáček, obuvník ve Smidarech 157. Odkaz na křest: kniha H, s. 241.",
+  "zdroj": "148-3628 sken 137 (s. 145)",
+  "predek": 212
+ },
+ "N1310": {
+  "nadpis": "Jakub Čipera (1716) – úmrtí",
+  "stav": "D",
+  "text": "12. 11. 1778 Osek 34 zemřel „Czipera Jacobus, Judex emeritus“, bývalý rychtář, 71 let, pohřben v Chroustově. Věk ukazuje na narození asi 1707, možný křest 28. 4. 1711 v Kněžicích je o čtyři roky mladší, a proto zůstává jen pravděpodobný.",
+  "zdroj": "190-3 sken 251 (list 248)",
+  "predek": 1716
+ },
+ "N1311": {
+  "nadpis": "Syn Josefa Čipery 1780",
+  "stav": "D",
+  "text": "17. 1. 1780 Osek 32 zemřel hned po narození syn Josefa Čipery, pokřtěný jen bábou.",
+  "zdroj": "190-3 sken 254 (list 251)",
+  "predek": 858
+ },
+ "N1312": {
+  "nadpis": "Martin Pavlásek (436) roku 1778",
+  "stav": "D",
+  "text": "20. 5. 1778 Dvořiště 1 zemřela Kateřina, dcera Martina Pavláska, 4 měsíce a 7 dní. Martin byl tedy ženatý nejpozději roku 1777 a už tehdy žil v č. 1.",
+  "zdroj": "190-3 sken 250 (list 247)",
+  "predek": 436
+ },
+ "N1313": {
+  "nadpis": "Dorota Nepimachová × Jan Sládek 1778",
+  "stav": "D",
+  "text": "11. 10. 1778 Jan Sládek, syn Václava Sládka z Chroustova 16 × Dorota, dcera Jana Nepimacha z Chroustova.",
+  "zdroj": "190-3 sken 201 (list 198)",
+  "predek": 1718
+ },
+ "N1314": {
+  "nadpis": "Václav Sládek × Anna Valentová 1771",
+  "stav": "P",
+  "text": "6. 6. 1771 Václav, syn zemřelého Tobiáše Sládka ze Starého Bydžova, v Dymokurech 1 × Anna, dcera zemřelého Václava Valenty z Oseka, Žlunice 46.",
+  "zdroj": "190-3 sken 189 (list 186)",
+  "predek": 6840
+ },
+ "N1318": {
+  "nadpis": "Josef Michek (Mifek) 1793",
+  "stav": "D",
+  "text": "18. 6. 1793 Milíčeves 21 pokřtěn Josef, otec baráčník Jan Michek, matka Dorota rozená Bučková. Syn z druhého manželství Jana Mifka st. (864).",
+  "zdroj": "112-2 sken 83 (s. 11)",
+  "predek": 864
+ },
+ "N1319": {
+  "nadpis": "Martin Pavlásek (436): křest 1746",
+  "stav": "P",
+  "text": "16. 10. 1746 Dvořiště pokřtěn Martin, otec Matěj Pavlásek, matka Marie; kmotr Jan Havránek, svědci Jan Sehnal a Marie, manželka Jiřího Berana. V rejstříku křtů 1698–1761 je z Dvořiště ještě jen starší Martin z doby kolem roku 1729 (list 183); věkem k otci dětí z let 1778 a 1791 sedí lépe tento.",
+  "zdroj": "190-2 sken 279 (list 276)",
+  "predek": 436
+ },
+ "N1320": {
+  "nadpis": "Dorota Pavlásková 1744",
+  "stav": "D",
+  "text": "12. 6. 1744 Dvořiště pokřtěna Dorota, otec Matěj Pavlásek, matka Marie; kmotra Kateřina, manželka Jana Sehnala. Dne 22. 1. 1769 se provdala za Martina Moravce z Kněžic (190-3 sken 184).",
+  "zdroj": "190-2 sken 268 (list 265)",
+  "predek": 872
+ },
+ "N1321": {
+  "nadpis": "Josef Pavlásek, rychtář ve Dvořišti: křest 1731",
+  "stav": "D",
+  "text": "14. 3. 1731 Dvořiště pokřtěn Josef, otec Václav Pavlásek, matka Kateřina. Věk souhlasí s rychtářem Josefem, kterému bylo roku 1769 38 let. Pro muže ženatého už před rokem 1778 je jako otec příliš mladý, a proto z kandidátů na otce Martina (436) vypadává.",
+  "zdroj": "190-2 sken 200 (list 197v)",
+  "predek": 436
+ },
+ "N1322": {
+  "nadpis": "Václav Nepimach 1746",
+  "stav": "D",
+  "text": "28. 9. 1746 Chroustov pokřtěn Václav, otec Jan Nepimach, matka Anna; kmotr Jan Příhoda.",
+  "zdroj": "190-2 sken 279 (list 275v)",
+  "predek": 1718
+ },
+ "N1323": {
+  "nadpis": "Jan Nepimach ml. 1748",
+  "stav": "D",
+  "text": "3. 4. 1748 Chroustov pokřtěn Jan, otec Jan Nepimach, matka Anna; kmotr Jan Příhoda. Rok plyne z pořadí listů (list 277 = leden 1747). Starší Jan z roku 1744 tedy nejspíš zemřel malý.",
+  "zdroj": "190-2 sken 288 (list 284)",
+  "predek": 1718
+ },
+ "N1324": {
+  "nadpis": "Dorota, žena Martina Pavláska",
+  "stav": "P",
+  "text": "Matkou dětí Martina Pavláska v Dvořišti 1 je v letech 1775–1778 Dorota: Josef 10. 9. 1775, Kateřina 23. 12. 1776, Kateřina 23. 1. 1778 (u ní otec baráčník). Rejstřík je z pozdějšího opisu s rodiči. Stejná Dorota je nejspíš i matkou Josefa asi 1791 (218), potvrdí to jeho křest v knize 190-7. Oddáni byli před zářím 1775.",
+  "zdroj": "190-3 sken 152 vpravo (rejstřík, písmeno P)",
+  "predek": 437
+ },
+ "N1325": {
+  "nadpis": "Josef a Kateřina Pavláskovi 1775 a 1776",
+  "stav": "P",
+  "text": "Děti Martina Pavláska a Doroty, Dvořiště 1: Josef * 10. 9. 1775, Kateřina * 23. 12. 1776. Jméno obou dostalo později další dítě (Kateřina 1778, Josef asi 1791), oba tedy nejspíš zemřeli malí.",
+  "zdroj": "190-3 sken 152 vpravo (rejstřík, písmeno P)",
+  "predek": 436
+ },
+ "N1326": {
+  "nadpis": "Alžběta Pavlásková 1739",
+  "stav": "D",
+  "text": "31. 5. 1739 Dvořiště pokřtěna Alžběta, otec Matěj Pavlásek, matka Marie; kmotři Kateřina, žena Jana Sehnala, a Marie Beranová. Rok plyne z pořadí listů (list 224 = červen 1736, list 251 = prosinec 1741). Kmotra Beranová je i u dalších dětí Matěje. Nejspíš ona je svobodná matka Václava, křest 6. 10. 1765 Dvořiště (rejstřík 190-3 sken 151, P).",
+  "zdroj": "190-2 sken 242 (list 239)",
+  "predek": 872
+ },
+ "N1327": {
+  "nadpis": "Barbora Pavlásková 1741",
+  "stav": "D",
+  "text": "3. 12. 1741 Dvořiště pokřtěna Barbora, otec Matěj Pavlásek, matka Marie; kmotři Marie, žena Jiřího Berana, a Kateřina, žena Jana Sehnala.",
+  "zdroj": "190-2 sken 254 (list 251)",
+  "predek": 872
+ },
+ "N1328": {
+  "nadpis": "Rozina Pavlásková 1748",
+  "stav": "D",
+  "text": "18. 7. 1748 Dvořiště pokřtěna Rozina, otec Matěj Pavlásek, matka Marie; kmotra Marie, žena Jiřího Berana. Rok plyne z pořadí listů. Nejspíš ona je svobodná matka Kateřiny * 4. 7. 1778 ve Žlunicích, u níž rejstřík uvádí ‚z Dvořiště‘ (190-3 sken 152, P).",
+  "zdroj": "190-2 sken 289 (list 285)",
+  "predek": 872
+ },
+ "N1329": {
+  "nadpis": "Anna Nepimachová 1749",
+  "stav": "D",
+  "text": "24. 7. Chroustov pokřtěna Anna, otec Jan Nepimach, matka Anna; kmotra Anna, žena Jana Příhody. Rok 1749 plyne z pořadí listů (list 285 = červenec 1748).",
+  "zdroj": "190-2 sken 296 (list 292)",
+  "predek": 1718
+ },
+ "N1330": {
+  "nadpis": "Dorota Nepimachová 1760, křest",
+  "stav": "D",
+  "text": "4. 11. 1760 Chroustov pokřtěna Dorota, otec Jan Nepimach, matka Anna; kmotra Anna Novozámská. Při svatbě s Janem Sládkem 11. 10. 1778 jí bylo necelých 18 let.",
+  "zdroj": "190-2 sken 334 (list 330)",
+  "predek": 1718
+ },
+ "N1331": {
+  "nadpis": "Jan Jahoda z Chroustova, dva možné křty",
+  "stav": "P",
+  "text": "Pro předka 438 jsou v Chroustově dva křty: Jan 3. 7. 1764, rodiče Augustin a Anna, a Jan 28. 3. 1771 v č. 10, rodiče Václav, sedlák, a Dorota (zapsán jako Johann). Rozhodne až jeho úmrtí s věkem nebo svatba s otcem. Doroty Polejové v Dvořišti: 11. 5. 1762 a 13. 2. 1775 (Matěj a Alžběta, č. 11), 11. 4. 1767 (Jan a Ludmila), 12. 1. 1770 (Jan a Dorota).",
+  "zdroj": "190-3 skeny 136, 137, 150, 151, 152 (rejstřík)",
+  "predek": 438
+ },
+ "N1332": {
+  "nadpis": "Václav, Jan a Josef Pavláskovi 1779–1784",
+  "stav": "P",
+  "text": "Další děti Martina Pavláska a Doroty, Dvořiště 1: Václav * 25. 7. 1779, Jan * 31. 12. 1781 (otec baráčník), Josef * 25. 3. 1784. Josefů je v rodině víc: předek 218 měl při svatbě 30. 7. 1816 25 let, narodil se tedy asi 1791, a rejstřík 190-5381 (sken 38) uvádí v Dvořišti 1 křest Josefa na s. 2 oddílu od roku 1788. Věk při svatbě ale může být nepřesný, rozhodne křest v knize 190-7. Tamtéž jsou v č. 1 i křty Kateřiny, Matěje, dvou Barbor a Františka.",
+  "zdroj": "190-3 sken 153 (rejstřík, písmeno P)",
+  "predek": 436
+ },
+ "N1333": {
+  "nadpis": "Děti Jana Sládka a Doroty Nepimachové",
+  "stav": "P",
+  "text": "Chroustov 16, otec Jan Sládek, sedlák, matka Dorota: Jan * 20. 1. 1782, Anna * 19. 3. 1784. Dům 16 souhlasí se svatbou 11. 10. 1778.",
+  "zdroj": "190-3 sken 160 vpravo a 161 vlevo (rejstřík, písmeno S)",
+  "predek": 1718
  }
 }

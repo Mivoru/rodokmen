@@ -1245,12 +1245,18 @@
   "generace": 7,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1825 (32 let při svatbě 1857)",
+   "rok": 1825,
+   "typ": "asi"
+  },
   "umrti": null,
   "popis": "baráčník, Chotělice 76",
   "stav": "D",
   "prameny": "",
-  "nalezy": [],
+  "nalezy": [
+   "N1259"
+  ],
   "povolani": [
    "baráčník"
   ],
@@ -1258,8 +1264,7 @@
    "Chotělice"
   ],
   "prijmeni": "Malát",
-  "rokRazeni": 1829,
-  "rokOdhad": true,
+  "rokRazeni": 1825,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -1283,7 +1288,9 @@
   "popis": "",
   "stav": "D",
   "prameny": "10376/076",
-  "nalezy": [],
+  "nalezy": [
+   "N1259"
+  ],
   "povolani": [],
   "mista": [
    "Chotělice"
@@ -1348,12 +1355,19 @@
    "typ": "přesně",
    "datum": "1809-09-07"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "30. 3. 1876 Chotělice 71, zapsáno 73 let",
+   "rok": 1876,
+   "typ": "přesně",
+   "datum": "1876-03-30",
+   "misto": "Chotělice"
+  },
   "popis": "z Chotělic 31",
   "stav": "D",
   "prameny": "148-12 skeny 163 a 168 (vdova po Josefu Giranovi); křest 57-1 sken 204 (f. 214v)",
   "nalezy": [
-   "N872"
+   "N872",
+   "N1212"
   ],
   "povolani": [],
   "mista": [
@@ -1893,7 +1907,9 @@
   "popis": "pastevec, Žantov 6",
   "stav": "D",
   "prameny": "",
-  "nalezy": [],
+  "nalezy": [
+   "N1259"
+  ],
   "povolani": [
    "pastýř a pastevec"
   ],
@@ -1901,7 +1917,7 @@
    "Žantov"
   ],
   "prijmeni": "Malát",
-  "rokRazeni": 1801,
+  "rokRazeni": 1797,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -1919,14 +1935,16 @@
   "umrti": null,
   "popis": "ze Žantova",
   "stav": "D",
-  "prameny": "v zápisu 1848 snad Marie, ověřit",
-  "nalezy": [],
+  "prameny": "148-13 sken 64: při svatbě syna 1857 psaná Marie, stejně snad i 1848; jinde Magdalena",
+  "nalezy": [
+   "N1259"
+  ],
   "povolani": [],
   "mista": [
    "Žantov"
   ],
   "prijmeni": "Vosáhlová",
-  "rokRazeni": 1801,
+  "rokRazeni": 1797,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -2243,15 +2261,16 @@
    "misto": "Robousy"
   },
   "umrti": {
-   "text": "před 12. 4. 1827",
-   "rok": 1827,
-   "typ": "před"
+   "text": "mezi 24. 10. 1807 a 12. 4. 1827, nejspíš před 19. 8. 1811 (P)",
+   "rok": 1807,
+   "typ": "mezi"
   },
   "popis": "baráčník, Robousy 14",
   "stav": "D",
   "prameny": "112-3 sken 31, děd při křtu vnuka; svatba v originálu 70-32 sken 73 (s. 138); křest 70-20 sken 42 (s. 77)",
   "nalezy": [
-   "N610"
+   "N610",
+   "N1238"
   ],
   "povolani": [
    "baráčník"
@@ -2285,7 +2304,8 @@
   "stav": "D",
   "prameny": "112-3 sken 31; svatba v originálu 70-32 sken 73 (s. 138); křest 70-20 sken 29 (s. 50)",
   "nalezy": [
-   "N614"
+   "N614",
+   "N1238"
   ],
   "povolani": [],
   "mista": [
@@ -2305,7 +2325,13 @@
   "generace": 8,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš křest 16. 10. 1746 Dvořiště (P)",
+   "rok": 1746,
+   "typ": "asi",
+   "datum": "1746-10-16",
+   "misto": "Dvořiště"
+  },
   "umrti": {
    "text": "nejspíš po 30. 7. 1816",
    "rok": 1816,
@@ -2314,7 +2340,11 @@
   "popis": "baráčník, Dvořiště 1",
   "stav": "D",
   "prameny": "190-9 sken 39, otec ženicha Josefa",
-  "nalezy": [],
+  "nalezy": [
+   "N1312",
+   "N1319",
+   "N1321"
+  ],
   "povolani": [
    "baráčník"
   ],
@@ -2322,8 +2352,7 @@
    "Dvořiště"
   ],
   "prijmeni": "Pavlásek",
-  "rokRazeni": 1763,
-  "rokOdhad": true,
+  "rokRazeni": 1746,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -2346,7 +2375,9 @@
   "popis": "baráčník, Dvořiště 13 (jinde 12)",
   "stav": "D",
   "prameny": "190-5 sken 91, děd při křtu vnuka; 190-9 skeny 39, 40",
-  "nalezy": [],
+  "nalezy": [
+   "N1331"
+  ],
   "povolani": [
    "baráčník"
   ],
@@ -4952,17 +4983,22 @@
    "misto": "Kněžice"
   },
   "umrti": {
-   "text": "po srpnu 1775",
-   "rok": 1775,
-   "typ": "po"
+   "text": "12. 11. 1778 Osek 34, 71 let",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-11-12",
+   "misto": "Osek 34"
   },
-  "popis": "Osek 32",
+  "popis": "rychtář v Oseku, Osek 32 a 34",
   "stav": "D",
   "prameny": "190-3 sken 197, otec ženicha Josefa",
   "nalezy": [
-   "N1022"
+   "N1022",
+   "N1310"
   ],
-  "povolani": [],
+  "povolani": [
+   "rychtář"
+  ],
   "mista": [
    "Kněžice",
    "Osek"
@@ -5105,7 +5141,8 @@
    "N807",
    "N808",
    "N836",
-   "N843"
+   "N843",
+   "N1210"
   ],
   "povolani": [
    "šenkýř"
@@ -6294,8 +6331,8 @@
   "vetev": 27,
   "narozeni": null,
   "umrti": {
-   "text": "po 1713",
-   "rok": 1713,
+   "text": "po listopadu 1716",
+   "rok": 1716,
    "typ": "po"
   },
   "popis": "Robousy",
@@ -6303,14 +6340,16 @@
   "prameny": "70-16 sken 242 (s. 20), otec při křtu dvojčat Josefa a Zuzany",
   "nalezy": [
    "N1126",
-   "N1173"
+   "N1173",
+   "N1243",
+   "N1250"
   ],
   "povolani": [],
   "mista": [
    "Robousy"
   ],
   "prijmeni": "Erban",
-  "rokRazeni": 1687,
+  "rokRazeni": 1682,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -6330,14 +6369,15 @@
   "stav": "P",
   "prameny": ", rodné příjmení neznámé; 70-16 sken 242 (s. 20)",
   "nalezy": [
-   "N1173"
+   "N1173",
+   "N1243"
   ],
   "povolani": [],
   "mista": [
    "Robousy"
   ],
   "prijmeni": "Dorota",
-  "rokRazeni": 1687,
+  "rokRazeni": 1682,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -8376,11 +8416,19 @@
    "datum": "1817-04-03",
    "misto": "Želízy"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "4. 2. 1889 Želízy 15, zapsáno 73 let",
+   "rok": 1889,
+   "typ": "přesně",
+   "datum": "1889-02-04",
+   "misto": "Želízy"
+  },
   "popis": "Želízy 15",
   "stav": "D",
   "prameny": "ebad. 7617/90",
-  "nalezy": [],
+  "nalezy": [
+   "N1283"
+  ],
   "povolani": [],
   "mista": [
    "Želízy"
@@ -8406,11 +8454,19 @@
    "datum": "1821-03-04",
    "misto": "Želízy"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "30. 6. 1893 Želízy 15, zapsáno 74 let",
+   "rok": 1893,
+   "typ": "přesně",
+   "datum": "1893-06-30",
+   "misto": "Želízy"
+  },
   "popis": "",
   "stav": "D",
   "prameny": "ebad. 7617/93; vdávala se v 15 letech",
-  "nalezy": [],
+  "nalezy": [
+   "N1284"
+  ],
   "povolani": [],
   "mista": [
    "Želízy"
@@ -8430,9 +8486,9 @@
   "linie": "ksir",
   "vetev": 30,
   "narozeni": {
-   "text": "nejspíš 31. 12. 1828 Vehlovice",
+   "text": "31. 12. 1828 Vehlovice 81",
    "rok": 1828,
-   "typ": "asi",
+   "typ": "přesně",
    "datum": "1828-12-31"
   },
   "umrti": {
@@ -8445,7 +8501,8 @@
   "prameny": "",
   "nalezy": [
    "N1167",
-   "N1166"
+   "N1166",
+   "N1282"
   ],
   "povolani": [
    "domkář"
@@ -10662,19 +10719,21 @@
   },
   "umrti": null,
   "popis": "",
-  "stav": "P",
+  "stav": "D",
   "prameny": "",
   "nalezy": [
-   "8"
+   "8",
+   "N1253"
   ],
   "povolani": [],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Procházka",
   "rokRazeni": 1824,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "prjo",
@@ -10692,20 +10751,24 @@
    "misto": "Chotělice"
   },
   "umrti": null,
-  "popis": "",
-  "stav": "P",
+  "popis": "vysloužilý voják",
+  "stav": "D",
   "prameny": "",
   "nalezy": [
-   "8"
+   "8",
+   "N1254"
   ],
-  "povolani": [],
+  "povolani": [
+   "voják"
+  ],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Procházka",
   "rokRazeni": 1826,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "pran",
@@ -10728,11 +10791,13 @@
   "prameny": "",
   "nalezy": [
    "9",
-   "13"
+   "13",
+   "N1255"
   ],
   "povolani": [],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Procházková",
   "rokRazeni": 1831,
@@ -10817,22 +10882,30 @@
   "generace": 6,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
+  "narozeni": {
+   "text": "10. 2. 1829 Žlunice",
+   "rok": 1829,
+   "typ": "přesně",
+   "datum": "1829-02-10",
+   "misto": "Žlunice"
+  },
   "umrti": null,
   "popis": "obyvatel v Chotělicích, dělník; syn baráčníka Františka Bureše a Anny Zdeňkové",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "13"
+   "13",
+   "N1255"
   ],
   "prizeny": true,
   "povolani": [],
   "mista": [
-   "Chotělice"
+   "Žlunice",
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Bureš",
-  "rokRazeni": 1831,
-  "rokOdhad": true,
+  "rokRazeni": 1829,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -10929,7 +11002,7 @@
    "datum": "1868-10-11",
    "misto": "Chotělice"
   },
-  "popis": "podruhyně, svobodná; nejspíš matka nemanželských dětí Doroty a Josefa",
+  "popis": "podruhyně, svobodná; matka nemanželské Doroty, nejspíš i Josefa",
   "stav": "D",
   "prameny": "",
   "nalezy": [
@@ -10963,9 +11036,11 @@
    "typ": "asi"
   },
   "umrti": {
-   "text": "po 11. 1. 1842",
-   "rok": 1842,
-   "typ": "po"
+   "text": "18. 3. 1877 Chotělice 57, 80 let",
+   "rok": 1877,
+   "typ": "přesně",
+   "datum": "1877-03-18",
+   "misto": "Chotělice"
   },
   "popis": "krejčí a baráčník, Chotělice 57; příbuzenství je pravděpodobné, křest chybí",
   "stav": "P",
@@ -10973,7 +11048,8 @@
   "nalezy": [
    "41",
    "42",
-   "43"
+   "43",
+   "N1218"
   ],
   "povolani": [
    "krejčí",
@@ -11185,32 +11261,38 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1818",
-   "rok": 1818,
-   "typ": "asi"
+   "text": "2. 7. 1819",
+   "rok": 1819,
+   "typ": "přesně",
+   "datum": "1819-07-02"
   },
   "umrti": {
-   "text": "po 3. 2. 1850",
-   "rok": 1850,
-   "typ": "po"
+   "text": "17. 7. 1880 Chotělice 37, 61 let",
+   "rok": 1880,
+   "typ": "přesně",
+   "datum": "1880-07-17",
+   "misto": "Chotělice"
   },
-  "popis": "podruhyně",
-  "stav": "P",
+  "popis": "podruhyně; dvakrát vdaná",
+  "stav": "D",
   "prameny": "",
   "nalezy": [
    "46",
-   "49"
+   "49",
+   "N1223",
+   "N1257"
   ],
   "povolani": [
    "podruh"
   ],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Procházková",
-  "rokRazeni": 1818,
+  "rokRazeni": 1819,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "p5jos",
@@ -11256,12 +11338,19 @@
    "rok": 1792,
    "typ": "asi"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "6. 9. 1854 Chotělice 55",
+   "rok": 1854,
+   "typ": "přesně",
+   "datum": "1854-09-06",
+   "misto": "Chotělice"
+  },
   "popis": "baráčník z Chotělic 37, vdovec; syn jiného Jana Vaníčka než předek",
-  "stav": "P",
+  "stav": "D",
   "prameny": "",
   "nalezy": [
-   "46"
+   "46",
+   "N1257"
   ],
   "prizeny": true,
   "povolani": [
@@ -11273,7 +11362,7 @@
   "prijmeni": "Vaníček",
   "rokRazeni": 1792,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "p6fr",
@@ -11315,16 +11404,23 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1802",
-   "rok": 1802,
+   "text": "asi květen 1801 (věk při úmrtí)",
+   "rok": 1801,
    "typ": "asi"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "20. 1. 1882 Chotělice 57, 80 let",
+   "rok": 1882,
+   "typ": "přesně",
+   "datum": "1882-01-20",
+   "misto": "Chotělice"
+  },
   "popis": "dcera baráčníka Jana Chlubny z Chotělic",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "41"
+   "41",
+   "N1218"
   ],
   "prizeny": true,
   "povolani": [],
@@ -11332,7 +11428,7 @@
    "Chotělice"
   ],
   "prijmeni": "Chlubnová",
-  "rokRazeni": 1802,
+  "rokRazeni": 1801,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -11452,12 +11548,19 @@
    "datum": "1830-03-04",
    "misto": "Chotělice"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "26. 2. 1877 Chotělice 57, 48 let",
+   "rok": 1877,
+   "typ": "přesně",
+   "datum": "1877-02-26",
+   "misto": "Chotělice"
+  },
   "popis": "",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "45"
+   "45",
+   "N1219"
   ],
   "povolani": [],
   "mista": [
@@ -11799,7 +11902,8 @@
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "57"
+   "57",
+   "N1280"
   ],
   "prizeny": true,
   "povolani": [
@@ -14324,8 +14428,8 @@
    "misto": "Chotělice"
   },
   "umrti": {
-   "text": "po 21. 1. 1879",
-   "rok": 1879,
+   "text": "po 27. 12. 1880",
+   "rok": 1880,
    "typ": "po"
   },
   "popis": "tkadlec a domkář, Chotělice 8",
@@ -14598,12 +14702,19 @@
    "datum": "1819-04-03",
    "misto": "Chotělice"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "27. 12. 1880 Chotělice 8, 61 let",
+   "rok": 1880,
+   "typ": "přesně",
+   "datum": "1880-12-27",
+   "misto": "Chotělice"
+  },
   "popis": "dcera poklasného Františka Čapka",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "132"
+   "132",
+   "N1221"
   ],
   "prizeny": true,
   "povolani": [],
@@ -14642,11 +14753,13 @@
   "prameny": "",
   "nalezy": [
    "141",
-   "145"
+   "145",
+   "N1261"
   ],
   "povolani": [],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Vaníček",
   "rokRazeni": 1841,
@@ -14810,9 +14923,10 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi říjen 1851 Chotělice",
+   "text": "7. 10. 1851 Chotělice 8",
    "rok": 1851,
-   "typ": "asi",
+   "typ": "přesně",
+   "datum": "1851-10-07",
    "misto": "Chotělice"
   },
   "umrti": {
@@ -14825,7 +14939,8 @@
   "prameny": "",
   "nalezy": [
    "144",
-   "146"
+   "146",
+   "N1273"
   ],
   "povolani": [],
   "mista": [
@@ -15027,11 +15142,13 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N900"
+   "N900",
+   "N1258"
   ],
   "povolani": [],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Vaníčková",
   "rokRazeni": 1830,
@@ -15093,11 +15210,13 @@
   "prameny": "",
   "nalezy": [
    "64",
-   "65"
+   "65",
+   "N1260"
   ],
   "povolani": [],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Vaníčková",
   "rokRazeni": 1836,
@@ -15150,16 +15269,19 @@
    "misto": "Chotělice"
   },
   "umrti": {
-   "text": "mezi 29. 10. 1872 a 11. 11. 1875",
-   "rok": 1872,
-   "typ": "mezi"
+   "text": "3. 5. 1875 Chotělice 56, 28 let",
+   "rok": 1875,
+   "typ": "přesně",
+   "datum": "1875-05-03",
+   "misto": "Chotělice"
   },
-  "popis": "zemřela asi ve 26 až 28 letech",
+  "popis": "zemřela na tuberkulózu plic",
   "stav": "D",
   "prameny": "",
   "nalezy": [
    "66",
-   "68"
+   "68",
+   "N1213"
   ],
   "povolani": [],
   "mista": [
@@ -15186,15 +15308,18 @@
    "misto": "Chotělice"
   },
   "umrti": {
-   "text": "po 27. 11. 1875",
-   "rok": 1875,
-   "typ": "po"
+   "text": "2. 2. 1881 Chotělice 87, 31 let",
+   "rok": 1881,
+   "typ": "přesně",
+   "datum": "1881-02-02",
+   "misto": "Chotělice"
   },
-  "popis": "vdala se za vdovce po sestře Antonii",
+  "popis": "vdala se za vdovce po sestře Antonii; zemřela na zánět plic po předčasném porodu",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "67"
+   "67",
+   "N1214"
   ],
   "povolani": [],
   "mista": [
@@ -15225,17 +15350,20 @@
    "datum": "1868-10-11",
    "misto": "Chotělice"
   },
-  "popis": "dělník a nájemník z Chotělic; zemřel na tuberkulózu",
+  "popis": "ze Smidarské Lhoty, syn Jana Draštíka a Anny Čermákové; dělník a nájemník v Chotělicích; zemřel na tuberkulózu",
   "stav": "D",
   "prameny": "",
   "nalezy": [
    "65",
-   "N912"
+   "N912",
+   "N1260"
   ],
   "prizeny": true,
   "povolani": [],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidarská Lhota",
+   "Smidary"
   ],
   "prijmeni": "Draštík",
   "rokRazeni": 1836,
@@ -15287,12 +15415,19 @@
    "datum": "1850-08-04",
    "misto": "Chotělice"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "28. 7. 1883 Chotělice 34, 32 let",
+   "rok": 1883,
+   "typ": "přesně",
+   "datum": "1883-07-28",
+   "misto": "Chotělice"
+  },
   "popis": "dělník z Chotělic",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "66"
+   "66",
+   "N1235"
   ],
   "prizeny": true,
   "povolani": [],
@@ -17476,15 +17611,16 @@
    "misto": "Chotělice"
   },
   "umrti": {
-   "text": "po 6. 5. 1841",
+   "text": "mezi 6. 5. 1841 a 6. 2. 1853",
    "rok": 1841,
-   "typ": "po"
+   "typ": "mezi"
   },
   "popis": "zedník a voják od vojenského povozu",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "69"
+   "69",
+   "N1265"
   ],
   "povolani": [
    "zedník",
@@ -17582,12 +17718,14 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "69"
+   "69",
+   "N1265"
   ],
   "prizeny": true,
   "povolani": [],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Doležalová",
   "rokRazeni": 1817,
@@ -18270,11 +18408,13 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "170"
+   "170",
+   "N1263"
   ],
   "povolani": [],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Čapková",
   "rokRazeni": 1823,
@@ -18360,16 +18500,27 @@
    "datum": "1829-01-31",
    "misto": "Chotělice"
   },
-  "umrti": null,
-  "popis": "",
+  "umrti": {
+   "text": "2. 3. 1884 Chotělice 51, 55 let",
+   "rok": 1884,
+   "typ": "přesně",
+   "datum": "1884-03-02",
+   "misto": "Chotělice"
+  },
+  "popis": "baráčník, Chotělice 24, později 51, zvaný Jan",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "169"
+   "169",
+   "N1236",
+   "N1264"
   ],
-  "povolani": [],
+  "povolani": [
+   "baráčník"
+  ],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Čapek",
   "rokRazeni": 1829,
@@ -18396,11 +18547,13 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "169"
+   "169",
+   "N1270"
   ],
   "povolani": [],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Čapková",
   "rokRazeni": 1831,
@@ -20127,12 +20280,17 @@
    "datum": "1744-04-02",
    "misto": "Chroustov"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "nejspíš před dubnem 1748",
+   "rok": 1748,
+   "typ": "před"
+  },
   "popis": "",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "303"
+   "303",
+   "N1323"
   ],
   "povolani": [],
   "mista": [
@@ -20381,8 +20539,8 @@
    "datum": "1799-07-28"
   },
   "umrti": {
-   "text": "po 17. 5. 1877",
-   "rok": 1877,
+   "text": "po 21. 1. 1883",
+   "rok": 1883,
    "typ": "po"
   },
   "popis": "při křtu syna 1844 je jako její matka psaná Hošková, podle věku je ale z prvního manželství",
@@ -20478,18 +20636,25 @@
   "generace": 7,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1802 (věk při úmrtí)",
+   "rok": 1802,
+   "typ": "asi"
+  },
   "umrti": {
-   "text": "po 17. 5. 1877",
-   "rok": 1877,
-   "typ": "po"
+   "text": "21. 1. 1883 Chotělice 84, 81 let",
+   "rok": 1883,
+   "typ": "přesně",
+   "datum": "1883-01-21",
+   "misto": "Chotělice"
   },
   "popis": "baráčník, podle jednoho zápisu švec, Chotělice 46",
   "stav": "D",
   "prameny": "",
   "nalezy": [
    "73",
-   "74"
+   "74",
+   "N1233"
   ],
   "prizeny": true,
   "povolani": [
@@ -20500,8 +20665,7 @@
    "Chotělice"
   ],
   "prijmeni": "Flégr",
-  "rokRazeni": 1799,
-  "rokOdhad": true,
+  "rokRazeni": 1802,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -20550,8 +20714,8 @@
   "vetev": 26,
   "narozeni": null,
   "umrti": {
-   "text": "po 26. 3. 1843",
-   "rok": 1843,
+   "text": "po 4. 1. 1853",
+   "rok": 1853,
    "typ": "po"
   },
   "popis": "",
@@ -20563,7 +20727,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Flégrová",
-  "rokRazeni": 1827,
+  "rokRazeni": 1830,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -21550,18 +21714,23 @@
    "misto": "Robousy"
   },
   "umrti": {
-   "text": "po 20. 11. 1803",
-   "rok": 1803,
-   "typ": "po"
+   "text": "21. 7. 1837 Robousy 26, 60 let",
+   "rok": 1837,
+   "typ": "přesně",
+   "datum": "1837-07-21",
+   "misto": "Robousy"
   },
-  "popis": "může jít o dva bratry téhož jména",
+  "popis": "sedlák, Robousy 26; může jít o dva bratry téhož jména",
   "stav": "D",
   "prameny": "",
   "nalezy": [
    "189",
-   "N609"
+   "N609",
+   "N1303"
   ],
-  "povolani": [],
+  "povolani": [
+   "sedlák"
+  ],
   "mista": [
    "Robousy"
   ],
@@ -21714,12 +21883,19 @@
    "rok": 1783,
    "typ": "asi"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "11. 9. 1828 Robousy 26, 45 let",
+   "rok": 1828,
+   "typ": "přesně",
+   "datum": "1828-09-11",
+   "misto": "Robousy"
+  },
   "popis": "dcera familianta Jana Budiny ze Dvorců 10",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "189"
+   "189",
+   "N1303"
   ],
   "prizeny": true,
   "povolani": [],
@@ -23885,26 +24061,31 @@
   "generace": 9,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš křest 30. 1. 1736 Podůlší",
+   "rok": 1736,
+   "typ": "asi",
+   "datum": "1736-01-30"
+  },
   "umrti": {
    "text": "po listopadu 1772",
    "rok": 1772,
    "typ": "po"
   },
-  "popis": "šenkýř, Podůlší; matka není doložena, může to být i Ludmila",
+  "popis": "šenkýř, Podůlší",
   "stav": "P",
   "prameny": "",
   "nalezy": [
    "N722",
-   "N731"
+   "N731",
+   "N1210"
   ],
   "povolani": [
    "šenkýř"
   ],
   "mista": [],
   "prijmeni": "Ždárský",
-  "rokRazeni": 1731,
-  "rokOdhad": true,
+  "rokRazeni": 1736,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -23944,23 +24125,28 @@
   "generace": 9,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš křest 24. 8. 1738 Podůlší",
+   "rok": 1738,
+   "typ": "asi",
+   "datum": "1738-08-24"
+  },
   "umrti": {
    "text": "po 13. 2. 1765",
    "rok": 1765,
    "typ": "po"
   },
-  "popis": "Podůlší; matka není doložena, může to být i Ludmila",
+  "popis": "Podůlší",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N761"
+   "N761",
+   "N1210"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Ždárský",
-  "rokRazeni": 1731,
-  "rokOdhad": true,
+  "rokRazeni": 1738,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -24200,7 +24386,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Soukupová(?)",
-  "rokRazeni": 1731,
+  "rokRazeni": 1736,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -24251,7 +24437,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Pospíšilová",
-  "rokRazeni": 1731,
+  "rokRazeni": 1738,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -24428,7 +24614,8 @@
   "nalezy": [
    "N698",
    "N709",
-   "N751"
+   "N751",
+   "N1242"
   ],
   "povolani": [
    "sedlák"
@@ -24519,14 +24706,23 @@
    "datum": "1766-03-25",
    "misto": "Robousy"
   },
-  "umrti": null,
-  "popis": "",
+  "umrti": {
+   "text": "po 9. 11. 1824 (P)",
+   "rok": 1824,
+   "typ": "po"
+  },
+  "popis": "sedlák a rychtář, Robousy 6",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N787"
+   "N787",
+   "N1240",
+   "N1242"
   ],
-  "povolani": [],
+  "povolani": [
+   "rychtář",
+   "sedlák"
+  ],
   "mista": [
    "Robousy"
   ],
@@ -24816,15 +25012,18 @@
   "vetev": 27,
   "narozeni": null,
   "umrti": null,
-  "popis": "",
+  "popis": "z Robous 33",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N709"
+   "N709",
+   "N1302"
   ],
   "prizeny": true,
   "povolani": [],
-  "mista": [],
+  "mista": [
+   "Robousy"
+  ],
   "prijmeni": "Erbanová",
   "rokRazeni": 1755,
   "rokOdhad": true,
@@ -28920,10 +29119,10 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 15. 10. 1856 Chotělice 56",
+   "text": "16. 10. 1856 Chotělice 56",
    "rok": 1856,
-   "typ": "asi",
-   "datum": "1856-10-15",
+   "typ": "přesně",
+   "datum": "1856-10-16",
    "misto": "Chotělice"
   },
   "umrti": {
@@ -28937,7 +29136,8 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N898"
+   "N898",
+   "N1290"
   ],
   "povolani": [],
   "mista": [
@@ -29062,9 +29262,10 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi březen 1852 Chotělice 56",
+   "text": "23. 4. 1852 Chotělice 56",
    "rok": 1852,
-   "typ": "asi",
+   "typ": "přesně",
+   "datum": "1852-04-23",
    "misto": "Chotělice"
   },
   "umrti": {
@@ -29074,11 +29275,12 @@
    "datum": "1852-07-11",
    "misto": "Chotělice"
   },
-  "popis": "zemřela ve čtyřech měsících",
+  "popis": "zemřela v necelých třech měsících",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N900"
+   "N900",
+   "N1274"
   ],
   "povolani": [],
   "mista": [
@@ -29098,9 +29300,10 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi leden 1859 Chotělice 36",
+   "text": "1. 1. 1859 Chotělice 36",
    "rok": 1859,
-   "typ": "asi",
+   "typ": "přesně",
+   "datum": "1859-01-01",
    "misto": "Chotělice"
   },
   "umrti": {
@@ -29114,7 +29317,8 @@
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N901"
+   "N901",
+   "N1287"
   ],
   "povolani": [],
   "mista": [
@@ -29133,27 +29337,34 @@
   "generace": 6,
   "linie": "pribyl",
   "vetev": 26,
-  "narozeni": null,
+  "narozeni": {
+   "text": "31. 8. 1831 Chotělice 46",
+   "rok": 1831,
+   "typ": "přesně",
+   "datum": "1831-08-31",
+   "misto": "Chotělice"
+  },
   "umrti": {
    "text": "po 23. 12. 1858",
    "rok": 1858,
    "typ": "po"
   },
   "popis": "nájemnice, Chotělice 46",
-  "stav": "P",
+  "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N902"
+   "N902",
+   "N1266"
   ],
   "povolani": [],
   "mista": [
-   "Chotělice"
+   "Chotělice",
+   "Smidary"
   ],
   "prijmeni": "Flégrová",
-  "rokRazeni": 1827,
-  "rokOdhad": true,
+  "rokRazeni": 1831,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "fb1",
@@ -29164,9 +29375,11 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1852",
+   "text": "14. 12. 1852 Chotělice 46",
    "rok": 1852,
-   "typ": "asi"
+   "typ": "přesně",
+   "datum": "1852-12-14",
+   "misto": "Chotělice"
   },
   "umrti": {
    "text": "23. 12. 1858 Chotělice 46, 6 let",
@@ -29176,10 +29389,11 @@
    "misto": "Chotělice"
   },
   "popis": "zemřel na zánět v krku",
-  "stav": "P",
+  "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N902"
+   "N902",
+   "N1275"
   ],
   "povolani": [],
   "mista": [
@@ -29188,7 +29402,7 @@
   "prijmeni": "Flégr",
   "rokRazeni": 1852,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "fb2",
@@ -29199,9 +29413,11 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1857",
+   "text": "28. 7. 1857 Chotělice 46",
    "rok": 1857,
-   "typ": "asi"
+   "typ": "přesně",
+   "datum": "1857-07-28",
+   "misto": "Chotělice"
   },
   "umrti": {
    "text": "5. 7. 1858 Chotělice 46, 1 rok",
@@ -29211,10 +29427,11 @@
    "misto": "Chotělice"
   },
   "popis": "",
-  "stav": "P",
+  "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N902"
+   "N902",
+   "N1296"
   ],
   "povolani": [],
   "mista": [
@@ -29223,7 +29440,7 @@
   "prijmeni": "Flégrová",
   "rokRazeni": 1857,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "p1fra",
@@ -29801,9 +30018,11 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1861",
-   "rok": 1861,
-   "typ": "asi"
+   "text": "29. 11. 1859 Chotělice 36",
+   "rok": 1859,
+   "typ": "přesně",
+   "datum": "1859-11-29",
+   "misto": "Chotělice"
   },
   "umrti": {
    "text": "23. 2. 1865 Chotělice 36, 4 roky",
@@ -29816,14 +30035,15 @@
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N921"
+   "N921",
+   "N1287"
   ],
   "povolani": [],
   "mista": [
    "Chotělice"
   ],
   "prijmeni": "Kánský",
-  "rokRazeni": 1861,
+  "rokRazeni": 1859,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -32746,12 +32966,17 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": null,
-  "umrti": null,
+  "umrti": {
+   "text": "před 7. 11. 1789",
+   "rok": 1789,
+   "typ": "před"
+  },
   "popis": "dcera Matouše ze Smidar; zemřela buď 19. 4. 1765 (30 let), nebo až 24. 10. 1794 jako vdova v Červeněvsi 9 (59 let)",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N957"
+   "N957",
+   "N1227"
   ],
   "prizeny": true,
   "povolani": [],
@@ -34662,11 +34887,13 @@
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N1031"
+   "N1031",
+   "N1314"
   ],
   "povolani": [],
   "mista": [
-   "Starý Bydžov"
+   "Starý Bydžov",
+   "Žlunice"
   ],
   "prijmeni": "Sládek",
   "rokRazeni": 1729,
@@ -38188,30 +38415,32 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1760 Smidary",
-   "rok": 1760,
+   "text": "nejspíš 5. 8. 1763 Smidary",
+   "rok": 1763,
    "typ": "asi",
+   "datum": "1763-08-05",
    "misto": "Smidary"
   },
   "umrti": {
-   "text": "14. 6. 1764 Smidary, 4 roky",
+   "text": "14. 6. 1764 Smidary",
    "rok": 1764,
    "typ": "přesně",
    "datum": "1764-06-14",
    "misto": "Smidary"
   },
-  "popis": "",
+  "popis": "dvojče",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N1062"
+   "N1062",
+   "N1209"
   ],
   "povolani": [],
   "mista": [
    "Smidary"
   ],
   "prijmeni": "Severová",
-  "rokRazeni": 1760,
+  "rokRazeni": 1763,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -38224,30 +38453,32 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1760 Smidary",
-   "rok": 1760,
+   "text": "nejspíš 5. 8. 1763 Smidary",
+   "rok": 1763,
    "typ": "asi",
+   "datum": "1763-08-05",
    "misto": "Smidary"
   },
   "umrti": {
-   "text": "11. 7. 1764 Smidary, 4 roky",
+   "text": "11. 7. 1764 Smidary",
    "rok": 1764,
    "typ": "přesně",
    "datum": "1764-07-11",
    "misto": "Smidary"
   },
-  "popis": "",
+  "popis": "dvojče",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N1062"
+   "N1062",
+   "N1209"
   ],
   "povolani": [],
   "mista": [
    "Smidary"
   ],
   "prijmeni": "Severová",
-  "rokRazeni": 1760,
+  "rokRazeni": 1763,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -41486,7 +41717,8 @@
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N1110"
+   "N1110",
+   "N1300"
   ],
   "povolani": [],
   "mista": [
@@ -41880,7 +42112,7 @@
  },
  {
   "id": "sl5hed1_1d3",
-  "jmeno": "Kryštof Lukáš Otruba",
+  "jmeno": "Kryštof Lukáš Votruba",
   "pohlavi": "M",
   "predek": false,
   "generace": 11,
@@ -41904,7 +42136,7 @@
   "mista": [
    "Starý Bydžov"
   ],
-  "prijmeni": "Otruba",
+  "prijmeni": "Votruba",
   "rokRazeni": 1756,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -42232,7 +42464,7 @@
    "Chotělice"
   ],
   "prijmeni": "Bureš",
-  "rokRazeni": 1803,
+  "rokRazeni": 1801,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -42257,7 +42489,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Zdeňková",
-  "rokRazeni": 1803,
+  "rokRazeni": 1801,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -43040,21 +43272,31 @@
   "generace": 10,
   "linie": "pribyl",
   "vetev": 27,
-  "narozeni": null,
-  "umrti": null,
+  "narozeni": {
+   "text": "asi 1687",
+   "rok": 1687,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "5. 9. 1719 Robousy, nejspíš 32 let",
+   "rok": 1719,
+   "typ": "přesně",
+   "datum": "1719-09-05",
+   "misto": "Robousy"
+  },
   "popis": "Robousy; matka není uvedena",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N1126"
+   "N1126",
+   "N1190"
   ],
   "povolani": [],
   "mista": [
    "Robousy"
   ],
   "prijmeni": "Erban",
-  "rokRazeni": 1715,
-  "rokOdhad": true,
+  "rokRazeni": 1687,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -43067,18 +43309,27 @@
   "linie": "pribyl",
   "vetev": 27,
   "narozeni": null,
-  "umrti": null,
+  "umrti": {
+   "text": "nejspíš 6. 8. 1714 Robouská Lhota",
+   "rok": 1714,
+   "typ": "asi",
+   "datum": "1714-08-06",
+   "misto": "Robousy"
+  },
   "popis": "dcera Michala Poláka z Moravčic",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N1126"
+   "N1126",
+   "N1190"
   ],
   "prizeny": true,
   "povolani": [],
-  "mista": [],
+  "mista": [
+   "Robousy"
+  ],
   "prijmeni": "Poláková",
-  "rokRazeni": 1715,
+  "rokRazeni": 1687,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -43104,7 +43355,7 @@
    "Robousy"
   ],
   "prijmeni": "Erbanová",
-  "rokRazeni": 1715,
+  "rokRazeni": 1710,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -43129,7 +43380,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Polák",
-  "rokRazeni": 1715,
+  "rokRazeni": 1710,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -44102,37 +44353,6 @@
   "jistota": "pravdepodobne"
  },
  {
-  "id": "s3t2d1b",
-  "jmeno": "Václav Herman",
-  "pohlavi": "M",
-  "predek": false,
-  "generace": 8,
-  "linie": "pribyl",
-  "vetev": 26,
-  "narozeni": {
-   "text": "17. 8. 1780 Červeněves",
-   "rok": 1780,
-   "typ": "přesně",
-   "datum": "1780-08-17",
-   "misto": "Červeněves"
-  },
-  "umrti": null,
-  "popis": "",
-  "stav": "P",
-  "prameny": "",
-  "nalezy": [
-   "N1159"
-  ],
-  "povolani": [],
-  "mista": [
-   "Červeněves"
-  ],
-  "prijmeni": "Herman",
-  "rokRazeni": 1780,
-  "pres": [],
-  "jistota": "pravdepodobne"
- },
- {
   "id": "k3k2d6d1b",
   "jmeno": "Jiří Kněžourek",
   "pohlavi": "M",
@@ -44801,7 +45021,8 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1167"
+   "N1167",
+   "N1282"
   ],
   "povolani": [
    "domkář"
@@ -44824,11 +45045,12 @@
   "vetev": 30,
   "narozeni": null,
   "umrti": null,
-  "popis": "z Lysé (?) 27, okres nymburský",
+  "popis": "z Lysé, panství Mělník; ve svatbě syna Lysá (?) 27",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1167"
+   "N1167",
+   "N1282"
   ],
   "povolani": [],
   "mista": [],
@@ -45274,7 +45496,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Marková",
-  "rokRazeni": 1715,
+  "rokRazeni": 1687,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -45357,6 +45579,6213 @@
   "prijmeni": "Kubín",
   "rokRazeni": 1789,
   "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a842d1b",
+  "jmeno": "Kateřina Holá",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "25. 3. 1776 Janovice 17",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-03-25",
+   "misto": "Janovice"
+  },
+  "umrti": {
+   "text": "15. 5. 1776 Janovice 17",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-05-15",
+   "misto": "Janovice"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1183",
+   "N1206"
+  ],
+  "povolani": [],
+  "mista": [
+   "Janovice"
+  ],
+  "prijmeni": "Holá",
+  "rokRazeni": 1776,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a840d1b",
+  "jmeno": "Barbora Procházková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "9. 3. 1774 Chotělice",
+   "rok": 1774,
+   "typ": "přesně",
+   "datum": "1774-03-09",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1184"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Procházková",
+  "rokRazeni": 1774,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a840d2b",
+  "jmeno": "Josef Procházka",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "7. 6. 1776 Chotělice 56",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-06-07",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1184"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Procházka",
+  "rokRazeni": 1776,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a840d3",
+  "jmeno": "Kateřina Procházková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "7. 6. 1776 Chotělice 56",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-06-07",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "3. 10. 1776 Chotělice 56",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-10-03",
+   "misto": "Chotělice"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1184",
+   "N1232"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Procházková",
+  "rokRazeni": 1776,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "k66d1b",
+  "jmeno": "Anna Hermanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "14. 10. 1775 Smidarská Lhota 30",
+   "rok": 1775,
+   "typ": "přesně",
+   "datum": "1775-10-14",
+   "misto": "Smidarská Lhota 30"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1185"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smidarská Lhota"
+  ],
+  "prijmeni": "Hermanová",
+  "rokRazeni": 1775,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3t3d1b",
+  "jmeno": "Dorota Kulichová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "12. 10. 1763 Skřivany",
+   "rok": 1763,
+   "typ": "přesně",
+   "datum": "1763-10-12"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1186"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Kulichová",
+  "rokRazeni": 1763,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3j4d1",
+  "jmeno": "Josef Mikeš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "3. 3. 1768 Smidary",
+   "rok": 1768,
+   "typ": "přesně",
+   "datum": "1768-03-03",
+   "misto": "Smidary"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1187"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Mikeš",
+  "rokRazeni": 1768,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3j4d2",
+  "jmeno": "Jan Mikeš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "4. 4. 1770 Smidary",
+   "rok": 1770,
+   "typ": "přesně",
+   "datum": "1770-04-04",
+   "misto": "Smidary"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1187"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Mikeš",
+  "rokRazeni": 1770,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "ho1jir_1d1",
+  "jmeno": "Jiří (posth.) Holý",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "13. 8. 1775 Chotělice 32",
+   "rok": 1775,
+   "typ": "přesně",
+   "datum": "1775-08-13",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1188"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Jiří",
+  "rokRazeni": 1775,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "lmk4_1d1bb",
+  "jmeno": "Marie Kubištová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "6. 8. 1776 Starý Bydžov 40",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-08-06",
+   "misto": "Starý Bydžov 40"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1189"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Kubištová",
+  "rokRazeni": 1776,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1ann",
+  "jmeno": "Anna Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 26. 9. 1736 Robousy",
+   "rok": 1736,
+   "typ": "přesně",
+   "datum": "1736-09-26",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1191"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1736,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "rgdor",
+  "jmeno": "Dorota Regmanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 14. 8. 1736 Robousy",
+   "rok": 1736,
+   "typ": "přesně",
+   "datum": "1736-08-14",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1192"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Regmanová",
+  "rokRazeni": 1736,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a846d1b",
+  "jmeno": "Marie Štípková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "8. 6. 1774 Velké Hlušice 44",
+   "rok": 1774,
+   "typ": "přesně",
+   "datum": "1774-06-08",
+   "misto": "Velké Hlušice 44"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1195"
+  ],
+  "povolani": [],
+  "mista": [
+   "Velké Hlušice"
+  ],
+  "prijmeni": "Štípková",
+  "rokRazeni": 1774,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a1692d1",
+  "jmeno": "František Štípek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "28. 2. 1766 Velké Hlušice",
+   "rok": 1766,
+   "typ": "přesně",
+   "datum": "1766-02-28",
+   "misto": "Velké Hlušice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1196"
+  ],
+  "povolani": [],
+  "mista": [
+   "Velké Hlušice"
+  ],
+  "prijmeni": "Štípek",
+  "rokRazeni": 1766,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a3418d1",
+  "jmeno": "Matěj Matys",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "31. 1. 1738 Červeněves",
+   "rok": 1738,
+   "typ": "přesně",
+   "datum": "1738-01-31",
+   "misto": "Červeněves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1197"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves"
+  ],
+  "prijmeni": "Matys",
+  "rokRazeni": 1738,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sejan_1d1",
+  "jmeno": "František Severa",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "10. 10. 1763 Janovice",
+   "rok": 1763,
+   "typ": "přesně",
+   "datum": "1763-10-10",
+   "misto": "Janovice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1198"
+  ],
+  "povolani": [],
+  "mista": [
+   "Janovice"
+  ],
+  "prijmeni": "Severa",
+  "rokRazeni": 1763,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "k63d1",
+  "jmeno": "Anna Radová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "13. 2. 1757 Chotělice",
+   "rok": 1757,
+   "typ": "přesně",
+   "datum": "1757-02-13",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1199"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Radová",
+  "rokRazeni": 1757,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "k63d2",
+  "jmeno": "Martin Řada",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "18. 3. 1759 Chotělice",
+   "rok": 1759,
+   "typ": "přesně",
+   "datum": "1759-03-18",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1199"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Řada",
+  "rokRazeni": 1759,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl3kr_1d1",
+  "jmeno": "Marie Sládková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "31. 5. 1756 Starý Bydžov",
+   "rok": 1756,
+   "typ": "přesně",
+   "datum": "1756-05-31",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1200"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Sládková",
+  "rokRazeni": 1756,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3t5_1d1bb",
+  "jmeno": "Anna Severová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "29. 3. 1761 Červeněves",
+   "rok": 1761,
+   "typ": "přesně",
+   "datum": "1761-03-29",
+   "misto": "Červeněves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1201"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves",
+   "Smidary"
+  ],
+  "prijmeni": "Severová",
+  "rokRazeni": 1761,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3t5_1d2b",
+  "jmeno": "Kateřina Barbora Severová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "21. 3. 1763 Červeněves",
+   "rok": 1763,
+   "typ": "přesně",
+   "datum": "1763-03-21",
+   "misto": "Červeněves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1201"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves",
+   "Smidary"
+  ],
+  "prijmeni": "Severová",
+  "rokRazeni": 1763,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3t5_1d3b",
+  "jmeno": "Barbora Severová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "17. 4. 1764 Červeněves",
+   "rok": 1764,
+   "typ": "přesně",
+   "datum": "1764-04-17",
+   "misto": "Červeněves"
+  },
+  "umrti": {
+   "text": "11. 11. 1766 Červeněves, 3 roky",
+   "rok": 1766,
+   "typ": "přesně",
+   "datum": "1766-11-11",
+   "misto": "Červeněves"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1201",
+   "N1228"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves"
+  ],
+  "prijmeni": "Severová",
+  "rokRazeni": 1764,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "k3k7d1",
+  "jmeno": "Anna Řeháčková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "2. 10. 1761 Loučná Hora",
+   "rok": 1761,
+   "typ": "přesně",
+   "datum": "1761-10-02"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1202"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Řeháčková",
+  "rokRazeni": 1761,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "k3k7d2",
+  "jmeno": "Václav Řeháček",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "14. 12. 1765 Loučná Hora",
+   "rok": 1765,
+   "typ": "přesně",
+   "datum": "1765-12-14"
+  },
+  "umrti": {
+   "text": "19. 12. 1765 Loučná Hora",
+   "rok": 1765,
+   "typ": "přesně",
+   "datum": "1765-12-19"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1202",
+   "N1229"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Řeháček",
+  "rokRazeni": 1765,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "lm2_1d1",
+  "jmeno": "Jiří Matys",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "8. 1. 1738 Červeněves",
+   "rok": 1738,
+   "typ": "přesně",
+   "datum": "1738-01-08",
+   "misto": "Červeněves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1203"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves"
+  ],
+  "prijmeni": "Matys",
+  "rokRazeni": 1738,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "m2s4_1d1bb",
+  "jmeno": "Jan Slavík",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "22. 1. 1760 Červeněves",
+   "rok": 1760,
+   "typ": "přesně",
+   "datum": "1760-01-22",
+   "misto": "Červeněves"
+  },
+  "umrti": {
+   "text": "23. 1. 1760 Červeněves",
+   "rok": 1760,
+   "typ": "přesně",
+   "datum": "1760-01-23",
+   "misto": "Červeněves"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1204",
+   "N1230"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves"
+  ],
+  "prijmeni": "Slavík",
+  "rokRazeni": 1760,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "m2s4_1d2b",
+  "jmeno": "Jan František Slavík",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "12. 12. 1760 Červeněves",
+   "rok": 1760,
+   "typ": "přesně",
+   "datum": "1760-12-12",
+   "misto": "Červeněves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1204"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves"
+  ],
+  "prijmeni": "Slavík",
+  "rokRazeni": 1760,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "m2s4_1d3b",
+  "jmeno": "Jiří Slavík",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "29. 4. 1762 Červeněves",
+   "rok": 1762,
+   "typ": "přesně",
+   "datum": "1762-04-29",
+   "misto": "Červeněves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1204"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves"
+  ],
+  "prijmeni": "Slavík",
+  "rokRazeni": 1762,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "m2s4_1d4b",
+  "jmeno": "Jan Slavík",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "20. 12. 1763 Červeněves",
+   "rok": 1763,
+   "typ": "přesně",
+   "datum": "1763-12-20",
+   "misto": "Červeněves"
+  },
+  "umrti": {
+   "text": "24. 12. 1763 Červeněves",
+   "rok": 1763,
+   "typ": "přesně",
+   "datum": "1763-12-24",
+   "misto": "Červeněves"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1204",
+   "N1231"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves"
+  ],
+  "prijmeni": "Slavík",
+  "rokRazeni": 1763,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl5hed1_1d1b",
+  "jmeno": "Jan Vít Votruba",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "9. 6. 1746 Starý Bydžov",
+   "rok": 1746,
+   "typ": "přesně",
+   "datum": "1746-06-09",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1205"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Votruba",
+  "rokRazeni": 1746,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "sl5hed1_1d2b",
+  "jmeno": "Ludmila Votrubová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "27. 4. 1752 Starý Bydžov",
+   "rok": 1752,
+   "typ": "přesně",
+   "datum": "1752-04-27",
+   "misto": "Starý Bydžov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1205"
+  ],
+  "povolani": [],
+  "mista": [
+   "Starý Bydžov"
+  ],
+  "prijmeni": "Votrubová",
+  "rokRazeni": 1752,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s4a0",
+  "jmeno": "Marie Severová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "23. 3. 1760 Smidary",
+   "rok": 1760,
+   "typ": "přesně",
+   "datum": "1760-03-23",
+   "misto": "Smidary"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1209"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Severová",
+  "rokRazeni": 1760,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "w1k1",
+  "jmeno": "Anna Benešová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi duben 1876 Chotělice 56",
+   "rok": 1876,
+   "typ": "asi",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "24. 7. 1876 Chotělice 56",
+   "rok": 1876,
+   "typ": "přesně",
+   "datum": "1876-07-24",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřela ve třech měsících",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1214"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Benešová",
+  "rokRazeni": 1876,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "w1k2",
+  "jmeno": "František Beneš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 31. 1. 1881 Chotělice 87",
+   "rok": 1881,
+   "typ": "asi",
+   "datum": "1881-01-31",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "2. 2. 1881 Chotělice 87",
+   "rok": 1881,
+   "typ": "přesně",
+   "datum": "1881-02-02",
+   "misto": "Chotělice"
+  },
+  "popis": "narozen předčasně, zemřel ve stejný den jako matka",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1214"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Beneš",
+  "rokRazeni": 1881,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "w1fan",
+  "jmeno": "Anna Draštíková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "22. 8. 1858 Chotělice 56",
+   "rok": 1858,
+   "typ": "přesně",
+   "datum": "1858-08-22",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "po 19. 3. 1881",
+   "rok": 1881,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1215",
+   "N1299"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Draštíková",
+  "rokRazeni": 1858,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "w1fan1",
+  "jmeno": "František Draštík",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 10. 9. 1880 Chotělice",
+   "rok": 1880,
+   "typ": "asi",
+   "datum": "1880-09-10",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "19. 3. 1881 Chotělice 59",
+   "rok": 1881,
+   "typ": "přesně",
+   "datum": "1881-03-19",
+   "misto": "Chotělice"
+  },
+  "popis": "nemanželský; zemřel v půl roce",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1215"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Draštík",
+  "rokRazeni": 1880,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "m61",
+  "jmeno": "Václav Malát",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi červen 1874",
+   "rok": 1874,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "13. 12. 1874 Chotělice 17",
+   "rok": 1874,
+   "typ": "přesně",
+   "datum": "1874-12-13",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřel v šesti měsících",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1216"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Malát",
+  "rokRazeni": 1874,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "m62",
+  "jmeno": "Františka Malátová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 19. 2. 1878",
+   "rok": 1878,
+   "typ": "asi",
+   "datum": "1878-02-19"
+  },
+  "umrti": {
+   "text": "15. 7. 1878 Chotělice 53",
+   "rok": 1878,
+   "typ": "přesně",
+   "datum": "1878-07-15",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřela ve čtyřech měsících",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1216"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Malátová",
+  "rokRazeni": 1878,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "m63",
+  "jmeno": "Antonie Malátová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 28. 5. 1880",
+   "rok": 1880,
+   "typ": "asi",
+   "datum": "1880-05-28"
+  },
+  "umrti": {
+   "text": "16. 10. 1880 Chotělice 38",
+   "rok": 1880,
+   "typ": "přesně",
+   "datum": "1880-10-16",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřela ve čtyřech měsících",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1216"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Malátová",
+  "rokRazeni": 1880,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "pr41",
+  "jmeno": "Jan Přibyl",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 20. 3. 1876",
+   "rok": 1876,
+   "typ": "asi",
+   "datum": "1876-03-20"
+  },
+  "umrti": {
+   "text": "5. 3. 1878 Chotělice 59",
+   "rok": 1878,
+   "typ": "přesně",
+   "datum": "1878-03-05",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřel v necelých dvou letech",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1217"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Přibyl",
+  "rokRazeni": 1876,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "du4",
+  "jmeno": "Barbora Dušková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 24. 3. 1874 Chotělice 57",
+   "rok": 1874,
+   "typ": "asi",
+   "datum": "1874-03-24",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "26. 3. 1874 Chotělice 57",
+   "rok": 1874,
+   "typ": "přesně",
+   "datum": "1874-03-26",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřela ve dvou dnech",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1219"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Dušková",
+  "rokRazeni": 1874,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "du5",
+  "jmeno": "Antonín Dušek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 25. 5. 1875 Chotělice 57",
+   "rok": 1875,
+   "typ": "asi",
+   "datum": "1875-05-25",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "30. 6. 1875 Chotělice 57",
+   "rok": 1875,
+   "typ": "přesně",
+   "datum": "1875-06-30",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřel v pěti týdnech",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1219"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Dušek",
+  "rokRazeni": 1875,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "duc1",
+  "jmeno": "dcera (mrtvě narozená)",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 4,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "24. 1. 1876 Chotělice 61",
+   "rok": 1876,
+   "typ": "přesně",
+   "datum": "1876-01-24",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "24. 1. 1876 Chotělice 61",
+   "rok": 1876,
+   "typ": "přesně",
+   "datum": "1876-01-24",
+   "misto": "Chotělice"
+  },
+  "popis": "z dvojčat",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1220"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "dcera",
+  "rokRazeni": 1876,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "duc2",
+  "jmeno": "Václav Čapek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 4,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 29. 8. 1877 Chotělice 61",
+   "rok": 1877,
+   "typ": "asi",
+   "datum": "1877-08-29",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "18. 12. 1878 Chotělice 61",
+   "rok": 1878,
+   "typ": "přesně",
+   "datum": "1878-12-18",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřel v roce a třech měsících",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1220"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Čapek",
+  "rokRazeni": 1877,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "duc3",
+  "jmeno": "František Čapek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 4,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 19. 12. 1878 Chotělice 61",
+   "rok": 1878,
+   "typ": "asi",
+   "datum": "1878-12-19",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "6. 1. 1879 Chotělice 61",
+   "rok": 1879,
+   "typ": "přesně",
+   "datum": "1879-01-06",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřel v osmnácti dnech",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1220"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Čapek",
+  "rokRazeni": 1878,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "p5dor_2",
+  "jmeno": "Jan Machek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "11. 6. 1826 Kumburk",
+   "rok": 1826,
+   "typ": "přesně",
+   "datum": "1826-06-11"
+  },
+  "umrti": {
+   "text": "po 17. 7. 1880",
+   "rok": 1880,
+   "typ": "po"
+  },
+  "popis": "domkář, Chotělice 37, zvaný Mafka; druhý muž",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1223",
+   "N1257"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "domkář"
+  ],
+  "mista": [
+   "Chotělice",
+   "Smidary"
+  ],
+  "prijmeni": "Machek",
+  "rokRazeni": 1826,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fljan_0",
+  "jmeno": "Marie Křovinová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1834 (věk při úmrtí)",
+   "rok": 1834,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "1. 12. 1876 Chotělice 46, 42 let",
+   "rok": 1876,
+   "typ": "přesně",
+   "datum": "1876-12-01",
+   "misto": "Chotělice"
+  },
+  "popis": "první žena; dcera Františka Křoviny, baráčníka ze Starého Bydžova 50, a Barbory Vískové",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1224",
+   "N1295"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Křovinová",
+  "rokRazeni": 1834,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fj6",
+  "jmeno": "Barbora Flégrová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi duben 1872 Chotělice 46",
+   "rok": 1872,
+   "typ": "asi",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "24. 1. 1873 Chotělice 46",
+   "rok": 1873,
+   "typ": "přesně",
+   "datum": "1873-01-24",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřela v devíti měsících",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1224"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Flégrová",
+  "rokRazeni": 1872,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fj7",
+  "jmeno": "František Flégr",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi červenec 1873 Chotělice 46",
+   "rok": 1873,
+   "typ": "asi",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "18. 10. 1874 Chotělice 46",
+   "rok": 1874,
+   "typ": "přesně",
+   "datum": "1874-10-18",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřel v roce a třech měsících",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1224"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Flégr",
+  "rokRazeni": 1873,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fj8",
+  "jmeno": "Karel Flégr",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi srpen 1875 Chotělice 46",
+   "rok": 1875,
+   "typ": "asi",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "7. 4. 1876 Chotělice 46",
+   "rok": 1876,
+   "typ": "přesně",
+   "datum": "1876-04-07",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřel v osmi měsících",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1224"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Flégr",
+  "rokRazeni": 1875,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fj9",
+  "jmeno": "Antonie Flégrová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 12. 6. 1878",
+   "rok": 1878,
+   "typ": "asi",
+   "datum": "1878-06-12"
+  },
+  "umrti": {
+   "text": "24. 10. 1879 Chotělice 54",
+   "rok": 1879,
+   "typ": "přesně",
+   "datum": "1879-10-24",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřela v roce a čtyřech měsících",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1224"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Flégrová",
+  "rokRazeni": 1878,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "flk1",
+  "jmeno": "Alois Flégr",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi květen 1874 Chotělice 85",
+   "rok": 1874,
+   "typ": "asi",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "4. 10. 1874 Chotělice 85",
+   "rok": 1874,
+   "typ": "přesně",
+   "datum": "1874-10-04",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřel v pěti měsících; matka není uvedena",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1224"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Flégr",
+  "rokRazeni": 1874,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "bu1",
+  "jmeno": "Anna Burešová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 4,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 27. 7. 1875",
+   "rok": 1875,
+   "typ": "asi",
+   "datum": "1875-07-27"
+  },
+  "umrti": {
+   "text": "17. 8. 1875 Chotělice 3",
+   "rok": 1875,
+   "typ": "přesně",
+   "datum": "1875-08-17",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřela ve třech týdnech",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1225"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Burešová",
+  "rokRazeni": 1875,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "bu2",
+  "jmeno": "František Bureš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 4,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi prosinec 1876",
+   "rok": 1876,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "10. 8. 1877 Chotělice 40",
+   "rok": 1877,
+   "typ": "přesně",
+   "datum": "1877-08-10",
+   "misto": "Chotělice"
+  },
+  "popis": "zemřel v osmi měsících",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1225"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Bureš",
+  "rokRazeni": 1876,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3t5_1d1bb_1",
+  "jmeno": "Jiří Roder",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "vdovec, Smidary 36",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1227"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Roder",
+  "rokRazeni": 1761,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3t5_1d2b_1",
+  "jmeno": "Jan Šimůnek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "vdovec, Smidary 86",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1227"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Šimůnek",
+  "rokRazeni": 1763,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s4a0_1",
+  "jmeno": "Václav Brož",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "syn Martina, Smidary 130",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1227"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Brož",
+  "rokRazeni": 1760,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "w1mar_1",
+  "jmeno": "Jan Hochmal",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1827",
+   "rok": 1827,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "po 1. 6. 1883 (P)",
+   "rok": 1883,
+   "typ": "po"
+  },
+  "popis": "krejčí, později domkář, Chotělice 88; nemanželský syn Anny Hochmalové z Domoslavic",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1234",
+   "N1258"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "krejčí",
+   "domkář"
+  ],
+  "mista": [
+   "Chotělice",
+   "Smidary"
+  ],
+  "prijmeni": "Hochmal",
+  "rokRazeni": 1827,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "w1man",
+  "jmeno": "Anna Hochmalová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "15. 9. 1857 Chotělice 44",
+   "rok": 1857,
+   "typ": "přesně",
+   "datum": "1857-09-15",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "po 1. 6. 1883",
+   "rok": 1883,
+   "typ": "po"
+  },
+  "popis": "dělnice, Chotělice 88",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1234",
+   "N1288"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Hochmalová",
+  "rokRazeni": 1857,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "w1man1",
+  "jmeno": "Josef Hochmal",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 8. 12. 1880",
+   "rok": 1880,
+   "typ": "asi",
+   "datum": "1880-12-08"
+  },
+  "umrti": {
+   "text": "1. 6. 1883 Chotělice 88",
+   "rok": 1883,
+   "typ": "přesně",
+   "datum": "1883-06-01",
+   "misto": "Chotělice"
+  },
+  "popis": "nemanželský; zemřel ve dvou letech na záškrt",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1234"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Hochmal",
+  "rokRazeni": 1880,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a435_2",
+  "jmeno": "Jan Kautský",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1789",
+   "rok": 1789,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "nádeník, nejspíš z Dílců; druhý muž",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1238"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "dělník a nádeník"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Kautský",
+  "rokRazeni": 1789,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krba2",
+  "jmeno": "Barbora Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1789 Robousy",
+   "rok": 1789,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1239"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1789,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krba2_1",
+  "jmeno": "Jiří Procházka",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "chalupník",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1239"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Procházka",
+  "rokRazeni": 1789,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kran2_1",
+  "jmeno": "Jakub Křídlo",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "chalupník z Hradíšťka",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1239"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křídlo",
+  "rokRazeni": 1786,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krfr2",
+  "jmeno": "Františka Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1798 Robousy",
+   "rok": 1798,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1239"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1798,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krfr2_1",
+  "jmeno": "Jan Polák",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "chalupník",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1239"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Polák",
+  "rokRazeni": 1798,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krva3",
+  "jmeno": "Josef Křišpín",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1788 Robousy",
+   "rok": 1788,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1240"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpín",
+  "rokRazeni": 1788,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krva3_1",
+  "jmeno": "Ludmila Kmínková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "dcera Josefa Kmínka, familianta ze Dvorců 4",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1240"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Kmínková",
+  "rokRazeni": 1788,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krva4",
+  "jmeno": "Anna Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1796 Robousy",
+   "rok": 1796,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1240"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1796,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krva4_1",
+  "jmeno": "Václav Hurych",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "baráčník",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1240"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "baráčník"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Hurych",
+  "rokRazeni": 1796,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krva5",
+  "jmeno": "Kateřina Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1799 Robousy",
+   "rok": 1799,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1240"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1799,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krva5_1",
+  "jmeno": "Václav Jenček",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "chalupník",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1240"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Jenček",
+  "rokRazeni": 1799,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krel2",
+  "jmeno": "Alžběta Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1802 Robousy",
+   "rok": 1802,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1242"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1802,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krel2_1",
+  "jmeno": "Josef Ženatý",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "syn chalupníka Josefa Ženatého z Vrbice(?)",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1242"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Ženatý",
+  "rokRazeni": 1802,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krva6",
+  "jmeno": "Jan Křišpín",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1795 Robousy 6",
+   "rok": 1795,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1242"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpín",
+  "rokRazeni": 1795,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krva6_1",
+  "jmeno": "Anna Bucharová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "dcera Václava Buchara, familianta ve Dvorcích 9",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1242"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Bucharová",
+  "rokRazeni": 1795,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krva7",
+  "jmeno": "Františka Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1802 Robousy 6",
+   "rok": 1802,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1242"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1802,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krva7_1",
+  "jmeno": "Jiří Skytek (?)",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "sedlák, Hradíšťko 34",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1242"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "sedlák"
+  ],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Skytek",
+  "rokRazeni": 1802,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er0alz",
+  "jmeno": "Alžběta Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 23. 4. 1708 Robousy",
+   "rok": 1708,
+   "typ": "přesně",
+   "datum": "1708-04-23",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1243"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1708,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er1kat",
+  "jmeno": "Kateřina Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "21. 6. 1742, křest 22. 6. Robousy",
+   "rok": 1742,
+   "typ": "přesně",
+   "datum": "1742-06-21",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1244"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1742,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3t5_1d1bbd1",
+  "jmeno": "Alžběta Dorota Rodrová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "26. 10. 1792 Smidary 36",
+   "rok": 1792,
+   "typ": "přesně",
+   "datum": "1792-10-26",
+   "misto": "Smidary 36"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1247"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Rodrová",
+  "rokRazeni": 1792,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3t5_1d1bbd2",
+  "jmeno": "Dorota Marie Rodrová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "2. 6. 1794 Červeněves 36",
+   "rok": 1794,
+   "typ": "přesně",
+   "datum": "1794-06-02",
+   "misto": "Červeněves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1247"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves"
+  ],
+  "prijmeni": "Rodrová",
+  "rokRazeni": 1794,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3t5_1d1bbd3",
+  "jmeno": "Rosalie Josefa Rodrová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "21. 3. 1796 Červeněves 36",
+   "rok": 1796,
+   "typ": "přesně",
+   "datum": "1796-03-21",
+   "misto": "Červeněves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1247"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves"
+  ],
+  "prijmeni": "Rodrová",
+  "rokRazeni": 1796,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "s3t5_1d1bbd4",
+  "jmeno": "Alžběta Marie Kateřina Rodrová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "21. 3. 1798 Červeněves 36",
+   "rok": 1798,
+   "typ": "přesně",
+   "datum": "1798-03-21",
+   "misto": "Červeněves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1247"
+  ],
+  "povolani": [],
+  "mista": [
+   "Červeněves"
+  ],
+  "prijmeni": "Rodrová",
+  "rokRazeni": 1798,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er0kat",
+  "jmeno": "Kateřina Erbanová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1250"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Erbanová",
+  "rokRazeni": 1710,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "er0kat_1",
+  "jmeno": "Jiří Soukup",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 10,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "syn Tobiáše Soukupa z Dřevěnice",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1250"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Soukup",
+  "rokRazeni": 1710,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "prfr_1",
+  "jmeno": "Františka Hlaváčková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "ze Zběře, dcera Josefa Hlaváčka; * asi 1825",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1253"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Hlaváčková",
+  "rokRazeni": 1824,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "prjo_1",
+  "jmeno": "Anna Vosáhlová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "ze Skochovic 14, dcera Václava Vosáhla a Magdaleny Štěpánkové; * asi 1827",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1254"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Vosáhlová",
+  "rokRazeni": 1826,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "pjmar",
+  "jmeno": "Marie Procházková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1833 Chotělice 57",
+   "rok": 1833,
+   "typ": "asi",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1256"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice",
+   "Smidary"
+  ],
+  "prijmeni": "Procházková",
+  "rokRazeni": 1833,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pjmar_1",
+  "jmeno": "Josef Kánský",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "syn Františka Kánského, Chotělice 3; * asi 1823",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1256"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Kánský",
+  "rokRazeni": 1833,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "vjvac_1",
+  "jmeno": "Františka Machová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "8. 12. 1843 Volanice",
+   "rok": 1843,
+   "typ": "přesně",
+   "datum": "1843-12-08",
+   "misto": "Volanice"
+  },
+  "umrti": null,
+  "popis": "z Volanic 64, dcera Jana Macha",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1261"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Volanice",
+   "Smidary"
+  ],
+  "prijmeni": "Machová",
+  "rokRazeni": 1843,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "plann",
+  "jmeno": "Anna Plášilová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1835 Chotělice 44",
+   "rok": 1835,
+   "typ": "asi",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1262"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice",
+   "Smidary"
+  ],
+  "prijmeni": "Plášilová",
+  "rokRazeni": 1835,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "plann_1",
+  "jmeno": "Josef Klíma",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "syn Josefa Klímy, Chotělice 43, a Anny Pavláskové z Dvořišť; * asi 1838",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1262"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Klíma",
+  "rokRazeni": 1835,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "c5mar_1",
+  "jmeno": "Jan Svěcený",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Loučné Hory 8; * asi 1815",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1263"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Svěcený",
+  "rokRazeni": 1823,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "c6fra_1",
+  "jmeno": "Kateřina Burešová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Kozojídek; * asi 1833; sestra Václava Bureše, muže Anny Procházkové",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1264"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Burešová",
+  "rokRazeni": 1829,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "c2vac_1b",
+  "jmeno": "Hynek Hyšpler",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "ovčák; * asi 1797; druhý muž",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1265"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Hyšpler",
+  "rokRazeni": 1817,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "flbar_1",
+  "jmeno": "František Bureš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "29. 3. 1833 Kozojídky",
+   "rok": 1833,
+   "typ": "přesně",
+   "datum": "1833-03-29"
+  },
+  "umrti": null,
+  "popis": "syn Františka Bureše a Anny Neumannové",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1266"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Bureš",
+  "rokRazeni": 1833,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "flann",
+  "jmeno": "Anna Flégrová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 1825",
+   "rok": 1825,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1267"
+  ],
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Flégrová",
+  "rokRazeni": 1825,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "flann_1",
+  "jmeno": "Jan Dvořák",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "zámečník z Kalné; * asi 1824",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1267"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "zámečník"
+  ],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Dvořák",
+  "rokRazeni": 1825,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "c6ann_1",
+  "jmeno": "František Jandík",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "syn Martina Jandíka z Janovic 5 a Anny Štípkové",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1270"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Jandík",
+  "rokRazeni": 1831,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "c6ann1",
+  "jmeno": "František Jandík",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "2. 9. 1851 Chotělice 60",
+   "rok": 1851,
+   "typ": "přesně",
+   "datum": "1851-09-02",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "narozen rok před svatbou rodičů; křestní list k sňatku vydán 1874",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1270"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Jandík",
+  "rokRazeni": 1851,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "prfrann",
+  "jmeno": "Anna Procházková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "6. 3. 1851 Chotělice 13 (?)",
+   "rok": 1851,
+   "typ": "přesně",
+   "datum": "1851-03-06",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "narozena před svatbou rodičů, otec ji uznal",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1271"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Procházková",
+  "rokRazeni": 1851,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "dufrt",
+  "jmeno": "František Dušek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "29. 4. 1850 Chotělice 4",
+   "rok": 1850,
+   "typ": "přesně",
+   "datum": "1850-04-29",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1272"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Dušek",
+  "rokRazeni": 1850,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "fl3",
+  "jmeno": "Václav Flégr",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "4. 1. 1853 Chotělice 46",
+   "rok": 1853,
+   "typ": "přesně",
+   "datum": "1853-01-04",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "po 17. 3. 1921",
+   "rok": 1921,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1275"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Flégr",
+  "rokRazeni": 1853,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "maann",
+  "jmeno": "Anna Malátová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "5. 8. 1853 Chotělice 56",
+   "rok": 1853,
+   "typ": "přesně",
+   "datum": "1853-08-05",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "narozena čtyři roky před svatbou rodičů, otec ji uznal",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1277"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Malátová",
+  "rokRazeni": 1853,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "w1mvac",
+  "jmeno": "Václav Hochmal",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "22. 7. 1853 Chotělice 8",
+   "rok": 1853,
+   "typ": "přesně",
+   "datum": "1853-07-22",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "po 26. 6. 1880",
+   "rok": 1880,
+   "typ": "po"
+  },
+  "popis": "křestní list k sňatku vydán 26. 6. 1880",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1278"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Hochmal",
+  "rokRazeni": 1853,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "pjmar1",
+  "jmeno": "František Kánský",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "7. 8. 1853 Chotělice 65",
+   "rok": 1853,
+   "typ": "přesně",
+   "datum": "1853-08-07",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "po roce 1885",
+   "rok": 1885,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1279"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Kánský",
+  "rokRazeni": 1853,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "v8jfr",
+  "jmeno": "František Čapek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "podruh, Chotělice 61; bratr Barbory, ženy Josefa Vaníčka",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1276",
+   "N1280"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "podruh"
+  ],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Čapek",
+  "rokRazeni": 1817,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "v8jfr_1",
+  "jmeno": "Marie Chaloupková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "dcera chalupníka Matěje Chaloupky, Chotělice 24",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1276"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Chaloupková",
+  "rokRazeni": 1817,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "v8jfr1",
+  "jmeno": "Barbora Čapková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "24. 6. 1851 Chotělice 61",
+   "rok": 1851,
+   "typ": "přesně",
+   "datum": "1851-06-24",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1276"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Čapková",
+  "rokRazeni": 1851,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a488",
+  "jmeno": "Jan Beneš",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 488,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 31. 12. 1828",
+   "rok": 1828,
+   "typ": "před"
+  },
+  "popis": "domkář, Vehlovice 23",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1282"
+  ],
+  "povolani": [
+   "domkář"
+  ],
+  "mista": [],
+  "prijmeni": "Beneš",
+  "rokRazeni": 1772,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a489",
+  "jmeno": "Anna Ottolková (?)",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 489,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 31. 12. 1828",
+   "rok": 1828,
+   "typ": "před"
+  },
+  "popis": "z Vehlovic; příjmení psáno Ottolka, čtení nejisté",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1282"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Ottolková",
+  "rokRazeni": 1772,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a490",
+  "jmeno": "Josef Nápravník",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 490,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "zahradník, Lysá, panství Mělník",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1282"
+  ],
+  "povolani": [
+   "zahradník"
+  ],
+  "mista": [],
+  "prijmeni": "Nápravník",
+  "rokRazeni": 1772,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a491",
+  "jmeno": "Ludmila Černá",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 491,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Mlazic",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1282"
+  ],
+  "povolani": [],
+  "mista": [
+   "Mlazice"
+  ],
+  "prijmeni": "Černá",
+  "rokRazeni": 1772,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "du6",
+  "jmeno": "Václav Dušek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "22. 3. 1854 Chotělice 57",
+   "rok": 1854,
+   "typ": "přesně",
+   "datum": "1854-03-22",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "po roce 1921",
+   "rok": 1921,
+   "typ": "po"
+  },
+  "popis": "roku 1921 bez vyznání",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1285"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Dušek",
+  "rokRazeni": 1854,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "du7",
+  "jmeno": "Františka Dušková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "9. 5. 1856 Chotělice 57",
+   "rok": 1856,
+   "typ": "přesně",
+   "datum": "1856-05-09",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1285"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Dušková",
+  "rokRazeni": 1856,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "du8",
+  "jmeno": "Josef Dušek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "27. 5. 1858 Chotělice 57",
+   "rok": 1858,
+   "typ": "přesně",
+   "datum": "1858-05-27",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "po 22. 3. 1921",
+   "rok": 1921,
+   "typ": "po"
+  },
+  "popis": "roku 1921 bez vyznání",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1285",
+   "N1308"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice",
+   "Smidary"
+  ],
+  "prijmeni": "Dušek",
+  "rokRazeni": 1858,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "prfr2",
+  "jmeno": "František Procházka",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "14. 5. 1854 Chotělice 38",
+   "rok": 1854,
+   "typ": "přesně",
+   "datum": "1854-05-14",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "zemřel jako dítě (křížek u jména)",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1286"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Procházka",
+  "rokRazeni": 1854,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "prfr3",
+  "jmeno": "Jan Procházka",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "14. 11. 1856 Chotělice 38",
+   "rok": 1856,
+   "typ": "přesně",
+   "datum": "1856-11-14",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1286"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Procházka",
+  "rokRazeni": 1856,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "prfr4",
+  "jmeno": "Václav Procházka",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "30. 3. 1860 Chotělice 38",
+   "rok": 1860,
+   "typ": "přesně",
+   "datum": "1860-03-30",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "zemřel jako dítě (křížek u jména)",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1286"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Procházka",
+  "rokRazeni": 1860,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "kajoi",
+  "jmeno": "Josef Ignác Kánský",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "31. 7. 1854 Chotělice 36",
+   "rok": 1854,
+   "typ": "přesně",
+   "datum": "1854-07-31",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "13. 11. 1923 Prasek",
+   "rok": 1923,
+   "typ": "přesně",
+   "datum": "1923-11-13"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1287"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Kánský",
+  "rokRazeni": 1854,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kajkr",
+  "jmeno": "Jan Křtitel Kánský",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "17. 6. 1856 Chotělice 36",
+   "rok": 1856,
+   "typ": "přesně",
+   "datum": "1856-06-17",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1287"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Kánský",
+  "rokRazeni": 1856,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "w1mfr",
+  "jmeno": "František Hochmal",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "29. 5. 1855 Chotělice 5",
+   "rok": 1855,
+   "typ": "přesně",
+   "datum": "1855-05-29",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1288"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Hochmal",
+  "rokRazeni": 1855,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "w1mmm",
+  "jmeno": "Marie Magdalena Hochmalová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "20. 7. 1859 Chotělice 44",
+   "rok": 1859,
+   "typ": "přesně",
+   "datum": "1859-07-20",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1288"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Hochmalová",
+  "rokRazeni": 1859,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "p5dm1",
+  "jmeno": "Marie Machková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "2. 7. 1856 Chotělice 55",
+   "rok": 1856,
+   "typ": "přesně",
+   "datum": "1856-07-02",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1289"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Machková",
+  "rokRazeni": 1856,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "p5dm2",
+  "jmeno": "František Machek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "2. 9. 1858 Chotělice 37",
+   "rok": 1858,
+   "typ": "přesně",
+   "datum": "1858-09-02",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1289"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Machek",
+  "rokRazeni": 1858,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "prjo1",
+  "jmeno": "Jan Procházka",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "13. 8. 1857 Chotělice 24",
+   "rok": 1857,
+   "typ": "přesně",
+   "datum": "1857-08-13",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1291"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Procházka",
+  "rokRazeni": 1857,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "prjo2",
+  "jmeno": "Anna Procházková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "18. 6. 1859 Chotělice 24",
+   "rok": 1859,
+   "typ": "přesně",
+   "datum": "1859-06-18",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "zemřela jako dítě (křížek u jména)",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1291"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Procházková",
+  "rokRazeni": 1859,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "bufr",
+  "jmeno": "František Bureš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "11. 2. 1857 Chotělice 25",
+   "rok": 1857,
+   "typ": "přesně",
+   "datum": "1857-02-11",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1292"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Bureš",
+  "rokRazeni": 1857,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "bufr_1",
+  "jmeno": "Marie Matějcová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Lužce, * 29. 6. 1853; vdova Smutná",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1292"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Matějcová",
+  "rokRazeni": 1857,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "bujo",
+  "jmeno": "Josef Bureš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "1. 12. 1858 Chotělice 25",
+   "rok": 1858,
+   "typ": "přesně",
+   "datum": "1858-12-01",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1292"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Bureš",
+  "rokRazeni": 1858,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "pjfra",
+  "jmeno": "Františka Procházková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": {
+   "text": "po 26. 5. 1857",
+   "rok": 1857,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1293"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Procházková",
+  "rokRazeni": 1829,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pjf1",
+  "jmeno": "Anna Procházková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "26. 5. 1857 Chotělice 57",
+   "rok": 1857,
+   "typ": "přesně",
+   "datum": "1857-05-26",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "dvojče Doroty; zemřela jako dítě (křížek u jména)",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1293"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Procházková",
+  "rokRazeni": 1857,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pjf2",
+  "jmeno": "Dorota Procházková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "26. 5. 1857 Chotělice 57",
+   "rok": 1857,
+   "typ": "přesně",
+   "datum": "1857-05-26",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "dvojče Anny; zemřela jako dítě (křížek u jména)",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1293"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Procházková",
+  "rokRazeni": 1857,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pjmar2",
+  "jmeno": "Antonín Kánský",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "2. 11. 1857 Chotělice 63",
+   "rok": 1857,
+   "typ": "přesně",
+   "datum": "1857-11-02",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1294"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Kánský",
+  "rokRazeni": 1857,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pjmar3",
+  "jmeno": "Anna Kánská",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "27. 9. 1859 Chotělice 74",
+   "rok": 1859,
+   "typ": "přesně",
+   "datum": "1859-09-27",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "11. 3. 1864",
+   "rok": 1864,
+   "typ": "přesně",
+   "datum": "1864-03-11"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1294"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Kánská",
+  "rokRazeni": 1859,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "fj0",
+  "jmeno": "Václav Flégr",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "25. 6. 1859 Chotělice 46",
+   "rok": 1859,
+   "typ": "přesně",
+   "datum": "1859-06-25",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1295"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Flégr",
+  "rokRazeni": 1859,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fb3",
+  "jmeno": "Antonín Bureš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "6. 1. 1859 Chotělice 46",
+   "rok": 1859,
+   "typ": "přesně",
+   "datum": "1859-01-06",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "narozen před svatbou rodičů; otec se přihlásil roku 1878",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1296"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Bureš",
+  "rokRazeni": 1859,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "c6f1",
+  "jmeno": "František Čapek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "23. 10. 1856 Chotělice 60",
+   "rok": 1856,
+   "typ": "přesně",
+   "datum": "1856-10-23",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "3. 9. 1926",
+   "rok": 1926,
+   "typ": "přesně",
+   "datum": "1926-09-03"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1297"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Čapek",
+  "rokRazeni": 1856,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "c6f2",
+  "jmeno": "Josef Čapek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "23. 12. 1859 Chotělice 60",
+   "rok": 1859,
+   "typ": "přesně",
+   "datum": "1859-12-23",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "po 12. 3. 1921",
+   "rok": 1921,
+   "typ": "po"
+  },
+  "popis": "roku 1921 žil na Smíchově",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1297"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Čapek",
+  "rokRazeni": 1859,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "v8jfr2",
+  "jmeno": "Barbora Čapková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "25. 4. 1857 Chotělice 61",
+   "rok": 1857,
+   "typ": "přesně",
+   "datum": "1857-04-25",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "zemřela jako dítě (křížek u jména)",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1298"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Čapková",
+  "rokRazeni": 1857,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "c7jan_2d1_1",
+  "jmeno": "Marie Honcáková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "dcera Jana Honcáka z č. 24; psána i Honzáková",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1300"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Honcáková",
+  "rokRazeni": 1780,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjbar",
+  "jmeno": "Barbora Čapková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": {
+   "text": "po 23. 8. 1854",
+   "rok": 1854,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Čapková",
+  "rokRazeni": 1808,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjvac",
+  "jmeno": "Václav Čapek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "asi 26. 9. 1818 Chotělice 47",
+   "rok": 1818,
+   "typ": "asi",
+   "datum": "1818-09-26",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "10. 10. 1818 Chotělice 47, 14 dní",
+   "rok": 1818,
+   "typ": "přesně",
+   "datum": "1818-10-10",
+   "misto": "Chotělice"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1300"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Čapek",
+  "rokRazeni": 1818,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjma1",
+  "jmeno": "Marie Čapková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "10. 10. 1819 Chotělice 47",
+   "rok": 1819,
+   "typ": "přesně",
+   "datum": "1819-10-10",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "nejspíš zemřela malá, další dcera téhož jména 1826",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1300"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Čapková",
+  "rokRazeni": 1819,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjfra",
+  "jmeno": "Františka Čapková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "30. 7. 1824 Chotělice 47",
+   "rok": 1824,
+   "typ": "přesně",
+   "datum": "1824-07-30",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "po 1. 9. 1860",
+   "rok": 1860,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1300",
+   "N1301"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Čapková",
+  "rokRazeni": 1824,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjmar",
+  "jmeno": "Marie Čapková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "4. 12. 1826 Chotělice 47",
+   "rok": 1826,
+   "typ": "přesně",
+   "datum": "1826-12-04",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "po 17. 12. 1858",
+   "rok": 1858,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1300",
+   "N1301"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Čapková",
+  "rokRazeni": 1826,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjbar_1",
+  "jmeno": "František Flégr",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "baráčník, Chotělice 38, z Třeměšnice; syn Jana Flégra",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "baráčník"
+  ],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Flégr",
+  "rokRazeni": 1808,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjb1",
+  "jmeno": "Karel Flégr",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "23. 8. 1854 Chotělice 38",
+   "rok": 1854,
+   "typ": "přesně",
+   "datum": "1854-08-23",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "19. 4. 1855",
+   "rok": 1855,
+   "typ": "přesně",
+   "datum": "1855-04-19"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Flégr",
+  "rokRazeni": 1854,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjfra_1",
+  "jmeno": "Josef Beneš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "krejčí, Chotělice 47; syn Václava Beneše ze Smidar",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "krejčí"
+  ],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Beneš",
+  "rokRazeni": 1824,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjf1",
+  "jmeno": "Dorota Benešová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "7. 2. 1855 Chotělice 47",
+   "rok": 1855,
+   "typ": "přesně",
+   "datum": "1855-02-07",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "zemřela jako dítě (křížek u jména)",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Benešová",
+  "rokRazeni": 1855,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjf2",
+  "jmeno": "Františka Benešová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "24. 9. 1856 Chotělice 47",
+   "rok": 1856,
+   "typ": "přesně",
+   "datum": "1856-09-24",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "zemřela jako dítě (křížek u jména)",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Benešová",
+  "rokRazeni": 1856,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjf3",
+  "jmeno": "František Beneš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "15. 10. 1857 Chotělice 47",
+   "rok": 1857,
+   "typ": "přesně",
+   "datum": "1857-10-15",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "zemřel jako dítě (křížek u jména)",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Beneš",
+  "rokRazeni": 1857,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjf4",
+  "jmeno": "František Beneš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "16. 11. 1858 Chotělice 47",
+   "rok": 1858,
+   "typ": "přesně",
+   "datum": "1858-11-16",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "zemřel jako dítě (křížek u jména)",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Beneš",
+  "rokRazeni": 1858,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjf5",
+  "jmeno": "Cecilie Benešová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "1. 9. 1860 Chotělice 47",
+   "rok": 1860,
+   "typ": "přesně",
+   "datum": "1860-09-01",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "zemřela jako dítě (křížek u jména)",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Benešová",
+  "rokRazeni": 1860,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjmar_1",
+  "jmeno": "Vincenc Veselý",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "krejčí, Chotělice 6; syn Josefa Veselého a Barbory Horákové",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "krejčí"
+  ],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Veselý",
+  "rokRazeni": 1826,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjm1",
+  "jmeno": "Barbora Veselá",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "21. 12. 1855 Chotělice 6",
+   "rok": 1855,
+   "typ": "přesně",
+   "datum": "1855-12-21",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "15. 2. 1863",
+   "rok": 1863,
+   "typ": "přesně",
+   "datum": "1863-02-15"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Veselá",
+  "rokRazeni": 1855,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "cjm2",
+  "jmeno": "Antonín Veselý",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "17. 12. 1858 Chotělice 6",
+   "rok": 1858,
+   "typ": "přesně",
+   "datum": "1858-12-17",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1301"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Veselý",
+  "rokRazeni": 1858,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "krjo2",
+  "jmeno": "Josef Křišpín",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "19. 1. 1792 Robousy 6",
+   "rok": 1792,
+   "typ": "přesně",
+   "datum": "1792-01-19",
+   "misto": "Robousy"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1302"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpín",
+  "rokRazeni": 1792,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "erj1",
+  "jmeno": "Josef Erban",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1820 Robousy 26",
+   "rok": 1820,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "12. 8. 1828 Robousy 26, 8 let",
+   "rok": 1828,
+   "typ": "přesně",
+   "datum": "1828-08-12",
+   "misto": "Robousy"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1303"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Erban",
+  "rokRazeni": 1820,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "krva61",
+  "jmeno": "Anna Křišpínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1827 Robousy 6",
+   "rok": 1827,
+   "typ": "asi",
+   "misto": "Robousy"
+  },
+  "umrti": {
+   "text": "1. 3. 1830 Robousy 6, 3 roky",
+   "rok": 1830,
+   "typ": "přesně",
+   "datum": "1830-03-01",
+   "misto": "Robousy"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1304"
+  ],
+  "povolani": [],
+  "mista": [
+   "Robousy"
+  ],
+  "prijmeni": "Křišpínová",
+  "rokRazeni": 1827,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "du9",
+  "jmeno": "Cecilie Dušková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "20. 10. 1860 Chotělice 57",
+   "rok": 1860,
+   "typ": "přesně",
+   "datum": "1860-10-20",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1305"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice",
+   "Smidary"
+  ],
+  "prijmeni": "Dušková",
+  "rokRazeni": 1860,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "du9_1",
+  "jmeno": "Jan Dejl",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "* 1856, nemanželský syn Anny Dejlové z Chomutic; služebný ve dvoře v Chotělicích",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1305"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Dejl",
+  "rokRazeni": 1860,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "bujan",
+  "jmeno": "Jan Bureš",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "7. 11. 1860 Chotělice",
+   "rok": 1860,
+   "typ": "přesně",
+   "datum": "1860-11-07",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "dělník, Chotělice 7",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1306"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice",
+   "Smidary"
+  ],
+  "prijmeni": "Bureš",
+  "rokRazeni": 1860,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "bujan_1",
+  "jmeno": "Františka Řeháčková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "* 4. 10. 1859, dcera Františka Řeháčka z č. 26 a Anny Havelkové",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1306"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Řeháčková",
+  "rokRazeni": 1860,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "mamar",
+  "jmeno": "Marie Malátová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "21. 1. 1862 Chotělice 56",
+   "rok": 1862,
+   "typ": "přesně",
+   "datum": "1862-01-21",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1307"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice",
+   "Smidary"
+  ],
+  "prijmeni": "Malátová",
+  "rokRazeni": 1862,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "mamar_1",
+  "jmeno": "Antonín Horáček",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "obuvník ve Smidarech, * 1862; syn Antonína Horáčka a Kristiny Brádlové",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1307"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "švec a obuvník"
+  ],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Horáček",
+  "rokRazeni": 1862,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "du8_1",
+  "jmeno": "Josefa Serafínová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "* 20. 1. 1865, dcera Františka Serafína a Františky Hátlové",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1308"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Serafínová",
+  "rokRazeni": 1858,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "mafr2",
+  "jmeno": "František Malát",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "9. 11. 1863 Chotělice",
+   "rok": 1863,
+   "typ": "přesně",
+   "datum": "1863-11-09",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "dělník, Chotělice 76",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1309"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice",
+   "Smidary"
+  ],
+  "prijmeni": "Malát",
+  "rokRazeni": 1863,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "mafr2_1",
+  "jmeno": "Josefa Konečná",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "* 23. 5. 1867 Veselská Lhota 24, dcera Jana Konečného a Anny Vítkové",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1309"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Smidary"
+  ],
+  "prijmeni": "Konečná",
+  "rokRazeni": 1863,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ci1s",
+  "jmeno": "Syn Čiperův (nepojmenovaný)",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "17. 1. 1780 Osek 32",
+   "rok": 1780,
+   "typ": "přesně",
+   "datum": "1780-01-17",
+   "misto": "Osek 32"
+  },
+  "umrti": {
+   "text": "17. 1. 1780 Osek 32",
+   "rok": 1780,
+   "typ": "přesně",
+   "datum": "1780-01-17",
+   "misto": "Osek 32"
+  },
+  "popis": "pokřtěn jen porodní bábou",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1311"
+  ],
+  "povolani": [
+   "porodní bába"
+  ],
+  "mista": [
+   "Osek"
+  ],
+  "prijmeni": "Čiperův",
+  "rokRazeni": 1780,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "pa436k",
+  "jmeno": "Kateřina Pavlásková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "23. 1. 1778 Dvořiště 1",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-01-23",
+   "misto": "Dvořiště"
+  },
+  "umrti": {
+   "text": "20. 5. 1778 Dvořiště 1",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-05-20",
+   "misto": "Dvořiště"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1312",
+   "N1324"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Pavlásková",
+  "rokRazeni": 1778,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ne1dor",
+  "jmeno": "Dorota Nepimachová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 4. 11. 1760 Chroustov",
+   "rok": 1760,
+   "typ": "přesně",
+   "datum": "1760-11-04",
+   "misto": "Chroustov"
+  },
+  "umrti": {
+   "text": "po březnu 1784",
+   "rok": 1784,
+   "typ": "po"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1313",
+   "N1330"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chroustov"
+  ],
+  "prijmeni": "Nepimachová",
+  "rokRazeni": 1760,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ne1dor_1",
+  "jmeno": "Jan Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Chroustov 16, syn Václava Sládka",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1313"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Chroustov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1760,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "sl5t3_1",
+  "jmeno": "Anna Valentová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 11,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "dcera zemřelého Václava Valenty z Oseka",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1314"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Žlunice"
+  ],
+  "prijmeni": "Valentová",
+  "rokRazeni": 1729,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "mi1jos",
+  "jmeno": "Josef Mifek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 18. 6. 1793 Milíčeves 21",
+   "rok": 1793,
+   "typ": "přesně",
+   "datum": "1793-06-18",
+   "misto": "Milíčeves"
+  },
+  "umrti": null,
+  "popis": "psán Michek",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1318"
+  ],
+  "povolani": [],
+  "mista": [
+   "Milíčeves"
+  ],
+  "prijmeni": "Mifek",
+  "rokRazeni": 1793,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a872",
+  "jmeno": "Matěj Pavlásek",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 872,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "po 22. 1. 1769",
+   "rok": 1769,
+   "typ": "po"
+  },
+  "popis": "Dvořiště",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1319",
+   "N1320"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Pavlásek",
+  "rokRazeni": 1713,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a873",
+  "jmeno": "Marie",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 873,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "po říjnu 1746",
+   "rok": 1746,
+   "typ": "po"
+  },
+  "popis": "Dvořiště",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1319",
+   "N1320"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Marie",
+  "rokRazeni": 1713,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pa872d",
+  "jmeno": "Dorota Pavlásková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 12. 6. 1744 Dvořiště",
+   "rok": 1744,
+   "typ": "přesně",
+   "datum": "1744-06-12",
+   "misto": "Dvořiště"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1320"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště",
+   "Žlunice"
+  ],
+  "prijmeni": "Pavlásková",
+  "rokRazeni": 1744,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "pa872d_1",
+  "jmeno": "Martin Moravec",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Kněžic",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1320"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Kněžice",
+   "Žlunice"
+  ],
+  "prijmeni": "Moravec",
+  "rokRazeni": 1744,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ne1vac",
+  "jmeno": "Václav Nepimach",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 28. 9. 1746 Chroustov",
+   "rok": 1746,
+   "typ": "přesně",
+   "datum": "1746-09-28",
+   "misto": "Chroustov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1322"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chroustov"
+  ],
+  "prijmeni": "Nepimach",
+  "rokRazeni": 1746,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ne1ja2",
+  "jmeno": "Jan Nepimach mladší",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 3. 4. 1748 Chroustov (rok podle pořadí listů)",
+   "rok": 1748,
+   "typ": "přesně",
+   "datum": "1748-04-03",
+   "misto": "Chroustov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1323"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chroustov"
+  ],
+  "prijmeni": "mladší",
+  "rokRazeni": 1748,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a437",
+  "jmeno": "Dorota",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 437,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "po březnu 1784",
+   "rok": 1784,
+   "typ": "po"
+  },
+  "popis": "Dvořiště 1",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1324",
+   "N1332"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Dorota",
+  "rokRazeni": 1746,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pa436j",
+  "jmeno": "Josef Pavlásek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "10. 9. 1775 Dvořiště 1",
+   "rok": 1775,
+   "typ": "přesně",
+   "datum": "1775-09-10",
+   "misto": "Dvořiště"
+  },
+  "umrti": {
+   "text": "nejspíš před rokem 1791",
+   "rok": 1791,
+   "typ": "před"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1325"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Pavlásek",
+  "rokRazeni": 1775,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pa436k1",
+  "jmeno": "Kateřina Pavlásková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "23. 12. 1776 Dvořiště 1",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-12-23",
+   "misto": "Dvořiště"
+  },
+  "umrti": {
+   "text": "nejspíš před lednem 1778",
+   "rok": 1778,
+   "typ": "před"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1325"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Pavlásková",
+  "rokRazeni": 1776,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pa872a",
+  "jmeno": "Alžběta Pavlásková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 31. 5. 1739 Dvořiště",
+   "rok": 1739,
+   "typ": "přesně",
+   "datum": "1739-05-31",
+   "misto": "Dvořiště"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1326"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Pavlásková",
+  "rokRazeni": 1739,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "pa872b",
+  "jmeno": "Barbora Pavlásková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 3. 12. 1741 Dvořiště",
+   "rok": 1741,
+   "typ": "přesně",
+   "datum": "1741-12-03",
+   "misto": "Dvořiště"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1327"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Pavlásková",
+  "rokRazeni": 1741,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "pa872r",
+  "jmeno": "Rozina Pavlásková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 18. 7. 1748 Dvořiště",
+   "rok": 1748,
+   "typ": "přesně",
+   "datum": "1748-07-18",
+   "misto": "Dvořiště"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1328"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Pavlásková",
+  "rokRazeni": 1748,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "pa872a1",
+  "jmeno": "Václav Pavlásek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 6. 10. 1765 Dvořiště",
+   "rok": 1765,
+   "typ": "přesně",
+   "datum": "1765-10-06",
+   "misto": "Dvořiště"
+  },
+  "umrti": null,
+  "popis": "nemanželský",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1326"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Pavlásek",
+  "rokRazeni": 1765,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pa872r1",
+  "jmeno": "Kateřina Pavlásková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "4. 7. 1778 Žlunice",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-07-04",
+   "misto": "Žlunice"
+  },
+  "umrti": null,
+  "popis": "nemanželská",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1328"
+  ],
+  "povolani": [],
+  "mista": [
+   "Žlunice"
+  ],
+  "prijmeni": "Pavlásková",
+  "rokRazeni": 1778,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "ne1ann",
+  "jmeno": "Anna Nepimachová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "křest 24. 7. 1749 Chroustov",
+   "rok": 1749,
+   "typ": "přesně",
+   "datum": "1749-07-24",
+   "misto": "Chroustov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1329"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chroustov"
+  ],
+  "prijmeni": "Nepimachová",
+  "rokRazeni": 1749,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "pa436m1",
+  "jmeno": "Václav Pavlásek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "25. 7. 1779 Dvořiště 1",
+   "rok": 1779,
+   "typ": "přesně",
+   "datum": "1779-07-25",
+   "misto": "Dvořiště"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1332"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Pavlásek",
+  "rokRazeni": 1779,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pa436m2",
+  "jmeno": "Jan Pavlásek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "31. 12. 1781 Dvořiště 1",
+   "rok": 1781,
+   "typ": "přesně",
+   "datum": "1781-12-31",
+   "misto": "Dvořiště"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1332"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Pavlásek",
+  "rokRazeni": 1781,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "pa436m3",
+  "jmeno": "Josef Pavlásek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "25. 3. 1784 Dvořiště 1",
+   "rok": 1784,
+   "typ": "přesně",
+   "datum": "1784-03-25",
+   "misto": "Dvořiště"
+  },
+  "umrti": {
+   "text": "nejspíš před rokem 1791",
+   "rok": 1791,
+   "typ": "před"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1332"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dvořiště"
+  ],
+  "prijmeni": "Pavlásek",
+  "rokRazeni": 1784,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "ne1dord1",
+  "jmeno": "Jan Sládek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "20. 1. 1782 Chroustov 16",
+   "rok": 1782,
+   "typ": "přesně",
+   "datum": "1782-01-20",
+   "misto": "Chroustov 16"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1333"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chroustov"
+  ],
+  "prijmeni": "Sládek",
+  "rokRazeni": 1782,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "ne1dord2",
+  "jmeno": "Anna Sládková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "19. 3. 1784 Chroustov 16",
+   "rok": 1784,
+   "typ": "přesně",
+   "datum": "1784-03-19",
+   "misto": "Chroustov 16"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1333"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chroustov"
+  ],
+  "prijmeni": "Sládková",
+  "rokRazeni": 1784,
   "pres": [],
   "jistota": "pravdepodobne"
  }
