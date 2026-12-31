@@ -7131,5 +7131,19 @@
   "nalezy": [
    "N1491"
   ]
+ },
+ {
+  "id": "mr1jan-mr1jan_3",
+  "otec": "mr1jan",
+  "matka": "mr1jan_3",
+  "svatba": {
+   "text": "mezi 28. 4. a 28. 7. 1804",
+   "rok": 1804,
+   "typ": "mezi"
+  },
+  "stav": "P",
+  "nalezy": [
+   "N1495"
+  ]
  }
 ]

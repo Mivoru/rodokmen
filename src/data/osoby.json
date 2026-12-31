@@ -23680,7 +23680,7 @@
    "rok": 1808,
    "typ": "po"
   },
-  "popis": "chalupník, Dymokury 90 (od roku 1805 č. 52), svědek na sestřině svatbě, dvakrát ženatý",
+  "popis": "chalupník, Dymokury 90 (od roku 1805 č. 52), svědek na sestřině svatbě, nejspíš třikrát ženatý",
   "stav": "D",
   "prameny": "",
   "nalezy": [
@@ -64427,15 +64427,18 @@
   "vetev": 27,
   "narozeni": null,
   "umrti": {
-   "text": "mezi 4. 12. 1803 a 13. 11. 1804",
-   "rok": 1803,
-   "typ": "mezi"
+   "text": "28. 4. 1804 Dymokury 90, 34 let",
+   "rok": 1804,
+   "typ": "přesně",
+   "datum": "1804-04-28",
+   "misto": "Dymokury"
   },
   "popis": "z Dymokur 38; první manželka",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1491"
+   "N1491",
+   "N1494"
   ],
   "prizeny": true,
   "povolani": [],
@@ -64463,12 +64466,19 @@
    "datum": "1803-12-04",
    "misto": "Dymokury"
   },
-  "umrti": null,
-  "popis": "u křtu křížek, nejspíš zemřel malý",
+  "umrti": {
+   "text": "31. 3. 1805 Dymokury 52",
+   "rok": 1805,
+   "typ": "přesně",
+   "datum": "1805-03-31",
+   "misto": "Dymokury"
+  },
+  "popis": "zemřel v roce a čtvrt",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1491"
+   "N1491",
+   "N1494"
   ],
   "povolani": [],
   "mista": [
@@ -64494,12 +64504,19 @@
    "datum": "1805-09-23",
    "misto": "Dymokury"
   },
-  "umrti": null,
-  "popis": "",
+  "umrti": {
+   "text": "18. 8. 1806 Dymokury 52",
+   "rok": 1806,
+   "typ": "přesně",
+   "datum": "1806-08-18",
+   "misto": "Dymokury"
+  },
+  "popis": "zemřela v necelém roce",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1491"
+   "N1491",
+   "N1494"
   ],
   "povolani": [],
   "mista": [
@@ -64889,6 +64906,167 @@
   ],
   "prijmeni": "Benešová",
   "rokRazeni": 1879,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "mr1jan_3",
+  "jmeno": "Alžběta",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": null,
+  "umrti": {
+   "text": "28. 7. 1804 Dymokury 90, 29 let",
+   "rok": 1804,
+   "typ": "přesně",
+   "datum": "1804-07-28",
+   "misto": "Dymokury"
+  },
+  "popis": "příjmení neznámé; nejspíš druhá manželka",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1495"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Dymokury"
+  ],
+  "prijmeni": "Alžběta",
+  "rokRazeni": 1774,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "mr1janh4",
+  "jmeno": "Dorota Mrákotová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 4. 5. 1807 Dymokury 52",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-05-04",
+   "misto": "Dymokury"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1494"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dymokury"
+  ],
+  "prijmeni": "Mrákotová",
+  "rokRazeni": 1807,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "mr1annh4",
+  "jmeno": "Josef Fiala",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1799 (věk při úmrtí)",
+   "rok": 1799,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "16. 4. 1807 Dymokury 66, 8 let",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-04-16",
+   "misto": "Dymokury"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1494"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dymokury"
+  ],
+  "prijmeni": "Fiala",
+  "rokRazeni": 1799,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "mr1annh5",
+  "jmeno": "Anna Fialová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 1. 3. 1807 Dymokury 66",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-03-01",
+   "misto": "Dymokury"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1495"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dymokury"
+  ],
+  "prijmeni": "Fialová",
+  "rokRazeni": 1807,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "mr1kath3",
+  "jmeno": "František Zmrzlík",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "křest 7. 2. 1807 Dymokury 56",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-02-07",
+   "misto": "Dymokury"
+  },
+  "umrti": null,
+  "popis": "u křtu křížek, nejspíš zemřel malý",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1494"
+  ],
+  "povolani": [],
+  "mista": [
+   "Dymokury"
+  ],
+  "prijmeni": "Zmrzlík",
+  "rokRazeni": 1807,
   "pres": [],
   "jistota": "dolozeno"
  }

@@ -7626,6 +7626,11 @@
  },
  {
   "rodina": "mr1jan-mr1jan_1",
+  "dite": "mr1janh4",
+  "stav": "D"
+ },
+ {
+  "rodina": "mr1jan-mr1jan_1",
   "dite": "mr1janh3",
   "stav": "D"
  },
@@ -7646,7 +7651,17 @@
  },
  {
   "rodina": "mr1ann_1-mr1ann",
+  "dite": "mr1annh4",
+  "stav": "D"
+ },
+ {
+  "rodina": "mr1ann_1-mr1ann",
   "dite": "mr1annh1",
+  "stav": "P"
+ },
+ {
+  "rodina": "mr1ann_1-mr1ann",
+  "dite": "mr1annh5",
   "stav": "P"
  },
  {
@@ -7663,6 +7678,11 @@
   "rodina": "mr1kat_1-mr1kat",
   "dite": "mr1kath1",
   "stav": "P"
+ },
+ {
+  "rodina": "mr1kat_1-mr1kat",
+  "dite": "mr1kath3",
+  "stav": "D"
  },
  {
   "rodina": "mr1kat_1-mr1kat",
