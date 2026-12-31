@@ -2922,7 +2922,7 @@
  {
   "rodina": "a448-a449",
   "dite": "a224",
-  "stav": "P"
+  "stav": "D"
  },
  {
   "rodina": "a450-a451",
@@ -2937,6 +2937,16 @@
  {
   "rodina": "a452-a453",
   "dite": "su3vac",
+  "stav": "P"
+ },
+ {
+  "rodina": "a452-a453",
+  "dite": "sulmar",
+  "stav": "P"
+ },
+ {
+  "rodina": "a452-a453",
+  "dite": "suljus",
   "stav": "P"
  },
  {
@@ -2980,23 +2990,23 @@
   "stav": "D"
  },
  {
-  "rodina": "a900-x",
-  "dite": "a450",
-  "stav": "P"
- },
- {
   "rodina": "a902-a903",
   "dite": "a451",
   "stav": "P"
  },
  {
-  "rodina": "a904-x",
-  "dite": "a452",
-  "stav": "P"
+  "rodina": "a902-a903",
+  "dite": "besjak",
+  "stav": "D"
  },
  {
-  "rodina": "a906-x",
-  "dite": "a453",
+  "rodina": "a902-a903",
+  "dite": "besalz",
+  "stav": "D"
+ },
+ {
+  "rodina": "a904-x",
+  "dite": "a452",
   "stav": "P"
  },
  {
@@ -7266,8 +7276,13 @@
  },
  {
   "rodina": "a962-a963",
+  "dite": "tomjan",
+  "stav": "D"
+ },
+ {
+  "rodina": "a962-a963",
   "dite": "a481",
-  "stav": "P"
+  "stav": "D"
  },
  {
   "rodina": "ne1dorm2-ne1dor",
@@ -8081,13 +8096,38 @@
  },
  {
   "rodina": "a228-a229",
+  "dite": "cerjan",
+  "stav": "D"
+ },
+ {
+  "rodina": "a228-a229",
+  "dite": "cervoj",
+  "stav": "D"
+ },
+ {
+  "rodina": "a228-a229",
+  "dite": "cermar",
+  "stav": "D"
+ },
+ {
+  "rodina": "a228-a229",
   "dite": "a114",
   "stav": "D"
  },
  {
   "rodina": "a230-a231",
   "dite": "a115",
-  "stav": "P"
+  "stav": "D"
+ },
+ {
+  "rodina": "a230-a231",
+  "dite": "silmar",
+  "stav": "D"
+ },
+ {
+  "rodina": "a230-a231",
+  "dite": "silmat",
+  "stav": "D"
  },
  {
   "rodina": "a232-a233",
@@ -9822,6 +9862,81 @@
  {
   "rodina": "a966-a967",
   "dite": "a483",
+  "stav": "D"
+ },
+ {
+  "rodina": "a456-a457",
+  "dite": "a228",
+  "stav": "D"
+ },
+ {
+  "rodina": "a458-a459",
+  "dite": "a229",
+  "stav": "D"
+ },
+ {
+  "rodina": "a460-a461",
+  "dite": "a230",
+  "stav": "D"
+ },
+ {
+  "rodina": "a462-a463",
+  "dite": "a231",
+  "stav": "D"
+ },
+ {
+  "rodina": "a462-a463",
+  "dite": "fraimar",
+  "stav": "D"
+ },
+ {
+  "rodina": "fraimarm-fraimar",
+  "dite": "skafra",
+  "stav": "D"
+ },
+ {
+  "rodina": "fraimarm-fraimar",
+  "dite": "skakat",
+  "stav": "D"
+ },
+ {
+  "rodina": "fraimarm-fraimar",
+  "dite": "skajan",
+  "stav": "D"
+ },
+ {
+  "rodina": "fraimarm-fraimar",
+  "dite": "skamat",
+  "stav": "D"
+ },
+ {
+  "rodina": "fraimarm-fraimar",
+  "dite": "skavac",
+  "stav": "D"
+ },
+ {
+  "rodina": "a906-a907",
+  "dite": "a453",
+  "stav": "P"
+ },
+ {
+  "rodina": "a900-a901",
+  "dite": "novjan",
+  "stav": "P"
+ },
+ {
+  "rodina": "a900-a901",
+  "dite": "a450",
+  "stav": "P"
+ },
+ {
+  "rodina": "a980-x",
+  "dite": "a490",
+  "stav": "D"
+ },
+ {
+  "rodina": "a982-x",
+  "dite": "a491",
   "stav": "D"
  }
 ]

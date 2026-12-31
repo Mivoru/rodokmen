@@ -8339,7 +8339,7 @@
  "N1651": {
   "nadpis": "Anna Černá: narození 16. 10. 1843",
   "stav": "D",
-  "text": "Zdemyslice 32, * 16. 10. 1843, křest 17. 10.; otec Josef Černý, domkář, syn † Vojtěcha Černého, domkáře z č. 32, a Marie roz. Fialové ze Žákavy 8; matka Kateřina, dcera † Matěje Špilhánka, chalupníka z Hradiště 11, a Doroty z Vlčic 20 (příjmení čtené nejistě, Hamitová nebo Haaitová).",
+  "text": "Zdemyslice 32, * 16. 10. 1843, křest 17. 10.; otec Josef Černý, domkář, syn † Vojtěcha Černého, domkáře z č. 32, a Marie roz. Fialové ze Žákavy 8; matka Kateřina, dcera † Matěje Špilhánka, chalupníka z Hradiště 11, a Doroty z Vlčic 20 (příjmení čtené nejistě, oprava 31. 12. 2026: čte se Fraitová).",
   "zdroj": "Porta, Blovice 16 (30060337), snímek 1690",
   "predek": 57
  },
@@ -8615,5 +8615,194 @@
   "text": "Veselá 14: František Špachman, havíř z Veselé 14, 35 let, svobodný, syn Františka Špachmana, zámečníka z Veselé 14, a Marie rozené Šulové z Veselé 15 × Anna Černá, Veselá 14, 26 let, svobodná, dcera Josefa Černého, domkáře z Domyslic, a Kateřiny rozené Šilhánkové z Hradiště 11. Svědci František Pech, kostelník z Mirošova 88, a František Mirošovský (?), tkadlec z Mirošova 91. Matka i dům Hradiště 11 se shodují s křtem z října 1843, věk 26 let je o rok nižší. Marie Soukupová v zápisech z let 1882 a 1907 je tedy nevlastní matka, druhá žena Josefa Černého.",
   "zdroj": "Porta, Mirošov 15, snímek 2290 (s. 227)",
   "predek": 56
+ },
+ "N1695": {
+  "nadpis": "Jan Černý, bratr Josefa Černého (114): svatba 24. 11. 1840",
+  "stav": "D",
+  "text": "Hradiště 33: Jan Černý, mistr kovářský z Hradiště, vdovec, 40 let, syn Vojtěcha Černého, domkáře ze Zdemyslic 32, a Marie Fialové ze Žákavy 8 × Anna, Vlčice 29, svobodná, 21 let, dcera Jana Růžičky, mistra kolářského z Vlčic 29, a Doroty z Lukavice (?) 14 (příjmení čtené nejistě). Svědci František Fiala, mistr bednářský z Hradiště 21, a druhý svědek, mistr krejčovský z Vlčic 20. Oba rodiče i s domy se shodují s křtem Anny Černé (57) z října 1843. Jméno první manželky zápis neuvádí.",
+  "zdroj": "Porta, Blovice 24, snímek 1330",
+  "predek": 114
+ },
+ "N1696": {
+  "nadpis": "Josef Černý (114) × Kateřina Šilhánková (115): svatba 9. 2. 1836",
+  "stav": "D",
+  "text": "Zdemyslice 32: Josef Černý, domkář, 24 let, svobodný, syn Vojtěcha Černého, domkáře ze Zdemyslic 32, a Marie rozené Fialové ze Žákavy 8 × Kateřina, Hradiště 10, 27 let, svobodná, dcera † Matěje Šilhánka, chalupníka z Hradiště 10, a Doroty z Vlčic 20. Svědci rychtář z Bohušova (jméno čtené nejistě) a Jan Černý, mistr kovářský z Hradiště, ženichův bratr. Příjmení Doroty je tu čtené Kuklová (?), křest vnučky Anny z října 1843 (Blovice 16, snímek 1690) má Fraitová z Vlčic 20. Ve Vlčicích 20 Fraitovi opravdu žili: Marie Fraitová (svatba syna 5. 2. 1839, Blovice 24, snímek 1220) a Jan Frait, mistr krejčovský (24. 11. 1840, snímek 1330). Dřívější čtení Hamitová bylo mylné. Číslo domu je v roce 1836 Hradiště 10, v letech 1843 a 1871 Hradiště 11. Matěj zemřel před únorem 1836.",
+  "zdroj": "Porta, Blovice 24, snímek 0970 (s. 95)",
+  "predek": 115
+ },
+ "N1697": {
+  "nadpis": "Marie Černá, sestra Josefa Černého (114): křest 26. 2. 1810",
+  "stav": "D",
+  "text": "Zdemyslice 33, narozená i křtěná 26. 2. 1810. Otec Vojtěch Černý, domkář, syn Matěje, domkáře ze Zdemyslic, a Anny Štěpánové z Borku (?). Matka Marie, dcera Matouše Fialy (psáno Figala), sedláka ze Žákavy, a Anny z Plzence. Kmotři Marie Růžičková, kovářka ze Zdemyslic, a její manžel Jan Růžička. S předky 228 a 229 souhlasí jména, příjmení, obec původu matky i stav domkáře; dům je tu 33, později 32.",
+  "zdroj": "Porta, Blovice 14, snímek 1190",
+  "predek": 228
+ },
+ "N1698": {
+  "nadpis": "Marie Šilhánková, sestra Kateřiny (115): křest 13. 5. 1810",
+  "stav": "D",
+  "text": "Hradiště 10, narozená i křtěná 13. 5. 1810. Otec Matěj Šilhánek, chalupník z Hradiště, syn Tomáše Šilhánka, chalupníka z Hradiště, a Lidmily Černé z Hradiště. Matka Dorota, dcera Vojtěcha Fraita (psáno Freyt), podruha z Vlčic, a Barbory Švorcové (?) ze Zdemyslic. Kmotři Kateřina Budilovská, řeznice z Blovic, a Jan Chrudimský, mistr truhlářský, měšťan a kostelník z Blovic. Dům 10, jména rodičů i Vlčice souhlasí se svatbou Kateřiny z roku 1836 a potvrzují příjmení Fraitová.",
+  "zdroj": "Porta, Blovice 14, snímek 1270",
+  "predek": 230
+ },
+ "N1699": {
+  "nadpis": "Kateřina Šilhánková (115): křest 12. 9. 1807",
+  "stav": "D",
+  "text": "Hradiště 10, narozená i křtěná 12. 9. 1807. Otec Matěj Šilhánek, chalupník z Hradiště; matka Dorota, dcera Vojtěcha Fraita (psáno Fragt), podruha z Vlčic, a Barbory Škvorcové ze Zdemyslic. Kmotři Jan Chrudimský, kostelník z Blovic, a Kateřina Budilovská, bába z Blovic; stejní kmotři jako u sestry Marie roku 1810. Při svatbě 9. 2. 1836 má zapsáno 27 let, skutečně jí bylo 28. Mladší Kateřina se rodičům do srpna 1810 nenarodila, dům, rodiče i původ matky souhlasí se svatbou.",
+  "zdroj": "Porta, Blovice 14, snímek 0510",
+  "predek": 115
+ },
+ "N1700": {
+  "nadpis": "Vojtěch Černý ml., bratr Josefa Černého (114): narození 18. 6. 1807",
+  "stav": "D",
+  "text": "Zdemyslice 32, křest 19. 6. 1807. Otec Vojtěch Černý, podruh ze Zdemyslic; matka Marie, dcera Matouše Fialy (psáno Figala), sedláka ze Žákavy, a Anny z Plzence. Kmotři Vojtěch Růžička, kovář z Přešína (?), a Marie Růžičková, kovářka ze Zdemyslic. Druhý zápis se stejnými prarodiči ze Žákavy jako křest Marie z února 1810.",
+  "zdroj": "Porta, Blovice 14, snímek 0450",
+  "predek": 228
+ },
+ "N1701": {
+  "nadpis": "Marie Fraitová, sestra Doroty (231), a mlynář Josef Škarda",
+  "stav": "D",
+  "text": "Kateřina Škardová, narozená i křtěná 12. 3. 1807, Hladoměř 49 (snímek 0380), a Jan Škarda, 25. 6. 1809, Hladoměř u Vlčic 49 (snímek 1010). Otec Josef Škarda, mlynář, syn Martina, mlynáře z Podždárského mlýna, a Voršily Řeřábkové z Vlčic. Matka Marie, dcera Vojtěcha Fraita, podruha, roku 1809 domkáře z Vlčic, a Barbory Švorcové (Škvorcové) ze Zdemyslic, tedy sestra Doroty. Další synové podle svateb: Matěj, mlynářský mistr a měšťan v Blovicích, 27 let, 28. 11. 1837 × Barbora Votrubová, 32, vdova po Josefu Červenkovi (?) (Blovice 24, snímek 1140); František, mlynářský mistr, Nová Huť 49, 35 let, 5. 2. 1839 × Marie Doláková (?), 39, dcera mlynáře Bartoloměje ze Staré Huti 1 (snímek 1220). U obou matka Marie Fraitová z Vlčic 20.",
+  "zdroj": "Porta, Blovice 14, snímky 0380 a 1010; Blovice 24, snímky 1140 a 1220",
+  "predek": 462
+ },
+ "N1702": {
+  "nadpis": "Matěj Škarda, synovec Doroty Fraitové (231): narození 27. 2. 1811",
+  "stav": "D",
+  "text": "Hladoměř 49, narozen i křtěn 27. 2. 1811. Otec Josef, mlynář z Hladoměře, syn zemřelého Martina Škardy, mlynáře, a Voršily Řeřábkové; matka Marie, dcera Vojtěcha Fraita, podruha z Vlčic, a Barbory Švorcové ze Zdemyslic. Při svatbě 28. 11. 1837 mu tedy bylo 26 let, zapsáno má 27.",
+  "zdroj": "Porta, Blovice 14, snímek 1570",
+  "predek": 462
+ },
+ "N1704": {
+  "nadpis": "Adam Špachman (448): úmrtí 11. 8. 1768",
+  "stav": "D",
+  "text": "Veselá: „Adamus Spochmon faber serarius, aetatis suae 50 annorum, in domo propria“, pohřben 13. 8. na hřbitově sv. Jakuba. Ves, jméno i řemeslo zámečníka odpovídají otci Jana (224).",
+  "zdroj": "Porta, Mirošov 07 (ID 30065823), sken 20 vpravo",
+  "predek": 448
+ },
+ "N1705": {
+  "nadpis": "Alžběta Špachmanová (449): úmrtí 17. 9. 1787",
+  "stav": "D",
+  "text": "Veselá 14, „Alzbyeta Sspochmonowa Zamecznicze“, 60 let. Dům a řemeslo odpovídají synovi Janovi (224), zámečníkovi z čp. 14; jméno Alžběta souhlasí s křty 1754 a 1757. Zápis z roku 1837 ji uvádí jako Evu. Manžel v zápise není.",
+  "zdroj": "Porta, Mirošov 07 (ID 30065823), sken 122 (fol. 112)",
+  "predek": 449
+ },
+ "N1706": {
+  "nadpis": "Matěj Šula (452): úmrtí 18. 1. 1805",
+  "stav": "D",
+  "text": "Veselá 22, „Matieg Ssula“, zemřel stářím, věk čten 83 (?) nebo 85. Dům 22 je týž jako roku 1773. Vazba na Jana Šulu (226) zůstává pravděpodobná.",
+  "zdroj": "Porta, Mirošov 07 (ID 30065823), sken 125 vlevo",
+  "predek": 452
+ },
+ "N1707": {
+  "nadpis": "Kateřina Škrabalová (453): křest 14. 11. 1726",
+  "stav": "D",
+  "text": "Milínov, narozena 13. 11.: otec Bartoloměj Škrabala, podruh milínovský, matka Lydmilla; kmotra Dorota Šrámbová (?), svědci Pavel Vyleta, krejčí, a Anna Kotorka (?). Otec souhlasí se svatbou 23. 11. 1749 a věk s úmrtím 11. 2. 1762.",
+  "zdroj": "Porta, Chválenice 01 (ID 30063113), sken 103 vlevo",
+  "predek": 453
+ },
+ "N1708": {
+  "nadpis": "Kateřina Šulová (453): úmrtí 11. 2. 1762",
+  "stav": "D",
+  "text": "Veselá, „Catharina uxor Mathiae Schula rustici, aetatis 35 annorum“, pohřbena 13. 2. u sv. Jakuba. Opravuje dřívější údaj „po 2. 10. 1773“: Kateřina z čp. 22, která tehdy porodila mrtvé dítě, je druhá Matějova žena, nejspíš zemřelá 20. 8. 1805 (Mirošov 07, sken 125).",
+  "zdroj": "Porta, Mirošov 04 (ID 30065820), sken 108 vpravo",
+  "predek": 453
+ },
+ "N1709": {
+  "nadpis": "Jan Nový (450): nejspíš křest 30. 5. 1742",
+  "stav": "P",
+  "text": "Milínov, narozen 29. 5., Jan Nepomucký: otec Tomáš Nový, soused, matka Kateřina; kmotr Jan Pokorný, šenkýř. Tíž rodiče křtili 30. 5. 1741 staršího Jana Křtitele (sken 72); jeho úmrtí není ověřené, předkem tedy může být i on. Otec odpovídá svatbě 3. 2. 1782.",
+  "zdroj": "Porta, Chválenice 05 (ID 30063117), sken 79 vpravo",
+  "predek": 450
+ },
+ "N1710": {
+  "nadpis": "Ludmila Beštová (451): křest 7. 4. 1750",
+  "stav": "D",
+  "text": "Losiná, narozena 6. 4.: otec Václav Bešta, matka Kateřina; kmotra Kateřina Lintaurová (?). Rodiče i ves souhlasí s křtem její dcery 19. 5. 1779, jiná Ludmila Beštová v rejstříku 1732–1775 není. Totožnost s matkou Ludmily Nové (225) zůstává pravděpodobná.",
+  "zdroj": "Porta, Chválenice 09 (ID 30063121), sken 38 vpravo",
+  "predek": 451
+ },
+ "N1711": {
+  "nadpis": "Václav Bešta (902): úmrtí 24. 7. 1771",
+  "stav": "D",
+  "text": "Losiná 3, „Wenceslaus Bessta rusticus, conjux Catharina“, věk čten 82, první číslice může být omyl (děti měl ještě roku 1765). Dům, stav i manželka souhlasí.",
+  "zdroj": "Porta, Chválenice 07 (ID 30063119), sken 73 vlevo",
+  "predek": 902
+ },
+ "N1712": {
+  "nadpis": "Marie Magdalena Tomanová (481): křest 7. 6. 1762",
+  "stav": "D",
+  "text": "Vliněves, narozena 6. 6.: otec Václav Toman, chalupník, matka Anna, poddaní dolnobeřkovičtí; kmotra Dorota Kmochová. Souhlasí rodiče, ves, panství i jméno; v rejstříku je v té době jediná. Bratr Jan křtěn 15. 7. 1759 (13721/20), rodiče byli tedy oddáni dříve.",
+  "zdroj": "eBadatelna, Vliněves 05 (ID 13721), sken 34 vpravo",
+  "predek": 481
+ },
+ "N1713": {
+  "nadpis": "Mathias Schier (480) × Magdalena Tomanová (481): svatba 11. 11. 1782",
+  "stav": "D",
+  "text": "Vliněves 14: Mathias, syn zemřelého podruha Mathiase Schiera, Želízy 20, × Magdalena, dcera zemřelého Václava Tomana, Vliněves 7; svědci Jan Veselý a František Fischer. Oba otcové (960 a 962) tedy zemřeli před tímto dnem.",
+  "zdroj": "eBadatelna, Vliněves (ID 13730), sken 7 vpravo (fol. 5)",
+  "predek": 480
+ },
+ "N1714": {
+  "nadpis": "Josef Beneš (244): nejspíš křest 21. 9. 1797",
+  "stav": "P",
+  "text": "Vehlovice 71: otec Jan Beneš, domkář, matka Anna, dcera Václava Batzala (?), ovčáckého mistra z Holušic (?), panství Drhovle. Souhlasí otec, stav, ves a původ matky z Drhovle; nesouhlasí věk při svatbě (24 místo 28), číslo domu (23) a příjmení matky (Ottolka). Rozhodne úmrtí Josefa nebo Jana.",
+  "zdroj": "eBadatelna, Liběchov 05 (ID 7615), sken 116 vpravo",
+  "predek": 244
+ },
+ "N1715": {
+  "nadpis": "Josef Nápravník (490) × Ludmila Černá (491): svatba 18. (?) 2. 1800",
+  "stav": "D",
+  "text": "Josef, 25 let, syn zemřelého Jana Nápravníka, × Ludmila, dcera Matěje Černého, sedláka z Mlazic. Den je zapsán jako „detto“ pod svatbou, jejíž číslo je čteno 18 (?).",
+  "zdroj": "eBadatelna, Pšovka 15 (ID 13217), sken 107 (pag. 109)",
+  "predek": 490
+ },
+ "N1716": {
+  "nadpis": "Rodina zámečníka Jana Špachmana (224): úmrtí ženy a dvou dcer",
+  "stav": "D",
+  "text": "Vše Veselá 14: Anna † 2. 1. 1797, 4 roky (křest 27. 1. 1793); Kateřina † 23. 4. 1797, 1 rok (křest 12. 7. 1796); Barbora, první žena, † 17. 3. 1806, věk čten 40 (?). Jan se znovu oženil 7. 10. 1806. Čteno relací badatelny, přepisy v patrani/VYSLEDKY-BADANI.md, oddíl 13.",
+  "zdroj": "Porta, Mirošov 07, snímky 123 a 125",
+  "predek": 224
+ },
+ "N1717": {
+  "nadpis": "Děti Matěje Šuly (452): Marie Anna a Justina",
+  "stav": "P",
+  "text": "Marie Anna † 22. 2. 1761 Veselá, 4 měsíce. Justina † 21. 2. 1762, 10 dní; narodila se tedy kolem 11. 2. 1762, kdy zemřela Kateřina Šulová, 35 let (N1708). Matka u dětí je odvozena z dat. Oddíl 13.",
+  "zdroj": "Porta, Mirošov 04, snímky 105 a 109",
+  "predek": 452
+ },
+ "N1718": {
+  "nadpis": "Rodina Václava Bešty (902): tři úmrtí v domě Losiná 3 během července 1771",
+  "stav": "D",
+  "text": "Jakub, 12 let, syn Václava a Kateřiny, † 2. 7.; Václav, půl roku, nemanželský syn dcery Alžběty (křest 5. 12. 1770), † 4. 7.; hospodář Václav † 24. 7. Podle rejstříku křtů byl Jakub křtěn 14. 7. 1758. Oddíl 14.",
+  "zdroj": "Porta, Chválenice 07, snímek 73, a rejstřík Chválenice 02",
+  "predek": 902
+ },
+ "N1719": {
+  "nadpis": "Starší bratři Magdaleny Tomanové (481) a Jana Nového (450)",
+  "stav": "D",
+  "text": "Jan Toman, křest 15. 7. 1759 Vliněves, rodiče Václav Toman a Anna (13721, snímek 20). Jan Křtitel Nový, křest 30. 5. 1741 Milínov, rodiče Tomáš Nový a Kateřina (Chválenice 05, snímek 72); pokud nezemřel do roka, mohl by být předkem 450 on, proto je křest z roku 1742 jen pravděpodobný. Oddíly 14 a 16.",
+  "zdroj": "eBadatelna 13721, snímek 20; Porta, Chválenice 05, snímek 72",
+  "predek": 481
+ },
+ "N1720": {
+  "nadpis": "Josef Černý (114): narození 28. 11. 1812 a čtyři prarodiče",
+  "stav": "D",
+  "text": "Zdemyslice 32, křest 29. 11. 1812. Otec Vojtěch, podruh ze Zdemyslic, syn zemřelého Matěje Černého, podruha ze Zdemyslic, a Anny Štěpánové z Borku. Matka Marie, dcera Matouše Fialy (psáno Figala), sedláka ze Žákavy, a Anny Šustrové z Plzence. Kmotři Vojtěch Růžička, kovář z Přešína (?), a Marie Růžičková, kovářka ze Zdemyslic, stejní jako u bratra Vojtěcha roku 1807. Bába Marie Matějková (?) ze Zdemyslic. Dům, rodiče i prarodiče souhlasí s křty Vojtěcha 1807 a Marie 1810. Při svatbě 9. 2. 1836 mu bylo 23 let, zapsáno má 24. V témže domě se 9. 6. 1812 narodil Martin Černý, syn Václava, ale jeho děd Matěj byl sedlák v Nezvěsticích a babička Anna Čadová (?) z Nevida (snímek 2020), jde tedy o jinou rodinu.",
+  "zdroj": "Porta, Blovice 14, snímek 2180",
+  "predek": 114
+ },
+ "N1721": {
+  "nadpis": "Matěj Šilhánek ml., bratr Kateřiny (115): narození 14. 2. 1813",
+  "stav": "D",
+  "text": "Hradiště 10, narozen i křtěn 14. 2. 1813. Otec Matěj, chalupník z Hradiště, syn Tomáše Šilhánka, chalupníka z Hradiště, a Lidmily Černé z Hradiště. Matka Dorota, dcera Vojtěcha Fraita (psáno Freyt), podruha z Vlčic, a Barbory Švorcové ze Zdemyslic. Kmotři Jan Chrudimský, kostelník blovický, a Josefa Karlíková, podruhyně z Vlčic. Druhý zápis, který jmenuje rodiče otce, shodný s křtem Marie z roku 1810. Tomáš, Lidmila ani Vojtěch nejsou označeni za zemřelé.",
+  "zdroj": "Porta, Blovice 14, snímek 2270",
+  "predek": 230
+ },
+ "N1722": {
+  "nadpis": "Václav Škarda, synovec Doroty Fraitové (231): narození 27. 11. 1813",
+  "stav": "D",
+  "text": "Hladoměř 49, narozen i křtěn 27. 11. 1813. Rodiče mlynář Josef Škarda a Marie, dcera Vojtěcha Fraita (psáno Freytík), podruha z Vlčic, a Barbory Švorcové. Kmotři Václav Vazač (?), švec z Blovic, a Josefa Karlíková z Vlčic, která byla kmotrou i Matěji Šilhánkovi.",
+  "zdroj": "Porta, Blovice 14, snímek 2640",
+  "predek": 462
  }
 }

@@ -1388,9 +1388,16 @@
   "id": "a114-a115",
   "otec": "a114",
   "matka": "a115",
-  "svatba": null,
+  "svatba": {
+   "text": "9. 2. 1836 Blovice",
+   "rok": 1836,
+   "typ": "přesně",
+   "datum": "1836-02-09"
+  },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1696"
+  ]
  },
  {
   "id": "a224-a225",
@@ -1474,14 +1481,6 @@
   "nalezy": []
  },
  {
-  "id": "a900-x",
-  "otec": "a900",
-  "matka": null,
-  "svatba": null,
-  "stav": "D",
-  "nalezy": []
- },
- {
   "id": "a902-a903",
   "otec": "a902",
   "matka": "a903",
@@ -1492,14 +1491,6 @@
  {
   "id": "a904-x",
   "otec": "a904",
-  "matka": null,
-  "svatba": null,
-  "stav": "D",
-  "nalezy": []
- },
- {
-  "id": "a906-x",
-  "otec": "a906",
   "matka": null,
   "svatba": null,
   "stav": "D",
@@ -1689,9 +1680,17 @@
   "id": "a480-a481",
   "otec": "a480",
   "matka": "a481",
-  "svatba": null,
+  "svatba": {
+   "text": "11. 11. 1782 Vliněves 14",
+   "rok": 1782,
+   "typ": "přesně",
+   "datum": "1782-11-11",
+   "misto": "Vliněves"
+  },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1713"
+  ]
  },
  {
   "id": "a482-a483",
@@ -6065,9 +6064,15 @@
   "id": "a490-a491",
   "otec": "a490",
   "matka": "a491",
-  "svatba": null,
+  "svatba": {
+   "text": "18. (?) 2. 1800, Pšovka",
+   "rok": 1800,
+   "typ": "přesně"
+  },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1715"
+  ]
  },
  {
   "id": "bufr-bufr_1",
@@ -6580,8 +6585,12 @@
   "id": "a962-a963",
   "otec": "a962",
   "matka": "a963",
-  "svatba": null,
-  "stav": "P",
+  "svatba": {
+   "text": "před 15. 7. 1759",
+   "rok": 1759,
+   "typ": "před"
+  },
+  "stav": "D",
   "nalezy": [
    "N1361"
   ]
@@ -7215,7 +7224,7 @@
   "otec": "a230",
   "matka": "a231",
   "svatba": null,
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -8303,5 +8312,128 @@
   "nalezy": [
    "N1688"
   ]
+ },
+ {
+  "id": "cerjan-cerjanm",
+  "otec": "cerjan",
+  "matka": "cerjanm",
+  "svatba": {
+   "text": "24. 11. 1840 Blovice",
+   "rok": 1840,
+   "typ": "přesně",
+   "datum": "1840-11-24"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1695"
+  ]
+ },
+ {
+  "id": "a456-a457",
+  "otec": "a456",
+  "matka": "a457",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a458-a459",
+  "otec": "a458",
+  "matka": "a459",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a460-a461",
+  "otec": "a460",
+  "matka": "a461",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a462-a463",
+  "otec": "a462",
+  "matka": "a463",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "fraimarm-fraimar",
+  "otec": "fraimarm",
+  "matka": "fraimar",
+  "svatba": {
+   "text": "před březnem 1807",
+   "rok": 1807,
+   "typ": "před"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1701"
+  ]
+ },
+ {
+  "id": "skafra-skafram",
+  "otec": "skafra",
+  "matka": "skafram",
+  "svatba": {
+   "text": "5. 2. 1839 Blovice",
+   "rok": 1839,
+   "typ": "přesně",
+   "datum": "1839-02-05"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1701"
+  ]
+ },
+ {
+  "id": "skamat-skamatm",
+  "otec": "skamat",
+  "matka": "skamatm",
+  "svatba": {
+   "text": "28. 11. 1837 Blovice",
+   "rok": 1837,
+   "typ": "přesně",
+   "datum": "1837-11-28"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1701"
+  ]
+ },
+ {
+  "id": "a906-a907",
+  "otec": "a906",
+  "matka": "a907",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a900-a901",
+  "otec": "a900",
+  "matka": "a901",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a980-x",
+  "otec": "a980",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a982-x",
+  "otec": "a982",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
  }
 ]

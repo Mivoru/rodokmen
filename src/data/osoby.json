@@ -7643,18 +7643,22 @@
   "linie": "spachman",
   "vetev": 28,
   "narozeni": {
-   "text": "asi 1813 (36 let při svatbě 1849)",
-   "rok": 1813,
-   "typ": "asi"
+   "text": "28. 11. 1812 Zdemyslice 32",
+   "rok": 1812,
+   "typ": "přesně",
+   "datum": "1812-11-28",
+   "misto": "Zdemyslice"
   },
   "umrti": null,
   "popis": "nádeník a domkář, Zdemyslice 32 (r. 1907 psáno Domyslice 33)",
   "stav": "D",
-  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 25 (ID 30060346), snímek 0560",
+  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 25 (ID 30060346), snímek 0560; křest Porta, Blovice 14, snímek 2180",
   "nalezy": [
    "N1651",
    "N1653",
-   "N1694"
+   "N1694",
+   "N1696",
+   "N1720"
   ],
   "povolani": [
    "domkář",
@@ -7664,7 +7668,7 @@
    "Zdemyslice"
   ],
   "prijmeni": "Černý",
-  "rokRazeni": 1813,
+  "rokRazeni": 1812,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -7677,27 +7681,34 @@
   "generace": 6,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "12. 9. 1807 Hradiště 10",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-09-12",
+   "misto": "Hradišťko 10"
+  },
   "umrti": {
    "text": "před únorem 1849 (P)",
    "rok": 1849,
    "typ": "před"
   },
-  "popis": "z Hradiště 11",
+  "popis": "z Hradiště 10 (1836), jinde psáno 11",
   "stav": "D",
-  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690",
+  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690; Porta, Blovice 24, snímek 0970 (s. 95); křest Porta, Blovice 14, snímek 0510",
   "nalezy": [
    "N1651",
    "N1652",
-   "N1694"
+   "N1694",
+   "N1696",
+   "N1699"
   ],
   "povolani": [],
   "mista": [
-   "Hradiště u Blovic"
+   "Hradišťko"
   ],
   "prijmeni": "Šilhánková",
-  "rokRazeni": 1813,
-  "rokOdhad": true,
+  "rokRazeni": 1807,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -7867,16 +7878,24 @@
   "generace": 8,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1718 (50 let při úmrtí)",
+   "rok": 1718,
+   "typ": "asi"
+  },
   "umrti": {
-   "text": "před 12. 9. 1837",
-   "rok": 1837,
-   "typ": "před"
+   "text": "11. 8. 1768 Veselá, 50 let",
+   "rok": 1768,
+   "typ": "přesně",
+   "datum": "1768-08-11",
+   "misto": "Veselá"
   },
   "popis": "zámečník, Veselá, osobně svobodný",
   "stav": "D",
-  "prameny": "Porta, Mirošov 18 sken 185 a Mirošov 04 sken 44",
-  "nalezy": [],
+  "prameny": "Porta, Mirošov 18 sken 185 a Mirošov 04 sken 44; úmrtí Mirošov 07 sken 20",
+  "nalezy": [
+   "N1704"
+  ],
   "povolani": [
    "zámečník"
   ],
@@ -7884,39 +7903,45 @@
    "Veselá"
   ],
   "prijmeni": "Špachman",
-  "rokRazeni": 1731,
-  "rokOdhad": true,
+  "rokRazeni": 1718,
   "pres": [],
   "jistota": "dolozeno"
  },
  {
   "id": "a449",
-  "jmeno": "Alžběta (r. 1837 psána Eva)",
+  "jmeno": "Alžběta",
   "pohlavi": "F",
   "predek": true,
   "cislo": 449,
   "generace": 8,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1727 (60 let při úmrtí)",
+   "rok": 1727,
+   "typ": "asi"
+  },
   "umrti": {
-   "text": "před 12. 9. 1837",
-   "rok": 1837,
-   "typ": "před"
+   "text": "17. 9. 1787 Veselá 14, 60 let",
+   "rok": 1787,
+   "typ": "přesně",
+   "datum": "1787-09-17",
+   "misto": "Veselá 14"
   },
   "popis": "Veselá",
-  "stav": "P",
-  "prameny": "Mirošov 04 sken 44; jméno rozhodne svatba; Alžběta i při křtu Šimona 1754, Mirošov 04 sken 21",
-  "nalezy": [],
+  "stav": "D",
+  "prameny": "Mirošov 04 sken 44; jméno rozhodne svatba; Alžběta i při křtu Šimona 1754, Mirošov 04 sken 21; úmrtí Mirošov 07 sken 122; roku 1837 psána mylně Eva",
+  "nalezy": [
+   "N1705"
+  ],
   "povolani": [],
   "mista": [
    "Veselá"
   ],
   "prijmeni": "Alžběta",
-  "rokRazeni": 1731,
-  "rokOdhad": true,
+  "rokRazeni": 1727,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a450",
@@ -7927,13 +7952,20 @@
   "generace": 8,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš křest 30. 5. 1742 Milínov (P)",
+   "rok": 1742,
+   "typ": "asi",
+   "datum": "1742-05-30",
+   "misto": "Milínov"
+  },
   "umrti": null,
   "popis": "možná podruh, Milínov 24 (?)",
   "stav": "D",
-  "prameny": "Porta, Mirošov 06 sken 302 (křest 1807) a Mirošov 10; svatba Chválenice 03 sken 117 (P, závisí na křtu 225)",
+  "prameny": "Porta, Mirošov 06 sken 302 (křest 1807) a Mirošov 10; svatba Chválenice 03 sken 117 (P, závisí na křtu 225); křest Chválenice 05 sken 79 (P)",
   "nalezy": [
-   "N1648"
+   "N1648",
+   "N1709"
   ],
   "povolani": [
    "podruh"
@@ -7942,8 +7974,7 @@
    "Milínov"
   ],
   "prijmeni": "Nový",
-  "rokRazeni": 1756,
-  "rokOdhad": true,
+  "rokRazeni": 1742,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -7956,21 +7987,27 @@
   "generace": 8,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "nejspíš 6. 4. 1750 Losiná (P)",
+   "rok": 1750,
+   "typ": "asi",
+   "datum": "1750-04-06",
+   "misto": "Losiná"
+  },
   "umrti": null,
   "popis": "nejspíš z Losiné 3",
   "stav": "D",
-  "prameny": "matka podle křtů vnoučat; příjmení a původ Porta, Chválenice 09 sken 176 a 03 sken 117 (P, závisí na křtu 225)",
+  "prameny": "matka podle křtů vnoučat; příjmení a původ Porta, Chválenice 09 sken 176 a 03 sken 117 (P, závisí na křtu 225); křest Chválenice 09 sken 38",
   "nalezy": [
-   "N1648"
+   "N1648",
+   "N1710"
   ],
   "povolani": [],
   "mista": [
    "Losiná"
   ],
   "prijmeni": "Beštová",
-  "rokRazeni": 1756,
-  "rokOdhad": true,
+  "rokRazeni": 1750,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -7983,16 +8020,24 @@
   "generace": 8,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1720–1722 (věk při úmrtí)",
+   "rok": 1720,
+   "typ": "asi"
+  },
   "umrti": {
-   "text": "po 2. 10. 1773",
-   "rok": 1773,
-   "typ": "po"
+   "text": "18. 1. 1805 Veselá 22, věk čten 83 (?) nebo 85",
+   "rok": 1805,
+   "typ": "přesně",
+   "datum": "1805-01-18",
+   "misto": "Veselá 22"
   },
   "popis": "sedlák, Veselá 22",
   "stav": "P",
-  "prameny": "Mirošov 04 sken 35, stojí na křtu Jana 1756; Mirošov 06 sken 98; svatba Mirošov 05 sken 25",
-  "nalezy": [],
+  "prameny": "Mirošov 04 sken 35, stojí na křtu Jana 1756; Mirošov 06 sken 98; svatba Mirošov 05 sken 25; úmrtí Mirošov 07 sken 125",
+  "nalezy": [
+   "N1706"
+  ],
   "povolani": [
    "sedlák"
   ],
@@ -8000,37 +8045,47 @@
    "Veselá"
   ],
   "prijmeni": "Šula",
-  "rokRazeni": 1723,
-  "rokOdhad": true,
+  "rokRazeni": 1720,
   "pres": [],
   "jistota": "pravdepodobne"
  },
  {
   "id": "a453",
-  "jmeno": "Kateřina Škrabalová (?)",
+  "jmeno": "Kateřina Škrabalová",
   "pohlavi": "F",
   "predek": true,
   "cislo": 453,
   "generace": 8,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
-  "umrti": {
-   "text": "po 2. 10. 1773",
-   "rok": 1773,
-   "typ": "po"
+  "narozeni": {
+   "text": "13. 11. 1726 Milínov",
+   "rok": 1726,
+   "typ": "přesně",
+   "datum": "1726-11-13",
+   "misto": "Milínov"
   },
-  "popis": "Veselá 22",
+  "umrti": {
+   "text": "11. 2. 1762 Veselá, 35 let",
+   "rok": 1762,
+   "typ": "přesně",
+   "datum": "1762-02-11",
+   "misto": "Veselá"
+  },
+  "popis": "z Milínova; druhá Matějova žena se také jmenovala Kateřina",
   "stav": "P",
-  "prameny": "Mirošov 04 sken 35, závisí na 452; svatba Mirošov 05 sken 25",
-  "nalezy": [],
+  "prameny": "Mirošov 04 sken 35, závisí na 452; svatba Mirošov 05 sken 25; křest Chválenice 01 sken 103; úmrtí Mirošov 04 sken 108",
+  "nalezy": [
+   "N1707",
+   "N1708"
+  ],
   "povolani": [],
   "mista": [
+   "Milínov",
    "Veselá"
   ],
   "prijmeni": "Škrabalová",
-  "rokRazeni": 1723,
-  "rokOdhad": true,
+  "rokRazeni": 1726,
   "pres": [],
   "jistota": "pravdepodobne"
  },
@@ -8115,7 +8170,9 @@
   "popis": "sedlák, Milínov 24",
   "stav": "P",
   "prameny": "Chválenice 03 sken 117, závisí na 450",
-  "nalezy": [],
+  "nalezy": [
+   "N1709"
+  ],
   "povolani": [
    "sedlák"
   ],
@@ -8123,7 +8180,7 @@
    "Milínov"
   ],
   "prijmeni": "Nový",
-  "rokRazeni": 1728,
+  "rokRazeni": 1713,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -8139,14 +8196,19 @@
   "vetev": 28,
   "narozeni": null,
   "umrti": {
-   "text": "před 19. 5. 1779",
-   "rok": 1779,
-   "typ": "před"
+   "text": "24. 7. 1771 Losiná 3, věk čten 82 (?)",
+   "rok": 1771,
+   "typ": "přesně",
+   "datum": "1771-07-24",
+   "misto": "Losiná"
   },
   "popis": "sedlák, Losiná 3",
   "stav": "P",
-  "prameny": "Chválenice 09 sken 176, závisí na 451",
-  "nalezy": [],
+  "prameny": "Chválenice 09 sken 176, závisí na 451; úmrtí Chválenice 07 sken 73",
+  "nalezy": [
+   "N1710",
+   "N1711"
+  ],
   "povolani": [
    "sedlák"
   ],
@@ -8154,7 +8216,7 @@
    "Losiná"
   ],
   "prijmeni": "Bešta",
-  "rokRazeni": 1728,
+  "rokRazeni": 1722,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -8173,13 +8235,15 @@
   "popis": "Losiná 3",
   "stav": "P",
   "prameny": "Chválenice 09 sken 176, závisí na 451",
-  "nalezy": [],
+  "nalezy": [
+   "N1710"
+  ],
   "povolani": [],
   "mista": [
    "Losiná"
   ],
   "prijmeni": "Kateřina",
-  "rokRazeni": 1728,
+  "rokRazeni": 1722,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -8210,7 +8274,7 @@
    "Veselá"
   ],
   "prijmeni": "Šula",
-  "rokRazeni": 1695,
+  "rokRazeni": 1692,
   "rokOdhad": true,
   "pres": [
    "a452"
@@ -8219,7 +8283,7 @@
  },
  {
   "id": "a906",
-  "jmeno": "Bartoloměj Škrabal (?)",
+  "jmeno": "Bartoloměj Škrabal",
   "pohlavi": "M",
   "predek": true,
   "cislo": 906,
@@ -8232,16 +8296,20 @@
    "rok": 1749,
    "typ": "po"
   },
-  "popis": "nejspíš Milínov",
+  "popis": "podruh, Milínov",
   "stav": "P",
-  "prameny": "Porta, Mirošov 05 sken 25, závisí na 453",
-  "nalezy": [],
-  "povolani": [],
+  "prameny": "Porta, Mirošov 05 sken 25, závisí na 453; křest dcery Chválenice 01 sken 103",
+  "nalezy": [
+   "N1707"
+  ],
+  "povolani": [
+   "podruh"
+  ],
   "mista": [
    "Milínov"
   ],
   "prijmeni": "Škrabal",
-  "rokRazeni": 1695,
+  "rokRazeni": 1698,
   "rokOdhad": true,
   "pres": [
    "a453"
@@ -9303,15 +9371,17 @@
   },
   "popis": "domkář, Želízy 20, později 24",
   "stav": "D",
-  "prameny": "ebad. 7631/66",
+  "prameny": "ebad. 7631/66; svatba ebad. 13730/7",
   "nalezy": [
-   "N1360"
+   "N1360",
+   "N1713"
   ],
   "povolani": [
    "domkář"
   ],
   "mista": [
-   "Želízy"
+   "Želízy",
+   "Vliněves"
   ],
   "prijmeni": "Kschier",
   "rokRazeni": 1760,
@@ -9327,7 +9397,13 @@
   "generace": 8,
   "linie": "ksir",
   "vetev": 30,
-  "narozeni": null,
+  "narozeni": {
+   "text": "6. 6. 1762 Vliněves",
+   "rok": 1762,
+   "typ": "přesně",
+   "datum": "1762-06-06",
+   "misto": "Vliněves"
+  },
   "umrti": {
    "text": "21. 1. 1821",
    "rok": 1821,
@@ -9336,18 +9412,19 @@
   },
   "popis": "z Vliněvsi 7",
   "stav": "D",
-  "prameny": "ebad. 7631/61",
+  "prameny": "ebad. 7631/61; křest ebad. 13721/34; svatba ebad. 13730/7",
   "nalezy": [
    "N1341",
-   "N1360"
+   "N1360",
+   "N1712",
+   "N1713"
   ],
   "povolani": [],
   "mista": [
    "Vliněves"
   ],
   "prijmeni": "Thomanová",
-  "rokRazeni": 1760,
-  "rokOdhad": true,
+  "rokRazeni": 1762,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -9563,17 +9640,20 @@
   "vetev": 30,
   "narozeni": null,
   "umrti": {
-   "text": "po září 1759",
+   "text": "po září 1759, před 11. 11. 1782",
    "rok": 1759,
    "typ": "po"
   },
-  "popis": "Želízy; Mathias Šír pohřbený 8. 4. 1762 ve věku 76 let byl spíš jeho otec",
-  "stav": "P",
-  "prameny": "ebad. 7613/64",
+  "popis": "podruh, Želízy; Mathias Šír pohřbený 8. 4. 1762 ve věku 76 let byl spíš jeho otec",
+  "stav": "D",
+  "prameny": "ebad. 7613/64; svatba syna ebad. 13730/7",
   "nalezy": [
-   "N1047"
+   "N1047",
+   "N1713"
   ],
-  "povolani": [],
+  "povolani": [
+   "podruh"
+  ],
   "mista": [
    "Želízy"
   ],
@@ -9581,7 +9661,7 @@
   "rokRazeni": 1727,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a961",
@@ -27128,19 +27208,24 @@
   "vetev": 28,
   "narozeni": null,
   "umrti": {
-   "text": "po 26. 8. 1801",
-   "rok": 1801,
-   "typ": "po"
+   "text": "17. 3. 1806 Veselá 14, 40 (?) let",
+   "rok": 1806,
+   "typ": "přesně",
+   "datum": "1806-03-17",
+   "misto": "Veselá 14"
   },
   "popis": "první žena",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "88"
+   "88",
+   "N1716"
   ],
   "prizeny": true,
   "povolani": [],
-  "mista": [],
+  "mista": [
+   "Veselá"
+  ],
   "prijmeni": "Faustková",
   "rokRazeni": 1757,
   "rokOdhad": true,
@@ -27260,15 +27345,18 @@
    "misto": "Veselá 14"
   },
   "umrti": {
-   "text": "nejspíš před 26. 8. 1801",
-   "rok": 1801,
-   "typ": "před"
+   "text": "2. 1. 1797 Veselá 14, 4 roky",
+   "rok": 1797,
+   "typ": "přesně",
+   "datum": "1797-01-02",
+   "misto": "Veselá 14"
   },
   "popis": "",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "29"
+   "29",
+   "N1716"
   ],
   "povolani": [],
   "mista": [
@@ -27294,12 +27382,19 @@
    "datum": "1796-07-12",
    "misto": "Veselá 14"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "23. 4. 1797 Veselá 14, 1 rok",
+   "rok": 1797,
+   "typ": "přesně",
+   "datum": "1797-04-23",
+   "misto": "Veselá 14"
+  },
   "popis": "",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "30"
+   "30",
+   "N1716"
   ],
   "povolani": [],
   "mista": [
@@ -45761,9 +45856,10 @@
   "linie": "ksir",
   "vetev": 30,
   "narozeni": {
-   "text": "asi 1801 (24 let při svatbě)",
-   "rok": 1801,
-   "typ": "asi"
+   "text": "nejspíš křest 21. 9. 1797 Vehlovice 71 (P); při svatbě 1825 zapsáno 24 let",
+   "rok": 1797,
+   "typ": "asi",
+   "datum": "1797-09-21"
   },
   "umrti": {
    "text": "po 27. 7. 1851",
@@ -45772,18 +45868,19 @@
   },
   "popis": "domkář, Vehlovice 81",
   "stav": "D",
-  "prameny": "",
+  "prameny": "křest ebad. 7615/116 (P)",
   "nalezy": [
    "N1167",
    "N1282",
-   "N1339"
+   "N1339",
+   "N1714"
   ],
   "povolani": [
    "domkář"
   ],
   "mista": [],
   "prijmeni": "Beneš",
-  "rokRazeni": 1801,
+  "rokRazeni": 1797,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -49729,7 +49826,7 @@
   ],
   "mista": [],
   "prijmeni": "Beneš",
-  "rokRazeni": 1773,
+  "rokRazeni": 1769,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -49759,7 +49856,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Ottolková",
-  "rokRazeni": 1773,
+  "rokRazeni": 1769,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -49773,21 +49870,25 @@
   "generace": 8,
   "linie": "ksir",
   "vetev": 30,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1775 (25 let při svatbě)",
+   "rok": 1775,
+   "typ": "asi"
+  },
   "umrti": null,
   "popis": "zahradník, Lysá, panství Mělník",
   "stav": "D",
-  "prameny": "",
+  "prameny": "svatba ebad. 13217/107",
   "nalezy": [
-   "N1282"
+   "N1282",
+   "N1715"
   ],
   "povolani": [
    "zahradník"
   ],
   "mista": [],
   "prijmeni": "Nápravník",
-  "rokRazeni": 1774,
-  "rokOdhad": true,
+  "rokRazeni": 1775,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -49800,21 +49901,25 @@
   "generace": 8,
   "linie": "ksir",
   "vetev": 30,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1782–1785 (věk při svatbě čten 15 nebo 18)",
+   "rok": 1782,
+   "typ": "asi"
+  },
   "umrti": null,
   "popis": "z Mlazic",
   "stav": "D",
-  "prameny": "",
+  "prameny": "svatba ebad. 13217/107",
   "nalezy": [
-   "N1282"
+   "N1282",
+   "N1715"
   ],
   "povolani": [],
   "mista": [
    "Mlazice"
   ],
   "prijmeni": "Černá",
-  "rokRazeni": 1774,
-  "rokOdhad": true,
+  "rokRazeni": 1782,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -54161,12 +54266,18 @@
   "linie": "ksir",
   "vetev": 30,
   "narozeni": null,
-  "umrti": null,
+  "umrti": {
+   "text": "před 11. 11. 1782",
+   "rok": 1782,
+   "typ": "před"
+  },
   "popis": "domkář, Vliněves 7",
-  "stav": "P",
-  "prameny": "",
+  "stav": "D",
+  "prameny": "ebad. 13721/34 a 13730/7",
   "nalezy": [
-   "N1361"
+   "N1361",
+   "N1712",
+   "N1713"
   ],
   "povolani": [
    "domkář"
@@ -54175,10 +54286,10 @@
    "Vliněves"
   ],
   "prijmeni": "Toman",
-  "rokRazeni": 1732,
+  "rokRazeni": 1733,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a963",
@@ -54192,20 +54303,21 @@
   "narozeni": null,
   "umrti": null,
   "popis": "Vliněves 7",
-  "stav": "P",
-  "prameny": "",
+  "stav": "D",
+  "prameny": "ebad. 13721/34",
   "nalezy": [
-   "N1361"
+   "N1361",
+   "N1712"
   ],
   "povolani": [],
   "mista": [
    "Vliněves"
   ],
   "prijmeni": "Anna",
-  "rokRazeni": 1732,
+  "rokRazeni": 1733,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a966",
@@ -65214,7 +65326,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Soukupová",
-  "rokRazeni": 1813,
+  "rokRazeni": 1812,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -65385,7 +65497,12 @@
   "nalezy": [
    "N1505",
    "N1651",
-   "N1653"
+   "N1653",
+   "N1695",
+   "N1696",
+   "N1697",
+   "N1700",
+   "N1720"
   ],
   "povolani": [
    "domkář"
@@ -65394,7 +65511,7 @@
    "Zdemyslice"
   ],
   "prijmeni": "Černý",
-  "rokRazeni": 1785,
+  "rokRazeni": 1772,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -65416,21 +65533,26 @@
   "nalezy": [
    "N1506",
    "N1651",
-   "N1653"
+   "N1653",
+   "N1695",
+   "N1696",
+   "N1697",
+   "N1700",
+   "N1720"
   ],
   "povolani": [],
   "mista": [
    "Žákava"
   ],
   "prijmeni": "Fialová",
-  "rokRazeni": 1785,
+  "rokRazeni": 1772,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
  },
  {
   "id": "a230",
-  "jmeno": "Matěj Špilhánek",
+  "jmeno": "Matěj Šilhánek (Špilhánek)",
   "pohlavi": "M",
   "predek": true,
   "cislo": 230,
@@ -65439,32 +65561,36 @@
   "vetev": 28,
   "narozeni": null,
   "umrti": {
-   "text": "před říjnem 1843",
-   "rok": 1843,
+   "text": "před 9. 2. 1836",
+   "rok": 1836,
    "typ": "před"
   },
-  "popis": "chalupník, Hradiště 11",
-  "stav": "P",
-  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690",
+  "popis": "chalupník, Hradiště 10 nebo 11",
+  "stav": "D",
+  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690; Porta, Blovice 24, snímek 0970 (s. 95)",
   "nalezy": [
    "N1507",
-   "N1651"
+   "N1651",
+   "N1696",
+   "N1698",
+   "N1699",
+   "N1721"
   ],
   "povolani": [
    "chalupník a familiant"
   ],
   "mista": [
-   "Hradiště u Blovic"
+   "Hradišťko"
   ],
-  "prijmeni": "Špilhánek",
-  "rokRazeni": 1785,
+  "prijmeni": "Šilhánek",
+  "rokRazeni": 1779,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a231",
-  "jmeno": "Dorota Hamitová (?)",
+  "jmeno": "Dorota Fraitová",
   "pohlavi": "F",
   "predek": true,
   "cislo": 231,
@@ -65473,22 +65599,26 @@
   "vetev": 28,
   "narozeni": null,
   "umrti": null,
-  "popis": "z Vlčic 20",
-  "stav": "P",
-  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690",
+  "popis": "z Vlčic 20; při svatbě dcery 1836 je její příjmení psané jinak, čtené nejistě Kuklová",
+  "stav": "D",
+  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690; Porta, Blovice 24, snímek 0970 (s. 95)",
   "nalezy": [
    "N1508",
-   "N1651"
+   "N1651",
+   "N1696",
+   "N1698",
+   "N1699",
+   "N1721"
   ],
   "povolani": [],
   "mista": [
    "Vlčice"
   ],
-  "prijmeni": "Hamitová",
-  "rokRazeni": 1785,
+  "prijmeni": "Fraitová",
+  "rokRazeni": 1779,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a232",
@@ -80585,6 +80715,995 @@
   "prijmeni": "Kralová",
   "rokRazeni": 1751,
   "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "cerjan",
+  "jmeno": "Jan Černý",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "asi 1800 (40 let při svatbě 1840)",
+   "rok": 1800,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "kovářský mistr, Hradiště 33; při svatbě 1840 vdovec",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1695",
+   "N1696"
+  ],
+  "povolani": [
+   "kovář"
+  ],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Černý",
+  "rokRazeni": 1800,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "cerjanm",
+  "jmeno": "Anna Růžičková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "asi 1819 (21 let při svatbě 1840)",
+   "rok": 1819,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "z Vlčic 29, dcera kolářského mistra Jana Růžičky",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1695"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Vlčice"
+  ],
+  "prijmeni": "Růžičková",
+  "rokRazeni": 1819,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "cermar",
+  "jmeno": "Marie Černá",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "26. 2. 1810 Zdemyslice 33",
+   "rok": 1810,
+   "typ": "přesně",
+   "datum": "1810-02-26",
+   "misto": "Zdemyslice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1697"
+  ],
+  "povolani": [],
+  "mista": [
+   "Zdemyslice"
+  ],
+  "prijmeni": "Černá",
+  "rokRazeni": 1810,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "silmar",
+  "jmeno": "Marie Šilhánková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "13. 5. 1810 Hradiště 10",
+   "rok": 1810,
+   "typ": "přesně",
+   "datum": "1810-05-13",
+   "misto": "Hradišťko 10"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1698"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Šilhánková",
+  "rokRazeni": 1810,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a456",
+  "jmeno": "Matěj Černý",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 456,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 29. 11. 1812",
+   "rok": 1812,
+   "typ": "před"
+  },
+  "popis": "domkář, později psán podruh, Zdemyslice",
+  "stav": "D",
+  "prameny": "Porta, Blovice 14, snímek 1190; Porta, Blovice 14, snímek 2180",
+  "nalezy": [
+   "N1697",
+   "N1720"
+  ],
+  "povolani": [
+   "domkář",
+   "podruh"
+  ],
+  "mista": [
+   "Zdemyslice"
+  ],
+  "prijmeni": "Černý",
+  "rokRazeni": 1744,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a457",
+  "jmeno": "Anna Štěpánová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 457,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Borku",
+  "stav": "D",
+  "prameny": "Porta, Blovice 14, snímek 1190; Porta, Blovice 14, snímek 2180",
+  "nalezy": [
+   "N1697",
+   "N1720"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Štěpánová",
+  "rokRazeni": 1744,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a458",
+  "jmeno": "Matouš Fiala",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 458,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "sedlák, Žákava, nejspíš č. 8",
+  "stav": "D",
+  "prameny": "Porta, Blovice 14, snímek 1190; Porta, Blovice 14, snímek 0450; Porta, Blovice 14, snímek 2180",
+  "nalezy": [
+   "N1697",
+   "N1700",
+   "N1720"
+  ],
+  "povolani": [
+   "sedlák"
+  ],
+  "mista": [
+   "Žákava"
+  ],
+  "prijmeni": "Fiala",
+  "rokRazeni": 1744,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a459",
+  "jmeno": "Anna Šustrová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 459,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Plzence",
+  "stav": "D",
+  "prameny": "Porta, Blovice 14, snímek 1190; Porta, Blovice 14, snímek 0450; Porta, Blovice 14, snímek 2180",
+  "nalezy": [
+   "N1697",
+   "N1700",
+   "N1720"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Šustrová",
+  "rokRazeni": 1744,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a460",
+  "jmeno": "Tomáš Šilhánek",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 460,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "chalupník, Hradiště, nejspíš č. 10",
+  "stav": "D",
+  "prameny": "Porta, Blovice 14, snímek 1270; Porta, Blovice 14, snímek 2270",
+  "nalezy": [
+   "N1698",
+   "N1721"
+  ],
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Šilhánek",
+  "rokRazeni": 1751,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a461",
+  "jmeno": "Lidmila Černá",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 461,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Hradiště",
+  "stav": "D",
+  "prameny": "Porta, Blovice 14, snímek 1270; Porta, Blovice 14, snímek 2270",
+  "nalezy": [
+   "N1698",
+   "N1721"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Černá",
+  "rokRazeni": 1751,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a462",
+  "jmeno": "Vojtěch Frait",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 462,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "podruh, 1809 domkář, Vlčice, nejspíš č. 20",
+  "stav": "D",
+  "prameny": "Porta, Blovice 14, snímek 1270; Porta, Blovice 14, snímek 0510",
+  "nalezy": [
+   "N1698",
+   "N1699",
+   "N1701",
+   "N1702",
+   "N1721",
+   "N1722"
+  ],
+  "povolani": [
+   "domkář",
+   "podruh"
+  ],
+  "mista": [
+   "Vlčice"
+  ],
+  "prijmeni": "Frait",
+  "rokRazeni": 1751,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a463",
+  "jmeno": "Barbora Švorcová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 463,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "ze Zdemyslic; jednou psána Škvorcová",
+  "stav": "D",
+  "prameny": "Porta, Blovice 14, snímek 1270; Porta, Blovice 14, snímek 0510; Porta, Blovice 14, snímek 2270",
+  "nalezy": [
+   "N1698",
+   "N1699",
+   "N1701",
+   "N1702",
+   "N1721",
+   "N1722"
+  ],
+  "povolani": [],
+  "mista": [
+   "Zdemyslice"
+  ],
+  "prijmeni": "Švorcová",
+  "rokRazeni": 1751,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "cervoj",
+  "jmeno": "Vojtěch Černý ml.",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "18. 6. 1807 Zdemyslice 32",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-06-18",
+   "misto": "Zdemyslice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1700"
+  ],
+  "povolani": [],
+  "mista": [
+   "Zdemyslice"
+  ],
+  "prijmeni": "Černý",
+  "rokRazeni": 1807,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fraimar",
+  "jmeno": "Marie Fraitová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Vlčic 20",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1701"
+  ],
+  "povolani": [],
+  "mista": [
+   "Vlčice"
+  ],
+  "prijmeni": "Fraitová",
+  "rokRazeni": 1779,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fraimarm",
+  "jmeno": "Josef Škarda",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "mlynář, Hladoměř 49, později Nová Huť 49; syn Martina, mlynáře z Podždárského mlýna, a Voršily Řeřábkové",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1701"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Škarda",
+  "rokRazeni": 1779,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "skafra",
+  "jmeno": "František Škarda",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "asi 1804 (35 let při svatbě 1839)",
+   "rok": 1804,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "mlynářský mistr, Nová Huť 49",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1701"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Škarda",
+  "rokRazeni": 1804,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "skakat",
+  "jmeno": "Kateřina Škardová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "12. 3. 1807 Hladoměř 49",
+   "rok": 1807,
+   "typ": "přesně",
+   "datum": "1807-03-12"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1701"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Škardová",
+  "rokRazeni": 1807,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "skajan",
+  "jmeno": "Jan Škarda",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "25. 6. 1809 Hladoměř 49",
+   "rok": 1809,
+   "typ": "přesně",
+   "datum": "1809-06-25"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1701"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Škarda",
+  "rokRazeni": 1809,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "skamat",
+  "jmeno": "Matěj Škarda",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "27. 2. 1811 Hladoměř 49",
+   "rok": 1811,
+   "typ": "přesně",
+   "datum": "1811-02-27"
+  },
+  "umrti": null,
+  "popis": "mlynářský mistr a měšťan, Blovice",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1701",
+   "N1702"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Škarda",
+  "rokRazeni": 1811,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "skafram",
+  "jmeno": "Marie Doláková (?)",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "asi 1800 (39 let při svatbě 1839)",
+   "rok": 1800,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "dcera Bartoloměje, mlynářského mistra ze Staré Huti 1",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1701"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Doláková",
+  "rokRazeni": 1800,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "skamatm",
+  "jmeno": "Barbora Votrubová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "asi 1805 (32 let při svatbě 1837)",
+   "rok": 1805,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "ze Štítova 14, dcera sedláka Jana Votruby a Magdaleny Bendové, vdova, Blovice 19",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1701"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Štítov"
+  ],
+  "prijmeni": "Votrubová",
+  "rokRazeni": 1805,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a907",
+  "jmeno": "Ludmila",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 907,
+  "generace": 9,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Milínov",
+  "stav": "P",
+  "prameny": "Porta, Chválenice 01 sken 103, závisí na 453",
+  "nalezy": [
+   "N1707"
+  ],
+  "povolani": [],
+  "mista": [
+   "Milínov"
+  ],
+  "prijmeni": "Ludmila",
+  "rokRazeni": 1698,
+  "rokOdhad": true,
+  "pres": [
+   "a453"
+  ],
+  "jistota": "hypoteza"
+ },
+ {
+  "id": "a901",
+  "jmeno": "Kateřina",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 901,
+  "generace": 9,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Milínov",
+  "stav": "P",
+  "prameny": "Porta, Chválenice 05 sken 79, závisí na křtu 450",
+  "nalezy": [
+   "N1709"
+  ],
+  "povolani": [],
+  "mista": [
+   "Milínov"
+  ],
+  "prijmeni": "Kateřina",
+  "rokRazeni": 1713,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a980",
+  "jmeno": "Jan Nápravník",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 980,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": {
+   "text": "před únorem 1800",
+   "rok": 1800,
+   "typ": "před"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "svatba syna ebad. 13217/107",
+  "nalezy": [
+   "N1715"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Nápravník",
+  "rokRazeni": 1747,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a982",
+  "jmeno": "Matěj Černý",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 982,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "sedlák, Mlazice",
+  "stav": "D",
+  "prameny": "svatba dcery ebad. 13217/107",
+  "nalezy": [
+   "N1715"
+  ],
+  "povolani": [
+   "sedlák"
+  ],
+  "mista": [
+   "Mlazice"
+  ],
+  "prijmeni": "Černý",
+  "rokRazeni": 1754,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "sulmar",
+  "jmeno": "Marie Anna Šulová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "asi říjen 1760 Veselá",
+   "rok": 1760,
+   "typ": "asi",
+   "misto": "Veselá"
+  },
+  "umrti": {
+   "text": "22. 2. 1761 Veselá, 4 měsíce",
+   "rok": 1761,
+   "typ": "přesně",
+   "datum": "1761-02-22",
+   "misto": "Veselá"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1717"
+  ],
+  "povolani": [],
+  "mista": [
+   "Veselá"
+  ],
+  "prijmeni": "Šulová",
+  "rokRazeni": 1760,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "suljus",
+  "jmeno": "Justina Šulová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "asi 11. 2. 1762 Veselá",
+   "rok": 1762,
+   "typ": "asi",
+   "datum": "1762-02-11",
+   "misto": "Veselá"
+  },
+  "umrti": {
+   "text": "21. 2. 1762 Veselá, 10 dní",
+   "rok": 1762,
+   "typ": "přesně",
+   "datum": "1762-02-21",
+   "misto": "Veselá"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1717"
+  ],
+  "povolani": [],
+  "mista": [
+   "Veselá"
+  ],
+  "prijmeni": "Šulová",
+  "rokRazeni": 1762,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "besalz",
+  "jmeno": "Alžběta Beštová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1718"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Beštová",
+  "rokRazeni": 1750,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "besjak",
+  "jmeno": "Jakub Bešta",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "křest 14. 7. 1758 Losiná (P)",
+   "rok": 1758,
+   "typ": "přesně",
+   "datum": "1758-07-14",
+   "misto": "Losiná"
+  },
+  "umrti": {
+   "text": "2. 7. 1771 Losiná 3, 12 let",
+   "rok": 1771,
+   "typ": "přesně",
+   "datum": "1771-07-02",
+   "misto": "Losiná"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1718"
+  ],
+  "povolani": [],
+  "mista": [
+   "Losiná"
+  ],
+  "prijmeni": "Bešta",
+  "rokRazeni": 1758,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "tomjan",
+  "jmeno": "Jan Toman",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": {
+   "text": "křest 15. 7. 1759 Vliněves",
+   "rok": 1759,
+   "typ": "přesně",
+   "datum": "1759-07-15",
+   "misto": "Vliněves"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1719"
+  ],
+  "povolani": [],
+  "mista": [
+   "Vliněves"
+  ],
+  "prijmeni": "Toman",
+  "rokRazeni": 1759,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "novjan",
+  "jmeno": "Jan Křtitel Nový",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "křest 30. 5. 1741 Milínov",
+   "rok": 1741,
+   "typ": "přesně",
+   "datum": "1741-05-30",
+   "misto": "Milínov"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1719"
+  ],
+  "povolani": [],
+  "mista": [
+   "Milínov"
+  ],
+  "prijmeni": "Nový",
+  "rokRazeni": 1741,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "silmat",
+  "jmeno": "Matěj Šilhánek ml.",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "14. 2. 1813 Hradiště 10",
+   "rok": 1813,
+   "typ": "přesně",
+   "datum": "1813-02-14",
+   "misto": "Hradišťko 10"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1721"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Šilhánek",
+  "rokRazeni": 1813,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "skavac",
+  "jmeno": "Václav Škarda",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "27. 11. 1813 Hladoměř 49",
+   "rok": 1813,
+   "typ": "přesně",
+   "datum": "1813-11-27"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1722"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Škarda",
+  "rokRazeni": 1813,
   "pres": [],
   "jistota": "dolozeno"
  }
