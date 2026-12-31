@@ -3640,6 +3640,11 @@
   "stav": "D"
  },
  {
+  "rodina": "vjfrt-vjfrt_1",
+  "dite": "vkjo79",
+  "stav": "D"
+ },
+ {
   "rodina": "w1fra_1-w1fra",
   "dite": "w1fan",
   "stav": "D"
@@ -3677,6 +3682,11 @@
  {
   "rodina": "w1ant_1-w1kat",
   "dite": "w1k3",
+  "stav": "D"
+ },
+ {
+  "rodina": "w1ant_1-w1kat",
+  "dite": "w1k4",
   "stav": "D"
  },
  {
@@ -7410,6 +7420,11 @@
   "stav": "D"
  },
  {
+  "rodina": "plvac-plvac_1",
+  "dite": "plvach9",
+  "stav": "D"
+ },
+ {
   "rodina": "cjb2_1-cjb2",
   "dite": "cjb2d1",
   "stav": "P"
@@ -7457,6 +7472,11 @@
  {
   "rodina": "w1ann_1-w1ann",
   "dite": "w1ann_d4",
+  "stav": "D"
+ },
+ {
+  "rodina": "w1ann_1-w1ann",
+  "dite": "w1ann_d5",
   "stav": "D"
  },
  {

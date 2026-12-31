@@ -64757,5 +64757,139 @@
   "rokRazeni": 1810,
   "pres": [],
   "jistota": "dolozeno"
+ },
+ {
+  "id": "vkjo79",
+  "jmeno": "Josef Vaníček",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "26. 1. 1879 Chotělice 82",
+   "rok": 1879,
+   "typ": "přesně",
+   "datum": "1879-01-26",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "16. 1. 1880",
+   "rok": 1880,
+   "typ": "přesně",
+   "datum": "1880-01-16"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1493"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Vaníček",
+  "rokRazeni": 1879,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "plvach9",
+  "jmeno": "dcera (mrtvě narozená)",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "27. 2. 1879 Chotělice 44",
+   "rok": 1879,
+   "typ": "přesně",
+   "datum": "1879-02-27",
+   "misto": "Chotělice"
+  },
+  "umrti": {
+   "text": "27. 2. 1879",
+   "rok": 1879,
+   "typ": "přesně",
+   "datum": "1879-02-27"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1493"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "dcera",
+  "rokRazeni": 1879,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "w1ann_d5",
+  "jmeno": "František Ouředník",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "2. 3. 1879 Chotělice 56",
+   "rok": 1879,
+   "typ": "přesně",
+   "datum": "1879-03-02",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "ženatý od roku 1920",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1493"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Ouředník",
+  "rokRazeni": 1879,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "w1k4",
+  "jmeno": "Josefa Benešová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "30. 3. 1879 Chotělice 58",
+   "rok": 1879,
+   "typ": "přesně",
+   "datum": "1879-03-30",
+   "misto": "Chotělice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1493"
+  ],
+  "povolani": [],
+  "mista": [
+   "Chotělice"
+  ],
+  "prijmeni": "Benešová",
+  "rokRazeni": 1879,
+  "pres": [],
+  "jistota": "dolozeno"
  }
 ]
