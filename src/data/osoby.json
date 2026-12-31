@@ -7379,7 +7379,9 @@
   "popis": "dělník",
   "stav": "D",
   "prameny": "Porta, Mirošov 23",
-  "nalezy": [],
+  "nalezy": [
+   "N1650"
+  ],
   "povolani": [],
   "mista": [
    "Veselá",
@@ -7410,7 +7412,9 @@
   "popis": "",
   "stav": "D",
   "prameny": "",
-  "nalezy": [],
+  "nalezy": [
+   "N1654"
+  ],
   "povolani": [],
   "mista": [
    "Kakejcov",
@@ -7431,7 +7435,7 @@
   "linie": "spachman",
   "vetev": 28,
   "narozeni": {
-   "text": "22. 12. 1835 Veselá 14 (P)",
+   "text": "22. 12. 1835 Veselá 14",
    "rok": 1835,
    "typ": "přesně",
    "datum": "1835-12-22",
@@ -7441,7 +7445,10 @@
   "popis": "kovář, Veselá",
   "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mirosov 09 (ID 30065825), snímek 0720",
-  "nalezy": [],
+  "nalezy": [
+   "N1649",
+   "N1650"
+  ],
   "povolani": [
    "kovář"
   ],
@@ -7463,7 +7470,7 @@
   "linie": "spachman",
   "vetev": 28,
   "narozeni": {
-   "text": "nejspíš 16. 10. 1843 Zdemyslice 32 (P)",
+   "text": "nejspíš 16. 10. 1843 Zdemyslice 32",
    "rok": 1843,
    "typ": "asi",
    "datum": "1843-10-16",
@@ -7473,7 +7480,11 @@
   "popis": "",
   "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690",
-  "nalezy": [],
+  "nalezy": [
+   "N1650",
+   "N1651",
+   "N1652"
+  ],
   "povolani": [],
   "mista": [
    "Zdemyslice"
@@ -7493,7 +7504,7 @@
   "linie": "spachman",
   "vetev": 29,
   "narozeni": {
-   "text": "13. 9. 1831 Hořehledy 7 (P)",
+   "text": "13. 9. 1831 Hořehledy 7",
    "rok": 1831,
    "typ": "přesně",
    "datum": "1831-09-13",
@@ -7503,7 +7514,10 @@
   "popis": "domkář, Kakejcov 5",
   "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Tenovice 06 (ID 30069530), snímek 1170",
-  "nalezy": [],
+  "nalezy": [
+   "N1654",
+   "N1655"
+  ],
   "povolani": [
    "domkář"
   ],
@@ -7526,17 +7540,20 @@
   "linie": "spachman",
   "vetev": 29,
   "narozeni": {
-   "text": "9. 4. 1833 Kakejcov 1 (P)",
+   "text": "9. 4. 1833 Kakejcov 1",
    "rok": 1833,
    "typ": "přesně",
    "datum": "1833-04-09",
    "misto": "Kakejcov 1"
   },
   "umrti": null,
-  "popis": "z Kakejcova 3",
+  "popis": "z Kakejcova 3, narozena před svatbou rodičů a pak legitimována",
   "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mesno 03 (ID 30065726), snímek 1400",
-  "nalezy": [],
+  "nalezy": [
+   "N1654",
+   "N1656"
+  ],
   "povolani": [],
   "mista": [
    "Kakejcov"
@@ -7566,7 +7583,9 @@
   "popis": "zámečník a domkář",
   "stav": "D",
   "prameny": "Porta, Mirošov 06",
-  "nalezy": [],
+  "nalezy": [
+   "N1649"
+  ],
   "povolani": [
    "zámečník",
    "domkář"
@@ -7597,7 +7616,9 @@
   "popis": "z Veselé",
   "stav": "D",
   "prameny": "Porta, Mirošov 10",
-  "nalezy": [],
+  "nalezy": [
+   "N1649"
+  ],
   "povolani": [],
   "mista": [
    "Veselá"
@@ -7617,7 +7638,7 @@
   "linie": "spachman",
   "vetev": 28,
   "narozeni": {
-   "text": "asi 1813 (P)",
+   "text": "asi 1813 (36 let při svatbě 1849)",
    "rok": 1813,
    "typ": "asi"
   },
@@ -7625,7 +7646,10 @@
   "popis": "nádeník a domkář, Zdemyslice 32 (r. 1907 psáno Domyslice 33)",
   "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 25 (ID 30060346), snímek 0560",
-  "nalezy": [],
+  "nalezy": [
+   "N1651",
+   "N1653"
+  ],
   "povolani": [
    "domkář",
    "dělník a nádeník"
@@ -7656,7 +7680,10 @@
   "popis": "z Hradiště 11",
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690",
-  "nalezy": [],
+  "nalezy": [
+   "N1651",
+   "N1652"
+  ],
   "povolani": [],
   "mista": [
    "Hradiště u Blovic"
@@ -7694,13 +7721,15 @@
   "stav": "D",
   "prameny": "Porta, Mirošov 05; křest Mirošov 04 sken 44; úmrtí Mirošov 18 sken 185",
   "nalezy": [
-   "88"
+   "88",
+   "N1648"
   ],
   "povolani": [
    "zámečník"
   ],
   "mista": [
-   "Veselá"
+   "Veselá",
+   "Mešno"
   ],
   "prijmeni": "Špachman",
   "rokRazeni": 1757,
@@ -7731,13 +7760,16 @@
   },
   "popis": "z Milínova 6",
   "stav": "D",
-  "prameny": "úmrtí Porta, Mirošov 18 sken 187; dům podle křtu vnuka 1844, Mirošov 10 sken 346; Porta, Chválenice 09 sken 176; strom v PDF z 28. 12. 2026: Porta, Mesno 08 (ID 30065731), snímek 0050",
-  "nalezy": [],
+  "prameny": "úmrtí Porta, Mirošov 18 sken 187; dům podle křtu vnuka 1844, Mirošov 10 sken 346; Porta, Chválenice 09 sken 176; strom v PDF z 28. 12. 2026: Porta, Mesno 08 (ID 30065731), snímek 0050; svatba ověřena na skenu Mešno 08, snímek 0050",
+  "nalezy": [
+   "N1648"
+  ],
   "povolani": [],
   "mista": [
    "Losiná",
    "Veselá",
-   "Milínov"
+   "Milínov",
+   "Mešno"
   ],
   "prijmeni": "Nová",
   "rokRazeni": 1778,
@@ -7893,7 +7925,9 @@
   "popis": "možná podruh, Milínov 24 (?)",
   "stav": "D",
   "prameny": "Porta, Mirošov 06 sken 302 (křest 1807) a Mirošov 10; svatba Chválenice 03 sken 117 (P, závisí na křtu 225)",
-  "nalezy": [],
+  "nalezy": [
+   "N1648"
+  ],
   "povolani": [
    "podruh"
   ],
@@ -7920,7 +7954,9 @@
   "popis": "nejspíš z Losiné 3",
   "stav": "D",
   "prameny": "matka podle křtů vnoučat; příjmení a původ Porta, Chválenice 09 sken 176 a 03 sken 117 (P, závisí na křtu 225)",
-  "nalezy": [],
+  "nalezy": [
+   "N1648"
+  ],
   "povolani": [],
   "mista": [
    "Losiná"
@@ -65127,7 +65163,9 @@
   "popis": "druhá žena Josefa Černého, macecha Anny (57)",
   "stav": "D",
   "prameny": "",
-  "nalezy": [],
+  "nalezy": [
+   "N1653"
+  ],
   "prizeny": true,
   "povolani": [],
   "mista": [],
@@ -65155,10 +65193,14 @@
   },
   "umrti": null,
   "popis": "chalupník",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mesno 01 (ID 30065724), snímek 0070",
   "nalezy": [
-   "N1501"
+   "N1501",
+   "N1654",
+   "N1655",
+   "N1657",
+   "N1658"
   ],
   "povolani": [
    "chalupník a familiant"
@@ -65170,7 +65212,7 @@
   "prijmeni": "Smolík",
   "rokRazeni": 1797,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a117",
@@ -65189,10 +65231,13 @@
   },
   "umrti": null,
   "popis": "",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Tenovice 09 (ID 30069533), snímek 0660",
   "nalezy": [
-   "N1502"
+   "N1502",
+   "N1654",
+   "N1655",
+   "N1657"
   ],
   "povolani": [],
   "mista": [
@@ -65201,7 +65246,7 @@
   "prijmeni": "Šroubková",
   "rokRazeni": 1799,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a118",
@@ -65221,10 +65266,13 @@
   },
   "umrti": null,
   "popis": "nádeník",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mesno 01 (ID 30065724), snímek 0280",
   "nalezy": [
-   "N1503"
+   "N1503",
+   "N1654",
+   "N1656",
+   "N1660"
   ],
   "povolani": [
    "dělník a nádeník"
@@ -65235,7 +65283,7 @@
   "prijmeni": "Liška",
   "rokRazeni": 1798,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a119",
@@ -65255,10 +65303,13 @@
   },
   "umrti": null,
   "popis": "",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mesno 01 (ID 30065724), snímek 0270",
   "nalezy": [
-   "N1504"
+   "N1504",
+   "N1654",
+   "N1656",
+   "N1661"
   ],
   "povolani": [],
   "mista": [
@@ -65267,7 +65318,7 @@
   "prijmeni": "Dvořáková",
   "rokRazeni": 1795,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a228",
@@ -65285,10 +65336,12 @@
    "typ": "před"
   },
   "popis": "domkář, Zdemyslice 32",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690",
   "nalezy": [
-   "N1505"
+   "N1505",
+   "N1651",
+   "N1653"
   ],
   "povolani": [
    "domkář"
@@ -65300,7 +65353,7 @@
   "rokRazeni": 1785,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a229",
@@ -65314,10 +65367,12 @@
   "narozeni": null,
   "umrti": null,
   "popis": "ze Žákavy 8",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690",
   "nalezy": [
-   "N1506"
+   "N1506",
+   "N1651",
+   "N1653"
   ],
   "povolani": [],
   "mista": [
@@ -65327,7 +65382,7 @@
   "rokRazeni": 1785,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "a230",
@@ -65348,7 +65403,8 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690",
   "nalezy": [
-   "N1507"
+   "N1507",
+   "N1651"
   ],
   "povolani": [
    "chalupník a familiant"
@@ -65379,7 +65435,8 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690",
   "nalezy": [
-   "N1508"
+   "N1508",
+   "N1651"
   ],
   "povolani": [],
   "mista": [
@@ -65403,17 +65460,22 @@
   "linie": "spachman",
   "vetev": 29,
   "narozeni": {
-   "text": "12. 1. 1769",
+   "text": "12. 1. 1769 Mešno",
    "rok": 1769,
    "typ": "přesně",
-   "datum": "1769-01-12"
+   "datum": "1769-01-12",
+   "misto": "Mešno"
   },
   "umrti": null,
   "popis": "šenkýř, Mešno 5",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1680",
   "nalezy": [
-   "N1509"
+   "N1509",
+   "N1655",
+   "N1658",
+   "N1659",
+   "N1662"
   ],
   "povolani": [
    "šenkýř"
@@ -65423,10 +65485,8 @@
   ],
   "prijmeni": "Smolík",
   "rokRazeni": 1769,
-  "pres": [
-   "a116"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a233",
@@ -65440,10 +65500,13 @@
   "narozeni": null,
   "umrti": null,
   "popis": "z Mešna 5",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mesno 08 (ID 30065731), snímek 0030",
   "nalezy": [
-   "N1510"
+   "N1510",
+   "N1655",
+   "N1658",
+   "N1659"
   ],
   "povolani": [],
   "mista": [
@@ -65452,10 +65515,8 @@
   "prijmeni": "Zikmundová",
   "rokRazeni": 1769,
   "rokOdhad": true,
-  "pres": [
-   "a116"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a234",
@@ -65467,12 +65528,19 @@
   "linie": "spachman",
   "vetev": 29,
   "narozeni": null,
-  "umrti": null,
+  "umrti": {
+   "text": "před 11. 5. 1819",
+   "rok": 1819,
+   "typ": "před"
+  },
   "popis": "voják pluku Kinských, pak chalupník; Hořehledy 7",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Tenovice 08 (ID 30069532), snímek 0400",
   "nalezy": [
-   "N1511"
+   "N1511",
+   "N1655",
+   "N1657",
+   "N1665"
   ],
   "povolani": [
    "voják",
@@ -65484,10 +65552,8 @@
   "prijmeni": "Šroubek",
   "rokRazeni": 1757,
   "rokOdhad": true,
-  "pres": [
-   "a117"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a235",
@@ -65507,10 +65573,14 @@
   },
   "umrti": null,
   "popis": "",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Tenovice 04 (ID 30069528), snímek 1490",
   "nalezy": [
-   "N1512"
+   "N1512",
+   "N1655",
+   "N1657",
+   "N1665",
+   "N1666"
   ],
   "povolani": [],
   "mista": [
@@ -65518,10 +65588,8 @@
   ],
   "prijmeni": "Burianová",
   "rokRazeni": 1757,
-  "pres": [
-   "a117"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a237",
@@ -65535,10 +65603,12 @@
   "narozeni": null,
   "umrti": null,
   "popis": "z Kakejcova 12",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mesno 01 (ID 30065724), snímek 0280",
   "nalezy": [
-   "N1513"
+   "N1513",
+   "N1656",
+   "N1660"
   ],
   "povolani": [],
   "mista": [
@@ -65547,10 +65617,8 @@
   "prijmeni": "Lišková",
   "rokRazeni": 1770,
   "rokOdhad": true,
-  "pres": [
-   "a118"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a238",
@@ -65572,7 +65640,10 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1220",
   "nalezy": [
-   "N1514"
+   "N1514",
+   "N1656",
+   "N1661",
+   "N1663"
   ],
   "povolani": [
    "domkář"
@@ -65582,10 +65653,8 @@
   ],
   "prijmeni": "Dvořák",
   "rokRazeni": 1763,
-  "pres": [
-   "a119"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a239",
@@ -65608,7 +65677,10 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1260",
   "nalezy": [
-   "N1515"
+   "N1515",
+   "N1656",
+   "N1661",
+   "N1664"
   ],
   "povolani": [],
   "mista": [
@@ -65616,10 +65688,8 @@
   ],
   "prijmeni": "Kasalová",
   "rokRazeni": 1763,
-  "pres": [
-   "a119"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a464",
@@ -65633,10 +65703,12 @@
   "narozeni": null,
   "umrti": null,
   "popis": "sedlák, Mešno",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1680",
   "nalezy": [
-   "N1516"
+   "N1516",
+   "N1659",
+   "N1662"
   ],
   "povolani": [
    "sedlák"
@@ -65647,15 +65719,12 @@
   "prijmeni": "Smolík",
   "rokRazeni": 1737,
   "rokOdhad": true,
-  "pres": [
-   "a232",
-   "a116"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a465",
-  "jmeno": "Marie Lauřinová (?)",
+  "jmeno": "Marie Lauržimová",
   "pohlavi": "F",
   "predek": true,
   "cislo": 465,
@@ -65664,24 +65733,24 @@
   "vetev": 29,
   "narozeni": null,
   "umrti": null,
-  "popis": "ze Šťáhlav",
-  "stav": "P",
+  "popis": "dcera šafáře ve Šťáhlavech",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1680",
   "nalezy": [
-   "N1517"
+   "N1517",
+   "N1662"
   ],
-  "povolani": [],
+  "povolani": [
+   "šafář"
+  ],
   "mista": [
    "Šťáhlavy"
   ],
-  "prijmeni": "Lauřinová",
+  "prijmeni": "Lauržimová",
   "rokRazeni": 1737,
   "rokOdhad": true,
-  "pres": [
-   "a232",
-   "a116"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a466",
@@ -65701,10 +65770,12 @@
   },
   "umrti": null,
   "popis": "šenkýř",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0210",
   "nalezy": [
-   "N1518"
+   "N1518",
+   "N1659",
+   "N1673"
   ],
   "povolani": [
    "šenkýř"
@@ -65714,11 +65785,8 @@
   ],
   "prijmeni": "Zikmund",
   "rokRazeni": 1728,
-  "pres": [
-   "a233",
-   "a116"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a467",
@@ -65741,7 +65809,8 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 1540",
   "nalezy": [
-   "N1519"
+   "N1519",
+   "N1674"
   ],
   "povolani": [],
   "mista": [
@@ -65750,11 +65819,8 @@
   ],
   "prijmeni": "Soukupová",
   "rokRazeni": 1743,
-  "pres": [
-   "a233",
-   "a116"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a468",
@@ -65768,10 +65834,11 @@
   "narozeni": null,
   "umrti": null,
   "popis": "sedlák, Hořehledy 33",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Tenovice 08 (ID 30069532), snímek 0400",
   "nalezy": [
-   "N1520"
+   "N1520",
+   "N1665"
   ],
   "povolani": [
    "sedlák"
@@ -65782,11 +65849,8 @@
   "prijmeni": "Šroubek",
   "rokRazeni": 1729,
   "rokOdhad": true,
-  "pres": [
-   "a234",
-   "a117"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a470",
@@ -65800,10 +65864,12 @@
   "narozeni": null,
   "umrti": null,
   "popis": "rychtář, Hořehledy",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Tenovice 08 (ID 30069532), snímek 0400",
   "nalezy": [
-   "N1521"
+   "N1521",
+   "N1665",
+   "N1666"
   ],
   "povolani": [
    "rychtář"
@@ -65814,11 +65880,8 @@
   "prijmeni": "Burian",
   "rokRazeni": 1729,
   "rokOdhad": true,
-  "pres": [
-   "a235",
-   "a117"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a471",
@@ -65835,18 +65898,16 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Tenovice 04 (ID 30069528), snímek 1490",
   "nalezy": [
-   "N1522"
+   "N1522",
+   "N1666"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Marie",
   "rokRazeni": 1729,
   "rokOdhad": true,
-  "pres": [
-   "a235",
-   "a117"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a474",
@@ -65858,17 +65919,21 @@
   "linie": "spachman",
   "vetev": 29,
   "narozeni": {
-   "text": "20. 3. 1742",
+   "text": "20. 3. 1742 Kakejcov",
    "rok": 1742,
    "typ": "přesně",
-   "datum": "1742-03-20"
+   "datum": "1742-03-20",
+   "misto": "Kakejcov"
   },
   "umrti": null,
   "popis": "sedlák a rychtář, Kakejcov",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 1460",
   "nalezy": [
-   "N1523"
+   "N1523",
+   "N1660",
+   "N1667",
+   "N1668"
   ],
   "povolani": [
    "rychtář",
@@ -65879,11 +65944,8 @@
   ],
   "prijmeni": "Liška",
   "rokRazeni": 1742,
-  "pres": [
-   "a237",
-   "a118"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a475",
@@ -65901,10 +65963,11 @@
    "typ": "před"
   },
   "popis": "ze Štítova",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mirosov 05 (ID 30065821), snímek 0610",
   "nalezy": [
-   "N1524"
+   "N1524",
+   "N1667"
   ],
   "povolani": [],
   "mista": [
@@ -65913,11 +65976,8 @@
   "prijmeni": "Karkošová",
   "rokRazeni": 1742,
   "rokOdhad": true,
-  "pres": [
-   "a237",
-   "a118"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a476",
@@ -65938,7 +65998,9 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1220",
   "nalezy": [
-   "N1525"
+   "N1525",
+   "N1663",
+   "N1672"
   ],
   "povolani": [
    "krejčí",
@@ -65952,8 +66014,7 @@
   "rokRazeni": 1728,
   "rokOdhad": true,
   "pres": [
-   "a238",
-   "a119"
+   "a238"
   ],
   "jistota": "hypoteza"
  },
@@ -65967,10 +66028,10 @@
   "linie": "spachman",
   "vetev": 29,
   "narozeni": {
-   "text": "nejspíš 14. 6. 1728 Mešno",
+   "text": "nejspíš 18. 6. 1728 Mešno",
    "rok": 1728,
    "typ": "asi",
-   "datum": "1728-06-14",
+   "datum": "1728-06-18",
    "misto": "Mešno"
   },
   "umrti": null,
@@ -65978,7 +66039,10 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0200",
   "nalezy": [
-   "N1526"
+   "N1526",
+   "N1663",
+   "N1671",
+   "N1672"
   ],
   "povolani": [],
   "mista": [
@@ -65987,8 +66051,7 @@
   "prijmeni": "Poustková",
   "rokRazeni": 1728,
   "pres": [
-   "a238",
-   "a119"
+   "a238"
   ],
   "jistota": "hypoteza"
  },
@@ -66002,17 +66065,21 @@
   "linie": "spachman",
   "vetev": 29,
   "narozeni": {
-   "text": "18. 1. 1728",
+   "text": "18. 1. 1728 Kakejcov",
    "rok": 1728,
    "typ": "přesně",
-   "datum": "1728-01-18"
+   "datum": "1728-01-18",
+   "misto": "Kakejcov"
   },
   "umrti": null,
   "popis": "sedlák, Kakejcov",
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0190",
   "nalezy": [
-   "N1527"
+   "N1527",
+   "N1664",
+   "N1669",
+   "N1670"
   ],
   "povolani": [
    "sedlák"
@@ -66023,8 +66090,7 @@
   "prijmeni": "Kasal",
   "rokRazeni": 1728,
   "pres": [
-   "a239",
-   "a119"
+   "a239"
   ],
   "jistota": "hypoteza"
  },
@@ -66043,7 +66109,9 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mirosov 05 (ID 30065821), snímek 0520",
   "nalezy": [
-   "N1528"
+   "N1528",
+   "N1664",
+   "N1669"
   ],
   "povolani": [],
   "mista": [
@@ -66053,8 +66121,7 @@
   "rokRazeni": 1728,
   "rokOdhad": true,
   "pres": [
-   "a239",
-   "a119"
+   "a239"
   ],
   "jistota": "hypoteza"
  },
@@ -66069,11 +66136,13 @@
   "vetev": 29,
   "narozeni": null,
   "umrti": null,
-  "popis": "sedlák, Mešno 10",
+  "popis": "sedlák, Mešno 10, psaný též „jinak Šimek“",
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 11 (ID 30068439), snímek 0640",
   "nalezy": [
-   "N1529"
+   "N1529",
+   "N1675",
+   "N1676"
   ],
   "povolani": [
    "sedlák"
@@ -66084,12 +66153,8 @@
   "prijmeni": "Smolík",
   "rokRazeni": 1706,
   "rokOdhad": true,
-  "pres": [
-   "a464",
-   "a232",
-   "a116"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a929",
@@ -66106,19 +66171,16 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 1410",
   "nalezy": [
-   "N1530"
+   "N1530",
+   "N1675"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Smolíková",
   "rokRazeni": 1706,
   "rokOdhad": true,
-  "pres": [
-   "a464",
-   "a232",
-   "a116"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a930",
@@ -66150,12 +66212,8 @@
   "prijmeni": "Lauřin",
   "rokRazeni": 1709,
   "rokOdhad": true,
-  "pres": [
-   "a465",
-   "a232",
-   "a116"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a932",
@@ -66176,7 +66234,8 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0210",
   "nalezy": [
-   "N1532"
+   "N1532",
+   "N1673"
   ],
   "povolani": [
    "šenkýř"
@@ -66187,12 +66246,8 @@
   "prijmeni": "Zikmund",
   "rokRazeni": 1700,
   "rokOdhad": true,
-  "pres": [
-   "a466",
-   "a233",
-   "a116"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a933",
@@ -66209,19 +66264,16 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0210",
   "nalezy": [
-   "N1533"
+   "N1533",
+   "N1673"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Zikmundová",
   "rokRazeni": 1700,
   "rokOdhad": true,
-  "pres": [
-   "a466",
-   "a233",
-   "a116"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "pravdepodobne"
  },
  {
   "id": "a934",
@@ -66242,7 +66294,8 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 1540",
   "nalezy": [
-   "N1534"
+   "N1534",
+   "N1674"
   ],
   "povolani": [
    "šenkýř"
@@ -66254,15 +66307,13 @@
   "rokRazeni": 1712,
   "rokOdhad": true,
   "pres": [
-   "a467",
-   "a233",
-   "a116"
+   "a467"
   ],
   "jistota": "hypoteza"
  },
  {
   "id": "a935",
-  "jmeno": "Marie Magdalena Soukupová",
+  "jmeno": "Magdalena Alžběta Soukupová",
   "pohlavi": "F",
   "predek": true,
   "cislo": 935,
@@ -66271,11 +66322,12 @@
   "vetev": 29,
   "narozeni": null,
   "umrti": null,
-  "popis": "jeho žena",
+  "popis": "jeho žena, psaná také Marie Magdalena",
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 1540",
   "nalezy": [
-   "N1535"
+   "N1535",
+   "N1674"
   ],
   "povolani": [],
   "mista": [],
@@ -66283,9 +66335,7 @@
   "rokRazeni": 1712,
   "rokOdhad": true,
   "pres": [
-   "a467",
-   "a233",
-   "a116"
+   "a467"
   ],
   "jistota": "hypoteza"
  },
@@ -66305,10 +66355,12 @@
    "typ": "před"
   },
   "popis": "sedlák, Kakejcov",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mirosov 05 (ID 30065821), snímek 0610",
   "nalezy": [
-   "N1536"
+   "N1536",
+   "N1667",
+   "N1668"
   ],
   "povolani": [
    "sedlák"
@@ -66319,12 +66371,8 @@
   "prijmeni": "Liška",
   "rokRazeni": 1703,
   "rokOdhad": true,
-  "pres": [
-   "a474",
-   "a237",
-   "a118"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a949",
@@ -66338,22 +66386,19 @@
   "narozeni": null,
   "umrti": null,
   "popis": "",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 1460",
   "nalezy": [
-   "N1537"
+   "N1537",
+   "N1668"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Anna",
   "rokRazeni": 1703,
   "rokOdhad": true,
-  "pres": [
-   "a474",
-   "a237",
-   "a118"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a950",
@@ -66367,10 +66412,11 @@
   "narozeni": null,
   "umrti": null,
   "popis": "sedlák, Štítov",
-  "stav": "P",
+  "stav": "D",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mirosov 05 (ID 30065821), snímek 0610",
   "nalezy": [
-   "N1538"
+   "N1538",
+   "N1667"
   ],
   "povolani": [
    "sedlák"
@@ -66381,12 +66427,8 @@
   "prijmeni": "Karkoš",
   "rokRazeni": 1714,
   "rokOdhad": true,
-  "pres": [
-   "a475",
-   "a237",
-   "a118"
-  ],
-  "jistota": "hypoteza"
+  "pres": [],
+  "jistota": "dolozeno"
  },
  {
   "id": "a954",
@@ -66407,7 +66449,9 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 06 (ID 30068434), snímek 1660",
   "nalezy": [
-   "N1539"
+   "N1539",
+   "N1671",
+   "N1672"
   ],
   "povolani": [
    "sedlák"
@@ -66420,8 +66464,7 @@
   "rokOdhad": true,
   "pres": [
    "a477",
-   "a238",
-   "a119"
+   "a238"
   ],
   "jistota": "hypoteza"
  },
@@ -66440,7 +66483,8 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0200",
   "nalezy": [
-   "N1540"
+   "N1540",
+   "N1671"
   ],
   "povolani": [],
   "mista": [],
@@ -66449,8 +66493,7 @@
   "rokOdhad": true,
   "pres": [
    "a477",
-   "a238",
-   "a119"
+   "a238"
   ],
   "jistota": "hypoteza"
  },
@@ -66473,7 +66516,9 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mirosov 05 (ID 30065821), snímek 0520",
   "nalezy": [
-   "N1541"
+   "N1541",
+   "N1669",
+   "N1670"
   ],
   "povolani": [
    "sedlák"
@@ -66486,8 +66531,7 @@
   "rokOdhad": true,
   "pres": [
    "a478",
-   "a239",
-   "a119"
+   "a239"
   ],
   "jistota": "hypoteza"
  },
@@ -66506,7 +66550,8 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 0190",
   "nalezy": [
-   "N1542"
+   "N1542",
+   "N1670"
   ],
   "povolani": [],
   "mista": [],
@@ -66515,8 +66560,7 @@
   "rokOdhad": true,
   "pres": [
    "a478",
-   "a239",
-   "a119"
+   "a239"
   ],
   "jistota": "hypoteza"
  },
@@ -66539,7 +66583,8 @@
   "stav": "P",
   "prameny": "strom v PDF z 28. 12. 2026: Porta, Mirosov 05 (ID 30065821), snímek 0520",
   "nalezy": [
-   "N1543"
+   "N1543",
+   "N1669"
   ],
   "povolani": [
    "rychtář"
@@ -66552,8 +66597,7 @@
   "rokOdhad": true,
   "pres": [
    "a479",
-   "a239",
-   "a119"
+   "a239"
   ],
   "jistota": "hypoteza"
  },

@@ -1391,9 +1391,11 @@
   "otec": "a224",
   "matka": "a225",
   "svatba": {
-   "text": "mezi 26. 8. 1801 a 20. 12. 1807",
-   "rok": 1801,
-   "typ": "mezi"
+   "text": "7. 10. 1806 v Mešně",
+   "rok": 1806,
+   "typ": "přesně",
+   "datum": "1806-10-07",
+   "misto": "Mešno"
   },
   "stav": "D",
   "nalezy": []
@@ -7170,7 +7172,7 @@
    "datum": "1819-05-11",
    "misto": "Hořehledy"
   },
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7183,7 +7185,7 @@
    "typ": "přesně",
    "datum": "1836-11-22"
   },
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7213,7 +7215,7 @@
    "datum": "1792-11-04",
    "misto": "Mešno"
   },
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7226,7 +7228,7 @@
    "typ": "přesně",
    "datum": "1780-11-19"
   },
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7256,7 +7258,7 @@
   "otec": "a464",
   "matka": "a465",
   "svatba": null,
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7300,7 +7302,7 @@
    "typ": "přesně",
    "datum": "1762-10-31"
   },
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7321,7 +7323,7 @@
    "typ": "přesně",
    "datum": "1759-10-28"
   },
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7362,7 +7364,7 @@
   "otec": "a948",
   "matka": "a949",
   "svatba": null,
-  "stav": "P",
+  "stav": "D",
   "nalezy": []
  },
  {
