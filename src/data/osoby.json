@@ -8833,9 +8833,10 @@
   },
   "popis": "domkář, Boží Voda 27",
   "stav": "D",
-  "prameny": "strom v PDF z 28. 12. 2026: ebad. 7630/100",
+  "prameny": "strom v PDF z 28. 12. 2026: ebad. 7630/100; křest ebad. 5509/222",
   "nalezy": [
-   "N1170"
+   "N1170",
+   "N1728"
   ],
   "povolani": [
    "domkář"
@@ -8895,16 +8896,24 @@
   "linie": "ksir",
   "vetev": 31,
   "narozeni": {
-   "text": "leden 1840",
-   "rok": 1840,
-   "typ": "přesně"
+   "text": "14. 1. 1841 Polepy (podle zápisu o úmrtí)",
+   "rok": 1841,
+   "typ": "přesně",
+   "datum": "1841-01-14"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "17. 2. 1908 Malý Hubenov 10, 67 let",
+   "rok": 1908,
+   "typ": "přesně",
+   "datum": "1908-02-17",
+   "misto": "Malý Hubenov 10"
+  },
   "popis": "domkář, Malý Hubenov 10",
   "stav": "D",
-  "prameny": "otcovství uznal při svatbě",
+  "prameny": "otcovství uznal při svatbě; ebad. 7639/158",
   "nalezy": [
-   "N1171"
+   "N1171",
+   "N1723"
   ],
   "povolani": [
    "domkář"
@@ -8913,7 +8922,7 @@
    "Malý Hubenov"
   ],
   "prijmeni": "Neumann",
-  "rokRazeni": 1840,
+  "rokRazeni": 1841,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -8939,7 +8948,8 @@
   "prameny": "",
   "nalezy": [
    "N1171",
-   "N1172"
+   "N1172",
+   "N1726"
   ],
   "povolani": [],
   "mista": [
@@ -9053,13 +9063,15 @@
   "prameny": "",
   "nalezy": [
    "N1359",
-   "N1391"
+   "N1391",
+   "N1774"
   ],
   "povolani": [
    "tesař"
   ],
   "mista": [
-   "Želízy"
+   "Želízy",
+   "Snědovice"
   ],
   "prijmeni": "Heller",
   "rokRazeni": 1789,
@@ -9076,9 +9088,11 @@
   "linie": "ksir",
   "vetev": 30,
   "narozeni": {
-   "text": "asi 1781 (věk při úmrtí)",
-   "rok": 1781,
-   "typ": "asi"
+   "text": "křest 6. 7. 1787 Snědovice 51",
+   "rok": 1787,
+   "typ": "přesně",
+   "datum": "1787-07-06",
+   "misto": "Snědovice"
   },
   "umrti": {
    "text": "27. 9. 1851 Želízy 41, 70 let",
@@ -9089,17 +9103,19 @@
   },
   "popis": "ze Snědovic 30",
   "stav": "D",
-  "prameny": "ebad. 7617/93",
+  "prameny": "ebad. 7617/93; křest Chcebuz 60/5 sken 145; svatba 60/13 sken 52",
   "nalezy": [
-   "N1391"
+   "N1391",
+   "N1773",
+   "N1774"
   ],
   "povolani": [],
   "mista": [
-   "Želízy",
-   "Snědovice"
+   "Snědovice",
+   "Želízy"
   ],
   "prijmeni": "Tacznerová",
-  "rokRazeni": 1781,
+  "rokRazeni": 1787,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -9112,13 +9128,23 @@
   "generace": 7,
   "linie": "ksir",
   "vetev": 31,
-  "narozeni": null,
+  "narozeni": {
+   "text": "13. 12. 1768 Mühlberg (křest 14. 12.)",
+   "rok": 1768,
+   "typ": "přesně",
+   "datum": "1768-12-13"
+  },
   "umrti": null,
   "popis": "domkář, Osinalice 9",
   "stav": "D",
-  "prameny": "",
+  "prameny": "ebad. 5509/222; SOA Litoměřice, soupis Nový Berštejn 1800, ebad. a/4270, sken 60; křest ebad. 5507/176; úmrtí matky 5511/70",
   "nalezy": [
-   "N1170"
+   "N1170",
+   "N1728",
+   "N1767",
+   "N1768",
+   "N1771",
+   "N1778"
   ],
   "povolani": [
    "domkář"
@@ -9127,8 +9153,7 @@
    "Osinalice"
   ],
   "prijmeni": "Steinz",
-  "rokRazeni": 1791,
-  "rokOdhad": true,
+  "rokRazeni": 1768,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -9145,16 +9170,17 @@
   "umrti": null,
   "popis": "z Jestřebice 14",
   "stav": "D",
-  "prameny": "čte se spíš Füßlich",
+  "prameny": "čte se spíš Füßlich; v křtu syna 1819 psána Anna Maria Knipalzek (?) ze Schedoweitz 14, ebad. 5509/222",
   "nalezy": [
-   "N1170"
+   "N1170",
+   "N1728"
   ],
   "povolani": [],
   "mista": [
    "Jestřebice"
   ],
   "prijmeni": "Fischlichová",
-  "rokRazeni": 1791,
+  "rokRazeni": 1768,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -9245,13 +9271,24 @@
   "generace": 7,
   "linie": "ksir",
   "vetev": 31,
-  "narozeni": null,
-  "umrti": null,
+  "narozeni": {
+   "text": "asi 1805 (49 let při úmrtí)",
+   "rok": 1805,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "4. 1. 1855 Malý Hubenov 10, 49 let",
+   "rok": 1855,
+   "typ": "přesně",
+   "datum": "1855-01-04",
+   "misto": "Malý Hubenov 10"
+  },
   "popis": "domkář, Malý Hubenov 10",
   "stav": "D",
-  "prameny": "matka Josefa neuvedena",
+  "prameny": "matka Josefa neuvedena; ebad. 7632/71",
   "nalezy": [
-   "N1171"
+   "N1171",
+   "N1724"
   ],
   "povolani": [
    "domkář"
@@ -9260,8 +9297,7 @@
    "Malý Hubenov"
   ],
   "prijmeni": "Neumann",
-  "rokRazeni": 1812,
-  "rokOdhad": true,
+  "rokRazeni": 1805,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -9452,7 +9488,8 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1392"
+   "N1392",
+   "N1729"
   ],
   "povolani": [
    "domkář"
@@ -9591,7 +9628,9 @@
   "popis": "domkář, Snědovice 30",
   "stav": "D",
   "prameny": "",
-  "nalezy": [],
+  "nalezy": [
+   "N1773"
+  ],
   "povolani": [
    "domkář"
   ],
@@ -9599,14 +9638,14 @@
    "Snědovice"
   ],
   "prijmeni": "Taczner",
-  "rokRazeni": 1753,
+  "rokRazeni": 1759,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
  },
  {
   "id": "a487",
-  "jmeno": "Elisabeth Brücknerová (?)",
+  "jmeno": "(Anna) Elisabeth Brüchová nebo Brücknerová (?)",
   "pohlavi": "F",
   "predek": true,
   "cislo": 487,
@@ -9617,14 +9656,16 @@
   "umrti": null,
   "popis": "ze Strachal",
   "stav": "D",
-  "prameny": "příjmení nejisté",
-  "nalezy": [],
+  "prameny": "příjmení nejisté; svatba dcery 1820, Chcebuz 60/13 sken 52",
+  "nalezy": [
+   "N1774"
+  ],
   "povolani": [],
   "mista": [
    "Strachaly"
   ],
   "prijmeni": "Brücknerová",
-  "rokRazeni": 1753,
+  "rokRazeni": 1759,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -9851,7 +9892,8 @@
   "stav": "D",
   "prameny": "ebad. 7631/56; původ: neurčená obec Ribitz",
   "nalezy": [
-   "N1359"
+   "N1359",
+   "N1752"
   ],
   "povolani": [
    "chalupník a familiant"
@@ -22967,7 +23009,9 @@
   "prameny": "",
   "nalezy": [
    "80",
-   "N845"
+   "N845",
+   "N1730",
+   "N1731"
   ],
   "povolani": [
    "podruh"
@@ -22995,7 +23039,9 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "80"
+   "80",
+   "N1730",
+   "N1731"
   ],
   "prizeny": true,
   "povolani": [],
@@ -23061,10 +23107,13 @@
   "popis": "",
   "stav": "D",
   "prameny": "",
-  "nalezy": [],
+  "nalezy": [
+   "N1731"
+  ],
   "povolani": [],
   "mista": [
-   "Velké Kozojedy"
+   "Velké Kozojedy",
+   "Kněžice"
   ],
   "prijmeni": "Rančáková",
   "rokRazeni": 1838,
@@ -45862,18 +45911,20 @@
    "datum": "1797-09-21"
   },
   "umrti": {
-   "text": "po 27. 7. 1851",
-   "rok": 1851,
-   "typ": "po"
+   "text": "4. 3. 1865 Vehlovice 81, 61 let (tuberkulóza)",
+   "rok": 1865,
+   "typ": "přesně",
+   "datum": "1865-03-04"
   },
-  "popis": "domkář, Vehlovice 81",
+  "popis": "domkář, Vehlovice 81; křest 1797 nesouhlasí s věkem 61 let při úmrtí",
   "stav": "D",
-  "prameny": "křest ebad. 7615/116 (P)",
+  "prameny": "křest ebad. 7615/116 (P); úmrtí ebad. 7632/110",
   "nalezy": [
    "N1167",
    "N1282",
    "N1339",
-   "N1714"
+   "N1714",
+   "N1781"
   ],
   "povolani": [
    "domkář"
@@ -45923,14 +45974,19 @@
   "generace": 7,
   "linie": "ksir",
   "vetev": 30,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1793–1794 (19 let při svatbě)",
+   "rok": 1793,
+   "typ": "asi"
+  },
   "umrti": null,
   "popis": "zedník, Mlazice 131",
   "stav": "D",
-  "prameny": "",
+  "prameny": "ebad. 13217/124",
   "nalezy": [
    "N1168",
-   "N1167"
+   "N1167",
+   "N1727"
   ],
   "povolani": [
    "zedník"
@@ -45940,7 +45996,6 @@
   ],
   "prijmeni": "Špaček",
   "rokRazeni": 1793,
-  "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -45953,22 +46008,26 @@
   "generace": 7,
   "linie": "ksir",
   "vetev": 30,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1792–1793 (20 let při svatbě)",
+   "rok": 1792,
+   "typ": "asi"
+  },
   "umrti": null,
   "popis": "z Mlazic; v křtu vnučky 1860 mylně Ludmila",
   "stav": "D",
-  "prameny": "",
+  "prameny": "ebad. 13217/124",
   "nalezy": [
    "N1168",
-   "N1167"
+   "N1167",
+   "N1727"
   ],
   "povolani": [],
   "mista": [
    "Mlazice"
   ],
   "prijmeni": "Skalníková",
-  "rokRazeni": 1793,
-  "rokOdhad": true,
+  "rokRazeni": 1792,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -45989,9 +46048,11 @@
   },
   "popis": "zedník, Mlazice",
   "stav": "D",
-  "prameny": "",
+  "prameny": "ebad. 13218/56 (Pšovka 14, fol. 105)",
   "nalezy": [
-   "N1168"
+   "N1168",
+   "N1727",
+   "N1759"
   ],
   "povolani": [
    "zedník"
@@ -46000,7 +46061,7 @@
    "Mlazice"
   ],
   "prijmeni": "Skalník",
-  "rokRazeni": 1765,
+  "rokRazeni": 1750,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -46018,14 +46079,18 @@
   "umrti": null,
   "popis": "",
   "stav": "D",
-  "prameny": "",
+  "prameny": "ebad. 13218/56 (Pšovka 14, fol. 105)",
   "nalezy": [
-   "N1168"
+   "N1168",
+   "N1727",
+   "N1759"
   ],
   "povolani": [],
-  "mista": [],
+  "mista": [
+   "Mlazice"
+  ],
   "prijmeni": "Veselá",
-  "rokRazeni": 1765,
+  "rokRazeni": 1750,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -46175,19 +46240,31 @@
   "generace": 7,
   "linie": "ksir",
   "vetev": 31,
-  "narozeni": null,
-  "umrti": null,
+  "narozeni": {
+   "text": "asi 1811–1812 (68 let při úmrtí)",
+   "rok": 1811,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "14. 2. 1880 Malý Hubenov 10, 68 let",
+   "rok": 1880,
+   "typ": "přesně",
+   "datum": "1880-02-14",
+   "misto": "Malý Hubenov 10"
+  },
   "popis": "z Libenken (?) 17, okres Úštěk",
   "stav": "D",
-  "prameny": "",
+  "prameny": "ebad. 7639/38",
   "nalezy": [
-   "N1171"
+   "N1171",
+   "N1725"
   ],
   "povolani": [],
-  "mista": [],
+  "mista": [
+   "Malý Hubenov"
+  ],
   "prijmeni": "Richterová",
-  "rokRazeni": 1812,
-  "rokOdhad": true,
+  "rokRazeni": 1811,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -46217,7 +46294,8 @@
   "prameny": "",
   "nalezy": [
    "N1172",
-   "N1419"
+   "N1419",
+   "N1780"
   ],
   "povolani": [
    "chalupník a familiant"
@@ -46251,10 +46329,13 @@
   "prameny": "křest Štětí 161-4 snímek 54 (FamilySearch)",
   "nalezy": [
    "N1172",
-   "N1689"
+   "N1689",
+   "N1780"
   ],
   "povolani": [],
-  "mista": [],
+  "mista": [
+   "Ješovice"
+  ],
   "prijmeni": "Kralová",
   "rokRazeni": 1754,
   "pres": [],
@@ -49809,25 +49890,30 @@
   "generace": 8,
   "linie": "ksir",
   "vetev": 30,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1732",
+   "rok": 1732,
+   "typ": "asi"
+  },
   "umrti": {
-   "text": "před 31. 12. 1828",
-   "rok": 1828,
-   "typ": "před"
+   "text": "3. 6. 1818 Vehlovice 23, 86 let",
+   "rok": 1818,
+   "typ": "přesně",
+   "datum": "1818-06-03"
   },
   "popis": "domkář, Vehlovice 23",
   "stav": "D",
-  "prameny": "",
+  "prameny": "úmrtí ebad. 7631/123",
   "nalezy": [
-   "N1282"
+   "N1282",
+   "N1782"
   ],
   "povolani": [
    "domkář"
   ],
   "mista": [],
   "prijmeni": "Beneš",
-  "rokRazeni": 1769,
-  "rokOdhad": true,
+  "rokRazeni": 1732,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -49840,24 +49926,29 @@
   "generace": 8,
   "linie": "ksir",
   "vetev": 30,
-  "narozeni": null,
+  "narozeni": {
+   "text": "asi 1754",
+   "rok": 1754,
+   "typ": "asi"
+  },
   "umrti": {
-   "text": "před 31. 12. 1828",
-   "rok": 1828,
-   "typ": "před"
+   "text": "10. 12. 1824 Vehlovice 23, 70 let",
+   "rok": 1824,
+   "typ": "přesně",
+   "datum": "1824-12-10"
   },
   "popis": "z Drhovle v Prácheňském kraji; příjmení psáno Ottolka a Ottolkin",
   "stav": "D",
-  "prameny": "",
+  "prameny": "úmrtí ebad. 7631/126",
   "nalezy": [
    "N1282",
-   "N1339"
+   "N1339",
+   "N1783"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Ottolková",
-  "rokRazeni": 1769,
-  "rokOdhad": true,
+  "rokRazeni": 1754,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -65485,7 +65576,13 @@
   "generace": 7,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "13. 5. 1777 Zdemyslice 39",
+   "rok": 1777,
+   "typ": "přesně",
+   "datum": "1777-05-13",
+   "misto": "Zdemyslice"
+  },
   "umrti": {
    "text": "před říjnem 1843",
    "rok": 1843,
@@ -65493,7 +65590,7 @@
   },
   "popis": "domkář, Zdemyslice 32",
   "stav": "D",
-  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690",
+  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690; křest Porta, Blovice 07, snímek 0540",
   "nalezy": [
    "N1505",
    "N1651",
@@ -65502,7 +65599,8 @@
    "N1696",
    "N1697",
    "N1700",
-   "N1720"
+   "N1720",
+   "N1742"
   ],
   "povolani": [
    "domkář"
@@ -65511,8 +65609,7 @@
    "Zdemyslice"
   ],
   "prijmeni": "Černý",
-  "rokRazeni": 1772,
-  "rokOdhad": true,
+  "rokRazeni": 1777,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -65545,7 +65642,7 @@
    "Žákava"
   ],
   "prijmeni": "Fialová",
-  "rokRazeni": 1772,
+  "rokRazeni": 1777,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -65559,7 +65656,13 @@
   "generace": 7,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "14. 3. 1785 Hradiště 7",
+   "rok": 1785,
+   "typ": "přesně",
+   "datum": "1785-03-14",
+   "misto": "Hradišťko 7"
+  },
   "umrti": {
    "text": "před 9. 2. 1836",
    "rok": 1836,
@@ -65567,14 +65670,16 @@
   },
   "popis": "chalupník, Hradiště 10 nebo 11",
   "stav": "D",
-  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690; Porta, Blovice 24, snímek 0970 (s. 95)",
+  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690; Porta, Blovice 24, snímek 0970 (s. 95); Porta, Blovice 22, snímek 0410; křest Porta, Blovice 09, snímek 0095",
   "nalezy": [
    "N1507",
    "N1651",
    "N1696",
    "N1698",
    "N1699",
-   "N1721"
+   "N1721",
+   "N1732",
+   "N1733"
   ],
   "povolani": [
    "chalupník a familiant"
@@ -65583,8 +65688,7 @@
    "Hradišťko"
   ],
   "prijmeni": "Šilhánek",
-  "rokRazeni": 1779,
-  "rokOdhad": true,
+  "rokRazeni": 1785,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -65597,26 +65701,33 @@
   "generace": 7,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "4. 9. 1787 Vlčice 12",
+   "rok": 1787,
+   "typ": "přesně",
+   "datum": "1787-09-04",
+   "misto": "Vlčice"
+  },
   "umrti": null,
   "popis": "z Vlčic 20; při svatbě dcery 1836 je její příjmení psané jinak, čtené nejistě Kuklová",
   "stav": "D",
-  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690; Porta, Blovice 24, snímek 0970 (s. 95)",
+  "prameny": "strom v PDF z 28. 12. 2026: Porta, Blovice 16 (ID 30060337), snímek 1690; Porta, Blovice 24, snímek 0970 (s. 95); Porta, Blovice 22, snímek 0410; křest Porta, Blovice 09, snímek 0315",
   "nalezy": [
    "N1508",
    "N1651",
    "N1696",
    "N1698",
    "N1699",
-   "N1721"
+   "N1721",
+   "N1732",
+   "N1735"
   ],
   "povolani": [],
   "mista": [
    "Vlčice"
   ],
   "prijmeni": "Fraitová",
-  "rokRazeni": 1779,
-  "rokOdhad": true,
+  "rokRazeni": 1787,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -66303,14 +66414,15 @@
   "vetev": 29,
   "narozeni": null,
   "umrti": null,
-  "popis": "sedlák, Mešno 10, psaný též „jinak Šimek“",
+  "popis": "sedlák, Mešno 10, syn † Jana Smolíka; psaný též „jinak Šimek“",
   "stav": "P",
-  "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 11 (ID 30068439), snímek 0640",
+  "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 11 (ID 30068439), snímek 0640; svatba Porta, Spálené Poříčí 11 (30068439), snímek 0060 (s. 7)",
   "nalezy": [
    "N1529",
    "N1675",
    "N1676",
-   "N1680"
+   "N1680",
+   "N1764"
   ],
   "povolani": [
    "sedlák"
@@ -66319,14 +66431,14 @@
    "Mešno"
   ],
   "prijmeni": "Smolík",
-  "rokRazeni": 1706,
+  "rokRazeni": 1707,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
  },
  {
   "id": "a929",
-  "jmeno": "Dorota Smolíková",
+  "jmeno": "Dorota Čadová",
   "pohlavi": "F",
   "predek": true,
   "cislo": 929,
@@ -66335,17 +66447,21 @@
   "vetev": 29,
   "narozeni": null,
   "umrti": null,
-  "popis": "jeho žena, zapsaná 1734–1745",
+  "popis": "z Nevida, dcera Řehoře Čady; žena Martina Smolíka",
   "stav": "P",
-  "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 1410",
+  "prameny": "strom v PDF z 28. 12. 2026: Porta, Spalene Porici 05 (ID 30068433), snímek 1410; svatba Porta, Spálené Poříčí 11 (30068439), snímek 0060 (s. 7)",
   "nalezy": [
    "N1530",
-   "N1675"
+   "N1675",
+   "N1764"
   ],
   "povolani": [],
-  "mista": [],
-  "prijmeni": "Smolíková",
-  "rokRazeni": 1706,
+  "mista": [
+   "Nevid",
+   "Mešno"
+  ],
+  "prijmeni": "Čadová",
+  "rokRazeni": 1707,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -69253,12 +69369,19 @@
    "datum": "1765-01-10",
    "misto": "Mešno"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "19. 4. 1766 Mešno",
+   "rok": 1766,
+   "typ": "přesně",
+   "datum": "1766-04-19",
+   "misto": "Mešno"
+  },
   "popis": "",
   "stav": "P",
   "prameny": "",
   "nalezy": [
-   "N1568"
+   "N1568",
+   "N1766"
   ],
   "povolani": [],
   "mista": [
@@ -69961,9 +70084,11 @@
    "N1680"
   ],
   "povolani": [],
-  "mista": [],
+  "mista": [
+   "Mešno"
+  ],
   "prijmeni": "Smolíková",
-  "rokRazeni": 1734,
+  "rokRazeni": 1735,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -69985,10 +70110,11 @@
   },
   "umrti": null,
   "popis": "",
-  "stav": "P",
+  "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1574"
+   "N1574",
+   "N1764"
   ],
   "povolani": [],
   "mista": [
@@ -69997,7 +70123,7 @@
   "prijmeni": "Smolík",
   "rokRazeni": 1734,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "pd201",
@@ -70077,7 +70203,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Smolíková",
-  "rokRazeni": 1734,
+  "rokRazeni": 1735,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -75799,24 +75925,30 @@
   "generace": 8,
   "linie": "spachman",
   "vetev": 29,
-  "narozeni": null,
+  "narozeni": {
+   "text": "7. 7. 1741 Kornatice",
+   "rok": 1741,
+   "typ": "přesně",
+   "datum": "1741-07-07",
+   "misto": "Kornatice"
+  },
   "umrti": null,
   "popis": "Kornatice",
-  "stav": "P",
+  "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1680"
+   "N1680",
+   "N1756"
   ],
-  "prizeny": true,
   "povolani": [],
   "mista": [
-   "Kornatice"
+   "Kornatice",
+   "Mešno"
   ],
   "prijmeni": "Šilhánek",
-  "rokRazeni": 1734,
-  "rokOdhad": true,
+  "rokRazeni": 1741,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "pd204",
@@ -75892,7 +76024,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Germar",
-  "rokRazeni": 1734,
+  "rokRazeni": 1735,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -80862,7 +80994,8 @@
   "prameny": "Porta, Blovice 14, snímek 1190; Porta, Blovice 14, snímek 2180",
   "nalezy": [
    "N1697",
-   "N1720"
+   "N1720",
+   "N1742"
   ],
   "povolani": [
    "domkář",
@@ -80872,7 +81005,7 @@
    "Zdemyslice"
   ],
   "prijmeni": "Černý",
-  "rokRazeni": 1744,
+  "rokRazeni": 1749,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -80893,12 +81026,13 @@
   "prameny": "Porta, Blovice 14, snímek 1190; Porta, Blovice 14, snímek 2180",
   "nalezy": [
    "N1697",
-   "N1720"
+   "N1720",
+   "N1742"
   ],
   "povolani": [],
   "mista": [],
   "prijmeni": "Štěpánová",
-  "rokRazeni": 1744,
+  "rokRazeni": 1749,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -80929,7 +81063,7 @@
    "Žákava"
   ],
   "prijmeni": "Fiala",
-  "rokRazeni": 1744,
+  "rokRazeni": 1749,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -80956,7 +81090,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Šustrová",
-  "rokRazeni": 1744,
+  "rokRazeni": 1749,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -80970,24 +81104,36 @@
   "generace": 8,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "19. 12. 1747 Kornatice",
+   "rok": 1747,
+   "typ": "přesně",
+   "datum": "1747-12-19",
+   "misto": "Kornatice"
+  },
   "umrti": null,
-  "popis": "chalupník, Hradiště, nejspíš č. 10",
+  "popis": "chalupník, Hradiště 7",
   "stav": "D",
-  "prameny": "Porta, Blovice 14, snímek 1270; Porta, Blovice 14, snímek 2270",
+  "prameny": "Porta, Blovice 14, snímek 1270; Porta, Blovice 14, snímek 2270; Porta, Blovice 09, snímek 0095; křest Porta, Spálené Poříčí 05 (30068433), snímek 1890 (s. 431)",
   "nalezy": [
    "N1698",
-   "N1721"
+   "N1721",
+   "N1732",
+   "N1733",
+   "N1734",
+   "N1740",
+   "N1750",
+   "N1755"
   ],
   "povolani": [
    "chalupník a familiant"
   ],
   "mista": [
+   "Kornatice",
    "Hradišťko"
   ],
   "prijmeni": "Šilhánek",
-  "rokRazeni": 1751,
-  "rokOdhad": true,
+  "rokRazeni": 1747,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -81007,14 +81153,18 @@
   "prameny": "Porta, Blovice 14, snímek 1270; Porta, Blovice 14, snímek 2270",
   "nalezy": [
    "N1698",
-   "N1721"
+   "N1721",
+   "N1733",
+   "N1734",
+   "N1740",
+   "N1750"
   ],
   "povolani": [],
   "mista": [
    "Hradišťko"
   ],
   "prijmeni": "Černá",
-  "rokRazeni": 1751,
+  "rokRazeni": 1747,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -81028,18 +81178,32 @@
   "generace": 8,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "22. 4. 1755 Vlčice",
+   "rok": 1755,
+   "typ": "přesně",
+   "datum": "1755-04-22",
+   "misto": "Vlčice"
+  },
   "umrti": null,
   "popis": "podruh, 1809 domkář, Vlčice, nejspíš č. 20",
   "stav": "D",
-  "prameny": "Porta, Blovice 14, snímek 1270; Porta, Blovice 14, snímek 0510",
+  "prameny": "Porta, Blovice 14, snímek 1270; Porta, Blovice 14, snímek 0510; Porta, Blovice 12, snímek 0170; pravděpodobný křest Porta, Blovice 06, snímek 0090; Porta, Blovice 22, snímek 0670",
   "nalezy": [
    "N1698",
    "N1699",
    "N1701",
    "N1702",
    "N1721",
-   "N1722"
+   "N1722",
+   "N1732",
+   "N1735",
+   "N1737",
+   "N1736",
+   "N1741",
+   "N1743",
+   "N1747",
+   "N1754"
   ],
   "povolani": [
    "domkář",
@@ -81049,8 +81213,7 @@
    "Vlčice"
   ],
   "prijmeni": "Frait",
-  "rokRazeni": 1751,
-  "rokOdhad": true,
+  "rokRazeni": 1755,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -81064,24 +81227,35 @@
   "linie": "spachman",
   "vetev": 28,
   "narozeni": null,
-  "umrti": null,
+  "umrti": {
+   "text": "mezi 13. 6. 1799 a 4. 7. 1809",
+   "rok": 1799,
+   "typ": "mezi"
+  },
   "popis": "ze Zdemyslic; jednou psána Škvorcová",
   "stav": "D",
-  "prameny": "Porta, Blovice 14, snímek 1270; Porta, Blovice 14, snímek 0510; Porta, Blovice 14, snímek 2270",
+  "prameny": "Porta, Blovice 14, snímek 1270; Porta, Blovice 14, snímek 0510; Porta, Blovice 14, snímek 2270; Porta, Blovice 12, snímek 0170",
   "nalezy": [
    "N1698",
    "N1699",
    "N1701",
    "N1702",
    "N1721",
-   "N1722"
+   "N1722",
+   "N1732",
+   "N1735",
+   "N1737",
+   "N1736",
+   "N1741",
+   "N1743",
+   "N1754"
   ],
   "povolani": [],
   "mista": [
    "Zdemyslice"
   ],
   "prijmeni": "Švorcová",
-  "rokRazeni": 1751,
+  "rokRazeni": 1755,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -81125,21 +81299,28 @@
   "generace": 7,
   "linie": "spachman",
   "vetev": 28,
-  "narozeni": null,
+  "narozeni": {
+   "text": "13. 12. 1781 Zdemyslice",
+   "rok": 1781,
+   "typ": "přesně",
+   "datum": "1781-12-13",
+   "misto": "Zdemyslice"
+  },
   "umrti": null,
   "popis": "z Vlčic 20",
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1701"
+   "N1701",
+   "N1743"
   ],
   "povolani": [],
   "mista": [
+   "Zdemyslice",
    "Vlčice"
   ],
   "prijmeni": "Fraitová",
-  "rokRazeni": 1779,
-  "rokOdhad": true,
+  "rokRazeni": 1781,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -81163,7 +81344,7 @@
   "povolani": [],
   "mista": [],
   "prijmeni": "Škarda",
-  "rokRazeni": 1779,
+  "rokRazeni": 1781,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -81704,6 +81885,1738 @@
   "mista": [],
   "prijmeni": "Škarda",
   "rokRazeni": 1813,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a492",
+  "jmeno": "Jan Špaček",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 492,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 16. 2. 1813",
+   "rok": 1813,
+   "typ": "před"
+  },
+  "popis": "mlazické vinice",
+  "stav": "D",
+  "prameny": "ebad. 13217/124",
+  "nalezy": [
+   "N1727"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Špaček",
+  "rokRazeni": 1765,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a493",
+  "jmeno": "Marie Anna Zezulková (?)",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 493,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Rousovic",
+  "stav": "D",
+  "prameny": "ebad. 13217/124",
+  "nalezy": [
+   "N1727"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Zezulková",
+  "rokRazeni": 1765,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "skaant",
+  "jmeno": "Antonín Skalník",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": {
+   "text": "asi 1791–1792 (21 let při svatbě)",
+   "rok": 1791,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "tovaryš zednický, mlazické vinice 138",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1727"
+  ],
+  "povolani": [
+   "zedník"
+  ],
+  "mista": [
+   "Mlazice"
+  ],
+  "prijmeni": "Skalník",
+  "rokRazeni": 1791,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "skaantm",
+  "jmeno": "Anna Nováková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z mlazických vinic, dcera Václava Nováka a Anny Kulmanové (?)",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1727"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Mlazice"
+  ],
+  "prijmeni": "Nováková",
+  "rokRazeni": 1791,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a496",
+  "jmeno": "Wenzel Steinz st.",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 496,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "asi 1737",
+   "rok": 1737,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "před koncem roku 1806 Nové Osinalice 9",
+   "rok": 1806,
+   "typ": "před",
+   "misto": "Osinalice"
+  },
+  "popis": "domkář, Nové Osinalice 9 (Neudorf, Mühlberg); psán i Johann a Johann Wenzel; dvakrát ženatý",
+  "stav": "D",
+  "prameny": "ebad. 5509/222; SOA Litoměřice, soupis Nový Berštejn 1800, ebad. a/4270, sken 60; svatba s druhou ženou ebad. 5510/37; pozůstalost a/4348/154; křest syna 5507/176",
+  "nalezy": [
+   "N1728",
+   "N1767",
+   "N1771",
+   "N1772",
+   "N1778",
+   "N1779",
+   "N1784"
+  ],
+  "povolani": [
+   "domkář"
+  ],
+  "mista": [
+   "Osinalice"
+  ],
+  "prijmeni": "Steinz",
+  "rokRazeni": 1737,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a497",
+  "jmeno": "Maria Elisabetha (příjmení nejisté)",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 497,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "asi 1749",
+   "rok": 1749,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "22. 10. 1774 Mühlberg 9, 25 let",
+   "rok": 1774,
+   "typ": "přesně",
+   "datum": "1774-10-22"
+  },
+  "popis": "z Mühlbergu 9; první žena Johanna Wenzela Steinze, matka Wenzela (248); příjmení čteno nejistě (dřív Rellich?)",
+  "stav": "D",
+  "prameny": "ebad. 5509/222; vdovství muže 5510/37; křest ebad. 5507/176; úmrtí matky 5511/70",
+  "nalezy": [
+   "N1728",
+   "N1767",
+   "N1771",
+   "N1778",
+   "N1779",
+   "N1784"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Elisabetha",
+  "rokRazeni": 1749,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a498",
+  "jmeno": "Wenzel Knipalzek (?)",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 498,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "domkář, Schedoweitz 14",
+  "stav": "P",
+  "prameny": "ebad. 5509/222",
+  "nalezy": [
+   "N1728"
+  ],
+  "povolani": [
+   "domkář"
+  ],
+  "mista": [],
+  "prijmeni": "Knipalzek",
+  "rokRazeni": 1740,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "a499",
+  "jmeno": "Rosina Liebschová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 499,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Horní Vidimi 34",
+  "stav": "P",
+  "prameny": "ebad. 5509/222",
+  "nalezy": [
+   "N1728"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Liebschová",
+  "rokRazeni": 1740,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "kralel",
+  "jmeno": "Elisabeth Králová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "ksir",
+  "vetev": 30,
+  "narozeni": {
+   "text": "asi 1794 (věk čten 22 let)",
+   "rok": 1794,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "září 1816 Želízy 15",
+   "rok": 1816,
+   "typ": "přesně",
+   "misto": "Želízy"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1729"
+  ],
+  "povolani": [],
+  "mista": [
+   "Želízy"
+  ],
+  "prijmeni": "Králová",
+  "rokRazeni": 1794,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ra4fr2",
+  "jmeno": "František Rančák",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1836 (42 let při svatbě)",
+   "rok": 1836,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1730"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kněžice"
+  ],
+  "prijmeni": "Rančák",
+  "rokRazeni": 1836,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ra4fr2m",
+  "jmeno": "Barbora Jeřábková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1854 (věk čten 24 let)",
+   "rok": 1854,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "z Kněžic 120",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1730"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Kněžice"
+  ],
+  "prijmeni": "Jeřábková",
+  "rokRazeni": 1854,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "ra4annm",
+  "jmeno": "Václav Brzák",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 6,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "asi 1834–1835 (27 let při svatbě)",
+   "rok": 1834,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "voják, baráčník a chalupník, Kněžice 109, později 73",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1731"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "voják",
+   "chalupník a familiant",
+   "baráčník"
+  ],
+  "mista": [
+   "Kněžice"
+  ],
+  "prijmeni": "Brzák",
+  "rokRazeni": 1834,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "brzva1",
+  "jmeno": "Václav Brzák",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "25. 2. 1868 Kněžice 109",
+   "rok": 1868,
+   "typ": "přesně",
+   "datum": "1868-02-25",
+   "misto": "Kněžice"
+  },
+  "umrti": {
+   "text": "1868",
+   "rok": 1868,
+   "typ": "přesně"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1731"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kněžice"
+  ],
+  "prijmeni": "Brzák",
+  "rokRazeni": 1868,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "brzva2",
+  "jmeno": "Václav Brzák",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "1869 Kněžice 109",
+   "rok": 1869,
+   "typ": "přesně",
+   "misto": "Kněžice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1731"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kněžice"
+  ],
+  "prijmeni": "Brzák",
+  "rokRazeni": 1869,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "brzva3",
+  "jmeno": "Václav Brzák",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "20. 3. 1871 Kněžice 73",
+   "rok": 1871,
+   "typ": "přesně",
+   "datum": "1871-03-20",
+   "misto": "Kněžice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1731"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kněžice"
+  ],
+  "prijmeni": "Brzák",
+  "rokRazeni": 1871,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "brzfra",
+  "jmeno": "František Brzák",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "1873 Kněžice 73",
+   "rok": 1873,
+   "typ": "přesně",
+   "misto": "Kněžice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1731"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kněžice"
+  ],
+  "prijmeni": "Brzák",
+  "rokRazeni": 1873,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "brzbar",
+  "jmeno": "Barbora Brzáková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 5,
+  "linie": "pribyl",
+  "vetev": 27,
+  "narozeni": {
+   "text": "1878 Kněžice 73",
+   "rok": 1878,
+   "typ": "přesně",
+   "misto": "Kněžice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1731"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kněžice"
+  ],
+  "prijmeni": "Brzáková",
+  "rokRazeni": 1878,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "silkat2",
+  "jmeno": "Kateřina Šilhánková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "31. 1. 1788 Hradiště 7",
+   "rok": 1788,
+   "typ": "přesně",
+   "datum": "1788-01-31",
+   "misto": "Hradišťko 7"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1734"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Šilhánková",
+  "rokRazeni": 1788,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fraimag",
+  "jmeno": "Magdalena Fraitová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "20. 12. 1796 Vlčice 19",
+   "rok": 1796,
+   "typ": "přesně",
+   "datum": "1796-12-20",
+   "misto": "Vlčice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1736"
+  ],
+  "povolani": [],
+  "mista": [
+   "Vlčice"
+  ],
+  "prijmeni": "Fraitová",
+  "rokRazeni": 1796,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fraikat",
+  "jmeno": "Kateřina Fraitová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "17. 6. 1790 Vlčice 18",
+   "rok": 1790,
+   "typ": "přesně",
+   "datum": "1790-06-17",
+   "misto": "Vlčice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1737"
+  ],
+  "povolani": [],
+  "mista": [
+   "Vlčice"
+  ],
+  "prijmeni": "Fraitová",
+  "rokRazeni": 1790,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a926",
+  "jmeno": "Josef Švorc",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 926,
+  "generace": 9,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "ze Zdemyslic",
+  "stav": "D",
+  "prameny": "Porta, Blovice 12, snímek 0170",
+  "nalezy": [
+   "N1736",
+   "N1741"
+  ],
+  "povolani": [],
+  "mista": [
+   "Zdemyslice"
+  ],
+  "prijmeni": "Švorc",
+  "rokRazeni": 1727,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a927",
+  "jmeno": "Dorota Švorcová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 927,
+  "generace": 9,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Huti; rodné příjmení zatím neznáme",
+  "stav": "D",
+  "prameny": "Porta, Blovice 12, snímek 0170",
+  "nalezy": [
+   "N1736"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Švorcová",
+  "rokRazeni": 1727,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a920",
+  "jmeno": "Matěj Šilhánek",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 920,
+  "generace": 9,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "asi 1704",
+   "rok": 1704,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "29. 12. 1762 Kornatice (58 let)",
+   "rok": 1762,
+   "typ": "přesně",
+   "datum": "1762-12-29",
+   "misto": "Kornatice"
+  },
+  "popis": "jinak Bešta; chalupník, Kornatice",
+  "stav": "D",
+  "prameny": "Porta, Blovice 07, snímek 1460; Porta, Spálené Poříčí 05 (30068433), snímek 1890 (s. 431); Porta, Spálené Poříčí 05 (30068433), snímek 1400 (s. 335); Porta, Spálené Poříčí 11 (30068439), snímek 0820; úmrtí Porta, Spálené Poříčí 16, snímek 0220 (s. 36)",
+  "nalezy": [
+   "N1740",
+   "N1755",
+   "N1756",
+   "N1757",
+   "N1680",
+   "N1760",
+   "N1761"
+  ],
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [
+   "Kornatice"
+  ],
+  "prijmeni": "Šilhánek",
+  "rokRazeni": 1704,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a922",
+  "jmeno": "Josef Černý",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 922,
+  "generace": 9,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "tesař, nejspíš z Hradiště",
+  "stav": "D",
+  "prameny": "Porta, Blovice 07, snímek 1460",
+  "nalezy": [
+   "N1740"
+  ],
+  "povolani": [
+   "tesař"
+  ],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Černý",
+  "rokRazeni": 1719,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "silann",
+  "jmeno": "Anna Šilhánková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "22. 4. 1774 Hradiště 7",
+   "rok": 1774,
+   "typ": "přesně",
+   "datum": "1774-04-22",
+   "misto": "Hradišťko 7"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1744"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Šilhánková",
+  "rokRazeni": 1774,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "siljan",
+  "jmeno": "Jan Šilhánek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "16. 7. 1775 Hradiště 7",
+   "rok": 1775,
+   "typ": "přesně",
+   "datum": "1775-07-16",
+   "misto": "Hradišťko 7"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1744"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Šilhánek",
+  "rokRazeni": 1775,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "siljosa",
+  "jmeno": "Josefa Šilhánková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "13. 7. 1776 Hradiště 7",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-07-13",
+   "misto": "Hradišťko 7"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1744"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Šilhánková",
+  "rokRazeni": 1776,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "silmat78",
+  "jmeno": "Matěj Šilhánek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "16. 7. 1778 Hradiště 7",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-07-16",
+   "misto": "Hradišťko 7"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1744"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Šilhánek",
+  "rokRazeni": 1778,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "siljos80",
+  "jmeno": "Josef Šilhánek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "7. 5. 1780 Hradiště 7",
+   "rok": 1780,
+   "typ": "přesně",
+   "datum": "1780-05-07",
+   "misto": "Hradišťko 7"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1744"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Šilhánek",
+  "rokRazeni": 1780,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "silmar82",
+  "jmeno": "Marie Šilhánková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "6. 9. 1782 Hradiště 7",
+   "rok": 1782,
+   "typ": "přesně",
+   "datum": "1782-09-06",
+   "misto": "Hradišťko 7"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1744",
+   "N1750"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hradišťko"
+  ],
+  "prijmeni": "Šilhánková",
+  "rokRazeni": 1782,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a924",
+  "jmeno": "Jiří Frait",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 924,
+  "generace": 9,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 22. 2. 1811",
+   "rok": 1811,
+   "typ": "před"
+  },
+  "popis": "domkář, Vlčice",
+  "stav": "D",
+  "prameny": "Porta, Blovice 06, snímek 0090; Porta, Blovice 22, snímek 0670",
+  "nalezy": [
+   "N1747",
+   "N1749",
+   "N1754"
+  ],
+  "povolani": [
+   "domkář"
+  ],
+  "mista": [
+   "Vlčice"
+  ],
+  "prijmeni": "Frait",
+  "rokRazeni": 1725,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a925",
+  "jmeno": "Markéta Kalašová",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 925,
+  "generace": 9,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": {
+   "text": "mezi 30. 6. 1762 a 5. 3. 1764",
+   "rok": 1762,
+   "typ": "mezi"
+  },
+  "popis": "z Vlčic; roku 1811 psána Lencová (?)",
+  "stav": "D",
+  "prameny": "Porta, Blovice 06, snímek 0090; příjmení jen ze zápisu 1811 (N1703); Porta, Blovice 22, snímek 0670",
+  "nalezy": [
+   "N1747",
+   "N1754"
+  ],
+  "povolani": [],
+  "mista": [
+   "Vlčice"
+  ],
+  "prijmeni": "Kalašová",
+  "rokRazeni": 1725,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fraimatej",
+  "jmeno": "Matěj Frait",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "13. 2. 1753 Vlčice",
+   "rok": 1753,
+   "typ": "přesně",
+   "datum": "1753-02-13",
+   "misto": "Vlčice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "P",
+  "prameny": "",
+  "nalezy": [
+   "N1748"
+  ],
+  "povolani": [],
+  "mista": [
+   "Vlčice"
+  ],
+  "prijmeni": "Frait",
+  "rokRazeni": 1753,
+  "pres": [],
+  "jistota": "pravdepodobne"
+ },
+ {
+  "id": "fraijak",
+  "jmeno": "Jakub Frait",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "26. 7. 1757 Vlčice",
+   "rok": 1757,
+   "typ": "přesně",
+   "datum": "1757-07-26",
+   "misto": "Vlčice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1748"
+  ],
+  "povolani": [],
+  "mista": [
+   "Vlčice"
+  ],
+  "prijmeni": "Frait",
+  "rokRazeni": 1757,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fraivac",
+  "jmeno": "Václav Frait",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "30. 6. 1762 Vlčice",
+   "rok": 1762,
+   "typ": "přesně",
+   "datum": "1762-06-30",
+   "misto": "Vlčice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1748"
+  ],
+  "povolani": [],
+  "mista": [
+   "Vlčice"
+  ],
+  "prijmeni": "Frait",
+  "rokRazeni": 1762,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fraivet",
+  "jmeno": "Marie Větičková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 9,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Louňové, dcera Tomáše Větičky",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1749"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Větičková",
+  "rokRazeni": 1725,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fraianna",
+  "jmeno": "Anna Fraitová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "20. 4. 1766",
+   "rok": 1766,
+   "typ": "přesně",
+   "datum": "1766-04-20"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1749"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Fraitová",
+  "rokRazeni": 1766,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "lischy",
+  "jmeno": "Josef Liška",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "chalupník, Chynín 12",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1750"
+  ],
+  "prizeny": true,
+  "povolani": [
+   "chalupník a familiant"
+  ],
+  "mista": [],
+  "prijmeni": "Liška",
+  "rokRazeni": 1782,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "slaanna",
+  "jmeno": "Anna Sládková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "z Bubovic, dcera Jakuba Sládka a Kateřiny Pešíčkové",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1754"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Sládková",
+  "rokRazeni": 1755,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "fraimat11",
+  "jmeno": "Matěj Frait",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "22. 2. 1811 Vlčice 20",
+   "rok": 1811,
+   "typ": "přesně",
+   "datum": "1811-02-22",
+   "misto": "Vlčice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1754"
+  ],
+  "povolani": [],
+  "mista": [
+   "Vlčice"
+  ],
+  "prijmeni": "Frait",
+  "rokRazeni": 1811,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a921",
+  "jmeno": "Barbora Šilhánková",
+  "pohlavi": "F",
+  "predek": true,
+  "cislo": 921,
+  "generace": 9,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "Kornatice; rodné příjmení zatím neznáme",
+  "stav": "D",
+  "prameny": "Porta, Spálené Poříčí 05 (30068433), snímek 1890 (s. 431)",
+  "nalezy": [
+   "N1755",
+   "N1756",
+   "N1757",
+   "N1761"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kornatice"
+  ],
+  "prijmeni": "Šilhánková",
+  "rokRazeni": 1704,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "silman39",
+  "jmeno": "Marie Anna Šilhánková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "18. 3. 1739 Kornatice",
+   "rok": 1739,
+   "typ": "přesně",
+   "datum": "1739-03-18",
+   "misto": "Kornatice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1757"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kornatice"
+  ],
+  "prijmeni": "Šilhánková",
+  "rokRazeni": 1739,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "silkat43",
+  "jmeno": "Kateřina Šilhánková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "11. 10. 1743 Kornatice",
+   "rok": 1743,
+   "typ": "přesně",
+   "datum": "1743-10-11",
+   "misto": "Kornatice"
+  },
+  "umrti": {
+   "text": "25. 1. 1747 Kornatice",
+   "rok": 1747,
+   "typ": "přesně",
+   "datum": "1747-01-25",
+   "misto": "Kornatice"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1757",
+   "N1761"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kornatice"
+  ],
+  "prijmeni": "Šilhánková",
+  "rokRazeni": 1743,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "silvac45",
+  "jmeno": "Václav Šilhánek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "24. 10. 1745 Kornatice",
+   "rok": 1745,
+   "typ": "přesně",
+   "datum": "1745-10-24",
+   "misto": "Kornatice"
+  },
+  "umrti": {
+   "text": "14. 1. 1747 Kornatice",
+   "rok": 1747,
+   "typ": "přesně",
+   "datum": "1747-01-14",
+   "misto": "Kornatice"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1757",
+   "N1761"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kornatice"
+  ],
+  "prijmeni": "Šilhánek",
+  "rokRazeni": 1745,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "silvoj50",
+  "jmeno": "Vojtěch Šilhánek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "2. 5. 1750 Kornatice",
+   "rok": 1750,
+   "typ": "přesně",
+   "datum": "1750-05-02",
+   "misto": "Kornatice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1757"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kornatice"
+  ],
+  "prijmeni": "Šilhánek",
+  "rokRazeni": 1750,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "silter35",
+  "jmeno": "Terezie Šilhánková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "1. 3. 1735 Kornatice",
+   "rok": 1735,
+   "typ": "přesně",
+   "datum": "1735-03-01",
+   "misto": "Kornatice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1761"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kornatice"
+  ],
+  "prijmeni": "Šilhánková",
+  "rokRazeni": 1735,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "siljan37",
+  "jmeno": "Jan Šilhánek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 28,
+  "narozeni": {
+   "text": "16. 5. 1737 Kornatice",
+   "rok": 1737,
+   "typ": "přesně",
+   "datum": "1737-05-16",
+   "misto": "Kornatice"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1761"
+  ],
+  "povolani": [],
+  "mista": [
+   "Kornatice"
+  ],
+  "prijmeni": "Šilhánek",
+  "rokRazeni": 1737,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "smovoj46",
+  "jmeno": "Vojtěch Smolík",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 29,
+  "narozeni": {
+   "text": "asi 1746",
+   "rok": 1746,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "25. 3. 1747 Mešno (1 rok)",
+   "rok": 1747,
+   "typ": "přesně",
+   "datum": "1747-03-25",
+   "misto": "Mešno"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1764"
+  ],
+  "povolani": [],
+  "mista": [
+   "Mešno"
+  ],
+  "prijmeni": "Smolík",
+  "rokRazeni": 1746,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "smoann56",
+  "jmeno": "Anna Smolíková",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "spachman",
+  "vetev": 29,
+  "narozeni": {
+   "text": "asi 1756",
+   "rok": 1756,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "13. 10. 1763 Mešno (7 let)",
+   "rok": 1763,
+   "typ": "přesně",
+   "datum": "1763-10-13",
+   "misto": "Mešno"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1764"
+  ],
+  "povolani": [],
+  "mista": [
+   "Mešno"
+  ],
+  "prijmeni": "Smolíková",
+  "rokRazeni": 1756,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "stzsch",
+  "jmeno": "Anna Maria Schimek (?)",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 8,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "asi 1751",
+   "rok": 1751,
+   "typ": "asi"
+  },
+  "umrti": {
+   "text": "po 1806",
+   "rok": 1806,
+   "typ": "po"
+  },
+  "popis": "ze Schedoweitz, dcera † Matěje; druhá žena Wenzela Steinze st.; příjmení čteno nejistě",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1771",
+   "N1772"
+  ],
+  "prizeny": true,
+  "povolani": [],
+  "mista": [
+   "Osinalice"
+  ],
+  "prijmeni": "Schimek",
+  "rokRazeni": 1751,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "stzjo1",
+  "jmeno": "Josef Steinz",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "18. 3. 1776 Mühlberg 9",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-03-18"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1771"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Steinz",
+  "rokRazeni": 1776,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "stzjo2",
+  "jmeno": "Josef Steinz",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "26. 4. 1778 Mühlberg 9",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-04-26"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1771"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Steinz",
+  "rokRazeni": 1778,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "stzfra",
+  "jmeno": "Franziska Steinzová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "asi 1781 Mühlberg 9",
+   "rok": 1781,
+   "typ": "asi"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1771"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Steinzová",
+  "rokRazeni": 1781,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "stzman",
+  "jmeno": "Marie Anna Steinzová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "7. 2. 1785 Neudorf 9",
+   "rok": 1785,
+   "typ": "přesně",
+   "datum": "1785-02-07"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1771"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Steinzová",
+  "rokRazeni": 1785,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "stzant",
+  "jmeno": "Anton Steinz",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": {
+   "text": "konec roku 1790 Neudorf 9",
+   "rok": 1790,
+   "typ": "přesně"
+  },
+  "umrti": null,
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1771"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Steinz",
+  "rokRazeni": 1790,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "a1016",
+  "jmeno": "Johann Georg Stohr",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 1016,
+  "generace": 9,
+  "linie": "ksir",
+  "vetev": 31,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "polosedlák, Ješovice 10; roku 1778 žil",
+  "stav": "D",
+  "prameny": "svatba syna Chcebuz 1747–1784, snímek 347",
+  "nalezy": [
+   "N1780"
+  ],
+  "povolani": [
+   "sedlák"
+  ],
+  "mista": [
+   "Ješovice"
+  ],
+  "prijmeni": "Stohr",
+  "rokRazeni": 1726,
+  "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
  }

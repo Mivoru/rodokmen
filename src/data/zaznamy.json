@@ -8804,5 +8804,334 @@
   "text": "Hladoměř 49, narozen i křtěn 27. 11. 1813. Rodiče mlynář Josef Škarda a Marie, dcera Vojtěcha Fraita (psáno Freytík), podruha z Vlčic, a Barbory Švorcové. Kmotři Václav Vazač (?), švec z Blovic, a Josefa Karlíková z Vlčic, která byla kmotrou i Matěji Šilhánkovi.",
   "zdroj": "Porta, Blovice 14, snímek 2640",
   "predek": 462
+ },
+ "N1723": {
+  "nadpis": "Josef Neumann (126): úmrtí 17. 2. 1908 a oprava narození",
+  "stav": "D",
+  "text": "Malý Hubenov 10, nádeník, 67 let, zápal plic po chřipce. Zápis uvádí narození 14. 1. 1841 v Polepech (původní „Kl. Hubina“ je přeškrtnuté) a svatbu 10. 2. 1863. Dosavadní údaj leden 1840 neplatí: v Liběchově v lednu 1840 takový křest není. Čteno relací badatelny, přepis v patrani/VYSLEDKY-BADANI.md.",
+  "zdroj": "ebad. 7639/158",
+  "predek": 126
+ },
+ "N1724": {
+  "nadpis": "Karl Neumann (252): úmrtí 4. 1. 1855",
+  "stav": "D",
+  "text": "Domkář, Malý Hubenov 10, 49 let, zápal plic. Narozen tedy asi 1805. Čteno relací badatelny, přepis v patrani/VYSLEDKY-BADANI.md.",
+  "zdroj": "ebad. 7632/71",
+  "predek": 252
+ },
+ "N1725": {
+  "nadpis": "Marie Neumannová roz. Richterová (253): úmrtí 14. 2. 1880",
+  "stav": "D",
+  "text": "Vdova po Karlu Neumannovi, domkáři v Malém Hubenově 10, 68 let, sešlost věkem. Čteno relací badatelny, přepis v patrani/VYSLEDKY-BADANI.md.",
+  "zdroj": "ebad. 7639/38",
+  "predek": 253
+ },
+ "N1726": {
+  "nadpis": "Katharina Neumannová (127): snad úmrtí 27. 11. 1908 Liběchov 66",
+  "stav": "P",
+  "text": "67 let, narozená v Ješovicích, datum čteno 27. 10. (?) 1841. Příjmení i rodiště sedí, datum křtu 19. 9. 1842 ne, proto jen stopa. Čteno relací badatelny, přepis v patrani/VYSLEDKY-BADANI.md.",
+  "zdroj": "ebad. 7639/162",
+  "predek": 127
+ },
+ "N1727": {
+  "nadpis": "Josef Špaček (246) × Kateřina Skalníková (247): svatba 16. 2. 1813",
+  "stav": "D",
+  "text": "Mlazické vinice 144. Ženich tovaryš zednický, 19 let, syn zemřelého Jana Špačka z mlazických vinic a Marie Anny Zezulkové (?) z Rousovic. Nevěsta 20 let, dcera Jana Skalníka, zednického tovaryše, a Alžběty Veselé z mlazických vinic. Na téže straně 11. 1. 1813 svatba Antonína Skalníka, 21 let, č. 138, syna týchž rodičů, s Annou, dcerou zemřelého Václava Nováka a Anny Kulmanové (?). Čteno relací badatelny, přepis v patrani/VYSLEDKY-BADANI.md.",
+  "zdroj": "ebad. 13217/124, rejstřík 13922/36",
+  "predek": 246
+ },
+ "N1728": {
+  "nadpis": "Anton Steinz (124): křest 27. 12. 1819 a prarodiče",
+  "stav": "D",
+  "text": "Nové Osinalice (Neudorf) 9, narozen 26. 12. 1819. Otec Wenzel, syn Wenzela Steinze, domkáře v Neudorfu 9, a Marie Anny Rellichové (?) z Jestřebice (?). Matka Anna Maria, dcera Wenzela Knipalzeka (?), domkáře v Schedoweitz 14, a Rosiny Liebschové z Horní Vidimi 34. Svatba syna roku 1856 uvádí matku jako Marii Fölichovou nebo Füßlichovou z Jestřebice 14; číslo domu souhlasí, příjmení a ves ne. Příjmení matky a její rodiče jsou proto jen pravděpodobní, rozhodne svatba 248 × 249. Čteno relací badatelny, přepis v patrani/VYSLEDKY-BADANI.md.",
+  "zdroj": "ebad. 5509/222",
+  "predek": 124
+ },
+ "N1729": {
+  "nadpis": "Elisabeth Králová, dcera Josepha Krále (482): úmrtí v září 1816",
+  "stav": "D",
+  "text": "Želízy 15, věk čten 22 (?) let, dcera domkáře Josepha Krále. Otec není označen za zemřelého. Jeho úmrtí v Želízích v letech 1809–1842 se nenašlo. Čteno relací badatelny, přepis v patrani/VYSLEDKY-BADANI.md.",
+  "zdroj": "ebad. 7631/60",
+  "predek": 482
+ },
+ "N1730": {
+  "nadpis": "František Rančák, synovec Matěje (220), × Barbora Jeřábková: svatba 19. 11. 1878",
+  "stav": "D",
+  "text": "Kněžice 120. Ženich 42 let, svobodný, syn Václava Rančáka, baráčníka z Kněžic 98, a Doroty Chmelařové z Kozojed 48. Nevěsta 24 (?) let, dcera chalupníka Václava Jeřábka z Kněžic 120 a Anny Hlavové. Svědek Václav Brzák, ženichův švagr. Čteno relací badatelny, přepis v patrani/VYSLEDKY-BADANI.md.",
+  "zdroj": "ebad. 6614/84",
+  "predek": 220
+ },
+ "N1731": {
+  "nadpis": "Anna Rančáková, neteř Matěje (220), × Václav Brzák: svatba 3. 2. 1862",
+  "stav": "D",
+  "text": "Ženich 27 let, voják a baráčník z Kněžic 109, sloužil v Itálii: povolení k sňatku je z Ponte di Piave ze 7. 12. 1861 a ohlášky byly i v Udine. Nevěsta nezletilá, její otec, obuvník (?) z Kněžic 98, dal souhlas a podepsal se „Wáclaw Rančák“. Děti: Václav 25. 2. 1868, zemřel týž rok; Václav 20. 3. 1871 Kněžice 73. Jen z rejstříku, tedy pravděpodobně: Václav 1869, František 1873, Barbora 1878. Čteno relací badatelny, přepis v patrani/VYSLEDKY-BADANI.md.",
+  "zdroj": "ebad. 6614/47, 6610/63 a 6610/76",
+  "predek": 220
+ },
+ "N1732": {
+  "nadpis": "Matěj Šilhánek (230) × Dorota Fraitová (231): svatba 7. 5. 1805",
+  "stav": "D",
+  "text": "Hradiště 7 (číslice by mohla být i 4): Matěj, syn Tomáše Šilhánka, chalupníka, 20 let, svobodný × Dorota, Vlčice 19, 17 let, svobodná, dcera Vojtěcha Fraita z Vlčic a matky Barbory Švorcové ze Zdemyslic. Oddával P. Norbert Favoth (?), svědci Josef Fiala, rychtář z Hradiště, a Matěj (příjmení nejisté) z Vlčic. Otec ženicha i oba rodiče nevěsty souhlasí s křty dětí z let 1807, 1810 a 1813. Podle věku se Matěj narodil asi 1785 a Dorota asi 1788.",
+  "zdroj": "Porta, Blovice 22, snímek 0410",
+  "predek": 230
+ },
+ "N1733": {
+  "nadpis": "Matěj Šilhánek (230): narození 14. 3. 1785",
+  "stav": "D",
+  "text": "Hradiště 7, Matěj, manželský syn chalupníka Tomáše Šilhánka a Ludmily. Křtil P. Norbert Fawot, kmotři Matěj Komoraus z Hradiště a Jan Fast, truhlář nebo švec z Hradiště. Při svatbě 7. 5. 1805 měl zapsáno 20 let a stejný dům 7. Příjmení matky je u křtu čtené nejistě (Poppin nebo Toppin), zatímco u sestry Kateřiny 1788 a u křtů vnoučat 1810 a 1813 je Ludmila Černá. Buď jde o omyl zapisovatele, nebo o jiné příjmení téže ženy, případně o dřívější manželku stejného jména; rozhodne svatba Tomáše. Jiný Matěj Šilhánek v rejstříku knihy 1784 až 1790 není.",
+  "zdroj": "Porta, Blovice 09, snímek 0095",
+  "predek": 230
+ },
+ "N1734": {
+  "nadpis": "Kateřina Šilhánková, sestra Matěje (230): narození 31. 1. 1788",
+  "stav": "D",
+  "text": "Hradiště 7, dcera Tomáše Šilhánka a Ludmily Černé. Kmotři Kateřina Matoušková, rychtářka z Hradiště, a Jan Fast z Hradiště, který byl kmotrem i Matějovi roku 1785.",
+  "zdroj": "Porta, Blovice 09, snímek 0270",
+  "predek": 460
+ },
+ "N1735": {
+  "nadpis": "Dorota Fraitová (231): narození 4. 9. 1787",
+  "stav": "D",
+  "text": "Vlčice 12, zapsaná jako Josefa Dorota, manželská dcera Vojtěcha Fraita (Adalbert Freyt) a Barbory Švorcové (Schwartz). Křtil P. Jakub Černý, kmotři Dorota Červenková z Vlčic a Matěj Schleiss, chalupník ze Zdemyslic. Při svatbě 7. 5. 1805 měla zapsáno 17 let. Užívala druhé křestní jméno. Rejstřík knihy 1784 až 1790 jinou Dorotu Fraitovou nemá.",
+  "zdroj": "Porta, Blovice 09, snímek 0315",
+  "predek": 231
+ },
+ "N1736": {
+  "nadpis": "Barbora Švorcová (463): rodiče Josef Švorc ze Zdemyslic a Dorota z Huti",
+  "stav": "D",
+  "text": "Křest dcery Magdaleny Fraitové, narozené i křtěné 20. 12. 1796, Vlčice 19: otec Vojtěch Frait (Freyt), matka Barbora, dcera Josefa Švorce (Schwartz) ze Zdemyslic a matky Doroty z Huti. Kmotři Magdalena Schleissová, chalupnice z Vlčic, a Pavel Červenka, chalupník z Vlčic, porodní bába Zuzana Pedalová z Vlčic. Dům 19 je týž jako u svatby Doroty roku 1805. Josef není označen za zemřelého.",
+  "zdroj": "Porta, Blovice 12, snímek 0170",
+  "predek": 463
+ },
+ "N1737": {
+  "nadpis": "Kateřina Fraitová, sestra Doroty (231): narození 17. 6. 1790",
+  "stav": "D",
+  "text": "Vlčice 18, dcera Vojtěcha Fraita a Barbory Švorcové ze Zdemyslic. Křtil P. Gottfried (příjmení nejisté), kooperátor zdejší, kmotři Kateřina Krinaulka (?), chalupnice ze Zdemyslic, a Pavel Červenka, chalupník z Vlčic, který byl kmotrem i Magdaleně roku 1796. Rodina se jako podruzi stěhovala: Vlčice 12 (1787), 18 (1790), 19 (1796 a 1805).",
+  "zdroj": "Porta, Blovice 10, snímek 0170",
+  "predek": 462
+ },
+ "N1740": {
+  "nadpis": "Tomáš Šilhánek (460) × Ludmila Černá (461): svatba 10. 8. 1773",
+  "stav": "D",
+  "text": "Hradiště 7: Tomáš, mládenec, syn Matěje Šilhánka, chalupníka v Kornaticích × Ludmila, dcera Josefa Černého, tesaře. Oddával P. Antonín Spalek, svědci Antonín Silbernagl, řemenář, a Jan Fremer, hrnčíř, oba z Blovic. Dům 7 a jméno matky souhlasí s křty dětí 1774 až 1788. Příjmení matky u křtu Matěje 1785 je tedy omyl zapisovatele.",
+  "zdroj": "Porta, Blovice 07, snímek 1460",
+  "predek": 460
+ },
+ "N1741": {
+  "nadpis": "Vojtěch Frait (462) × Barbora Švorcová (463): svatba 23. 1. 1781",
+  "stav": "D",
+  "text": "Vlčice 17: Vojtěch Frait z Vlčic × Barbora, manželská dcera Josefa Švorce ze Zdemyslic, oba poddaní hradišťští. Svědci Jan Greif z Huti a Vojtěch Krpejš (?) ze Lhůty. Otec ženicha není uveden.",
+  "zdroj": "Porta, Blovice 07, snímek 1700",
+  "predek": 462
+ },
+ "N1742": {
+  "nadpis": "Vojtěch Černý (228): narození 13. 5. 1777",
+  "stav": "D",
+  "text": "Zdemyslice 39, křtěn 14. 5. 1777, otec Matěj Černý, podruh, matka Anna rozená Štěpánová, poddaní šťáhlavští. Kmotři Vojtěch Raus, sedlák ze Zdemyslic, a Anna Trykarová, selka ze Žákavy. Oba rodiče souhlasí s údaji z křtů vnoučat.",
+  "zdroj": "Porta, Blovice 07, snímek 0540",
+  "predek": 228
+ },
+ "N1743": {
+  "nadpis": "Marie Fraitová, sestra Doroty (231): narození 13. 12. 1781 a svatba 16. 4. 1799",
+  "stav": "D",
+  "text": "Marie Magdalena, narozená 13. a křtěná 14. 12. 1781 ve Zdemyslicích, rodiče Vojtěch Frait a Barbora Švorcová (Schwarziana); kmotra Marie Pedalová, svědek Matěj Schleiss z Vlčic (Blovice 07, snímek 0880). Svatba 16. 4. 1799: Josef Škarda, 37 let, Nová Huť 40 × Marie, 16 let, dcera Vojtěcha Fraita z Vlčic a Barbory Švorcové ze Zdemyslic, svědci Karel Škarda, mlynář z Blovic, a Jakub Škarda (Blovice 21, snímek 0495). Skutečně jí bylo 17 let.",
+  "zdroj": "Porta, Blovice 07, snímek 0880; Porta, Blovice 21, snímek 0495",
+  "predek": 462
+ },
+ "N1744": {
+  "nadpis": "Sourozenci Matěje Šilhánka (230), všichni Hradiště 7",
+  "stav": "D",
+  "text": "Anna 22. 4. 1774 (snímek 0200, matka jen Ludmila), Jan 16. 7. 1775 (0330), Josefa 13. 7. 1776 (0440), Matěj 16. 7. 1778 (0620), Josef 7. 5. 1780 (0760), Marie 6. 9. 1782 (0930); rodiče Tomáš, chalupník, a Ludmila Černá. Starší Matěj nejspíš zemřel malý, protože předek Matěj měl při svatbě 1805 zapsáno 20 let. Anna se 11. 8. 1800, zapsaná s 24 lety, provdala v Hradišti za Jana, 23 let, z Hradiště 5, syna Pavla (příjmení ženicha čtené nejistě) (Blovice 22, snímek 0060).",
+  "zdroj": "Porta, Blovice 07, snímky 0200, 0330, 0440, 0620, 0760, 0930; Porta, Blovice 22, snímek 0060",
+  "predek": 460
+ },
+ "N1747": {
+  "nadpis": "Vojtěch Frait (462): křest 23. 4. 1755, rodiče Jiří a Markéta",
+  "stav": "D",
+  "text": "Vlčice, narozen 22. a křtěn 23. 4. 1755, str. 10, otec Jiří Freith, matka Markéta, poddaní hradišťští. Kmotr Jan Vlach z Vlčic, svědci Matěj Figala a Ludmila Figalová z Huti. Rok plyne z nadpisu 1755 na str. 8. Křest je čitelný a v rejstříku křtů 1752 až 1772 je Vojtěch Frait jediný. Svatba 1781 ale otce ženicha neuvádí, totožnost s předkem 462 je proto jen pravděpodobná: souhlasí jméno, ves a věk. Zápis z roku 1811 (N1703) jmenuje rodiče Vojtěcha z Vlčic 20 jako † Jiřího a Markétu Lencovou (?). Rozhodne úkol 110. Doplněno: totožnost potvrdila svatba 4. 7. 1809 (N1754).",
+  "zdroj": "Porta, Blovice 06, snímek 0090; Porta, Blovice 06, snímek 0080",
+  "predek": 462
+ },
+ "N1748": {
+  "nadpis": "Pravděpodobní sourozenci Vojtěcha Fraita (462) z Vlčic",
+  "stav": "P",
+  "text": "Jakub, narozen a křtěn 26. 7. 1757, matka Markéta, kmotr Jakub Synáč (?) z Vlčic (0120). Václav, narozen a křtěn 30. 6. 1762, matka Markéta (0220). Matěj, narozen a křtěn 13. 2. 1753, matka psaná Marie (0050); kmotr Matěj Figala z Huti a svědek Jan Vlach jsou titíž jako u Vojtěcha, jde tedy nejspíš o omyl ve jméně matky. Otec vždy Jiří Freith. Jakub je nejspíš Jakub Frait ze Štítova (dříve jen příbuzný 462).",
+  "zdroj": "Porta, Blovice 06, snímek 0050; Porta, Blovice 06, snímek 0120; Porta, Blovice 06, snímek 0220",
+  "predek": 924
+ },
+ "N1749": {
+  "nadpis": "Jiří Frait, vdovec z Vlčic × Marie Větičková: svatba 5. 3. 1764",
+  "stav": "D",
+  "text": "Marie byla manželská dcera Tomáše Větičky z Louňové, oba poddaní hradišťští. Družba Matěj Řeřábek z Huti. Den (5.) není čitelný zcela jistě. Dcera Anna narozena 20. a křtěna 21. 4. 1766, kmotra Marie Kolářová z Louňové (snímek 0330). Markéta byla naživu 30. 6. 1762, zemřela tedy mezi těmito daty, pokud jde o téhož Jiřího.",
+  "zdroj": "Porta, Blovice 06, snímek 2120; Porta, Blovice 06, snímek 0330",
+  "predek": 924
+ },
+ "N1750": {
+  "nadpis": "Marie Šilhánková, sestra Matěje (230): svatba 6. 11. 1808",
+  "stav": "D",
+  "text": "Josef Liška, 24 let, chalupník, Chynín 12, syn Jana Lišky, chalupníka z Chynína, a Kateřiny Kovářík z Borovna (?) × Marie, 24 let, Hradiště 10, dcera Tomáše Šilhánka, chalupníka, a Ludmily Černé z Hradiště. Svědci František Lokaczek (?), chalupník, a Karel Liška, tesař, oba z Chynína. Podle křtu 6. 9. 1782 jí bylo 26 let. Příbuznost s Lišky z Kakejcova není doložena.",
+  "zdroj": "Porta, Blovice 22, snímek 0620",
+  "predek": 460
+ },
+ "N1752": {
+  "nadpis": "Adam Klimpel (970): původ „ex Ribitz“",
+  "stav": "P",
+  "text": "Ves je na skenu svatby 16. 2. 1744 čitelně psaná Ribitz. Ztotožnění s Robčí (Robitsch) je domněnka pomocného čtení bez důkazu; ověřit křtem asi 1716 ve farnosti Robeč. Svědek Jan Zimmermann byl z Mojnicz (?), patrně z okolí téže vsi nebo Želíz.",
+  "zdroj": "ebad. 7613/176",
+  "predek": 970
+ },
+ "N1754": {
+  "nadpis": "Vojtěch Frait (462): druhá svatba 4. 7. 1809, rodiče Jiří Frait a Markéta Kalašová",
+  "stav": "D",
+  "text": "Vlčice 20: Vojtěch, vdovec, domkář, zapsaný s 48 lety, syn Jiřího Fraita (psáno Brayt), domkáře z Vlčic, a Markéty Kalašové (Kallassowy) z Vlčic × Anna, 33 let, svobodná děvečka, Hradiště 1, dcera Jakuba Sládka, domkáře z Bubovic, a Kateřiny Pešíčkové z Koupě, březnické panství. Svědci Matěj Schleiss a Jan Řeřábek, chalupníci z Vlčic. Oddával kaplan Šimon Häuzlik (?). Totožnost s předkem 462: vdovec, ves, dům 20, odkud pocházela dcera Marie, stav domkáře jako u křtu vnuka 25. 6. 1809 a jediný Vojtěch Frait v rejstříku křtů 1752 až 1772. Nesouhlasí věk: podle křtu 1755 mu bylo 54 let. Křest 1811 (N1703) uvádí matku otce jako Lencovou (?) a Annina otce jako Jana Novákového (?); jména Markéta a Kateřina Pešíčková souhlasí, jde o tutéž dvojici. Barbora Švorcová (463) zemřela mezi 13. 6. 1799 a 4. 7. 1809.",
+  "zdroj": "Porta, Blovice 22, snímek 0670",
+  "predek": 462
+ },
+ "N1755": {
+  "nadpis": "Tomáš Šilhánek (460): narození 19. 12. 1747",
+  "stav": "D",
+  "text": "Kornatice, panství šťáhlavské, narozen 19. 12. 1747, křtěn 21. 12. ve Spáleném Poříčí. Otec Matěj Šilhánek z Kornatic, matka Barbora. Křtil kaplan František Lyška, kmotr Vojtěch, syn Pavla Kordíka z Rokycan, svědci Václav Pouska z Mešna, Pavel Zítek z Kornatic, Terezie, žena Františka Hrdličky z Kornatic, a Anna, žena Jana Pelikána z Poříčí. S Tomášovou svatbou 10. 8. 1773 souhlasí jméno otce i ves, bylo mu tedy 25 let. Od září 1738 do srpna 1773 (kniha 05 a rejstřík knihy 06) není v Kornaticích jiný Tomáš Šilhánek, stejnojmenný Tomáš * 9. 12. 1742 je syn Josefa z Lipnice. Zemřelí zatím prohlédnutí nejsou.",
+  "zdroj": "Porta, Spálené Poříčí 05 (30068433), snímek 1890 (s. 431)",
+  "predek": 460
+ },
+ "N1756": {
+  "nadpis": "František Šilhánek, bratr Tomáše (460): narození 7. 7. 1741",
+  "stav": "D",
+  "text": "Kornatice, narozen 7. 7. 1741, křtěn 9. 7. v Mešně. Otec Matěj Šilhánek „jinak Bešta“, matka Barbora. Kmotr František Hrdlička, mlynář kornatický. Je to ženich ze svatby 19. 7. 1767 s Marií Annou Smolíkovou z Mešna (N1680), kde je jeho otcem zemřelý Matěj Šilhánek, chalupník z Kornatic; jiný František Šilhánek v Kornaticích od září 1738 do srpna 1773 pokřtěn není. Tím se spojily větve Šilhánek a Smolík.",
+  "zdroj": "Porta, Spálené Poříčí 05 (30068433), snímek 1400 (s. 335)",
+  "predek": 460
+ },
+ "N1757": {
+  "nadpis": "Matěj Šilhánek jinak Bešta (920) a Barbora (921): druhé příjmení a děti",
+  "stav": "D",
+  "text": "Děti pokřtěné z Kornatic, vždy otec Matěj Šilhánek a matka Barbora: Marie Anna 18. 3. 1739, František 7. 7. 1741, Kateřina 11. 10. 1743, Václav 24. 10. 1745, Tomáš 19. 12. 1747, Vojtěch 2. 5. 1750. Kmotrou Marie Anny a Kateřiny byla mlynářka Terezie Hrdličková, u Tomáše a Vojtěcha byl kmotrem Vojtěch Kordík z Rokycan. U křtů 1741 a 1750 stojí „Matěj Šilhánek jinak Bešta“, 6. 5. 1741 je jako svědek zapsaný „Matěj Bešta jinak Šilhánek“ (snímek 1380); starší předky je proto třeba hledat pod oběma jmény. Barbora, žena Matěje Šilhánka, je kmotrou nebo svědkyní také 1740, 1742, 1743, 1744 a 1747. Jen 18. 3. 1744 (snímek 1600) je jako kmotra psaná Kateřina, žena Matěje Šilhánka, nejspíš omylem podle jména křtěnce. Matěj zemřel mezi květnem 1750 a červencem 1767.",
+  "zdroj": "Porta, Spálené Poříčí 05 (30068433), snímek 1210 (s. 297); Porta, Spálené Poříčí 05 (30068433), snímek 1400 (s. 335); Porta, Spálené Poříčí 05 (30068433), snímek 1570 (s. 368); Porta, Spálené Poříčí 05 (30068433), snímek 1730 (s. 400); Porta, Spálené Poříčí 05 (30068433), snímek 1890 (s. 431); Porta, Spálené Poříčí 06 (30068434), snímek 0240 (s. 42)",
+  "predek": 920
+ },
+ "N1759": {
+  "nadpis": "Jan Skalník (494) × Alžběta Veselá (495): svatba 28. 1. 1776",
+  "stav": "D",
+  "text": "Mlazické vinice 92, oba poddaní černínští. Oddával P. Mathias Kampe, svědci Jan Schramek, Václav Waclavik, Kateřina Schulcová a Ludmila Klimentová. Jména obou manželů i místo souhlasí se svatbami dětí Antonína a Kateřiny roku 1813. Rodiče, věk ani povolání zápis neuvádí, takže další generaci nedokládá. Děti Antonín (asi 1791) a Kateřina (asi 1793) se narodily až 15 let po svatbě, starší sourozenci mohou být v křtech Pšovky od roku 1776.",
+  "zdroj": "ebad. 13218/56 (Pšovka 14, fol. 105)",
+  "predek": 494
+ },
+ "N1760": {
+  "nadpis": "Matěj Šilhánek (920): úmrtí 29. 12. 1762",
+  "stav": "D",
+  "text": "Kornatice, zemřel 29. 12. 1762 ve věku 58 let, chalupník („casarius“), poddaný panství šťáhlavského. Zaopatřen 22. 12., pohřben 31. 12. u filiálního kostela Nejsvětější Trojice v Mešně (kaplan Matěj Gregor). Narodil se tedy asi 1704. Souhlasí ves, panství, stav chalupníka i to, že byl 19. 7. 1767 při svatbě syna Františka mrtvý.",
+  "zdroj": "Porta, Spálené Poříčí 16, snímek 0220 (s. 36)",
+  "predek": 920
+ },
+ "N1761": {
+  "nadpis": "Matěj Šilhánek (920) a Barbora (921): starší děti Terezie a Jan, úmrtí Václava a Kateřiny",
+  "stav": "D",
+  "text": "Terezie * 1. 3. 1735 (křtěna 3. 3. ve Spáleném Poříčí, kmotra Terezie, žena Františka Hrdličky, svědci Dorota Rauschová, Marie Streglová, Adam Tábor z Rakové a Matouš Krátký). Jan * 16. 5. 1737 (křtěn 17. 5., křtil Jan Zágfrt, kmotr Adam Tábor z Rakové, svědci Pavel Pauška z Mešna a Marie Streglová). U obou je otec Matěj Šilhánek z Kornatic a matka Barbora. Václav zemřel 14. 1. 1747 (zapsán věk 1 rok) a Kateřina 25. 1. 1747 (zapsán věk 5 let, podle křtu jí byly 3 roky, jiná Kateřina v rodině není). Tomáš (460) ani František mezi zemřelými v letech 1742 až březen 1767 nejsou, oba se navíc dožili svatby.",
+  "zdroj": "Porta, Spálené Poříčí 05 (30068433), snímek 0860 (s. 226); Porta, Spálené Poříčí 05 (30068433), snímek 1050 (s. 265); Porta, Spálené Poříčí 15, snímek 0690 (s. 136)",
+  "predek": 920
+ },
+ "N1764": {
+  "nadpis": "Martin Smolík st. (928) × Dorota Čadová (929): svatba 17. 11. 1733",
+  "stav": "D",
+  "text": "Mešno: mládenec Martin, pozůstalý syn po † Janu Smolíkovi z Mešna × panna Dorota, vlastní dcera Řehoře Čady (Cziady) z Nevida, oba poddaní šťáhlavští. Ohlášky 1., 8. a 15. 11. 1733, na okraji je omylem říjen. Družba Václav Lukáš z Příkosic, družička Kateřina Paušková z Mešna. První dítě Josef se narodilo 2. 6. 1734, otec Martin a matka Dorota. Další děti: Vojtěch † 25. 3. 1747 v 1 roce, Anna † 13. 10. 1763 v 7 letech, otec Martin Smolík, sedlák v Mešně, matka Dorota. Dřívější předpoklad svatby před rokem 1728 neplatí. Rodiče Jan Smolík a Řehoř Čada zatím nejsou ve stromu jako předci, protože není doložené, že Martin ml. (464) je syn tohoto páru: jeho křest nebyl nalezen a svatba s Marií Lauržimovou v knize 11 není.",
+  "zdroj": "Porta, Spálené Poříčí 11 (30068439), snímek 0060 (s. 7); Porta, Spálené Poříčí 05 (30068433), snímek 0750 (s. 205); Porta, Spálené Poříčí 15, snímek 0710 (s. 140); Porta, Spálené Poříčí 16, snímek 0260 (s. 45)",
+  "predek": 928
+ },
+ "N1766": {
+  "nadpis": "Matěj Smolík, syn Martina ml. (464): úmrtí 19. 4. 1766",
+  "stav": "D",
+  "text": "Mešno, zemřel 19. 4. 1766 ve věku 1 roku, matka Marie Anna. Souhlasí s křtem 10. 1. 1765.",
+  "zdroj": "Porta, Spálené Poříčí 16, snímek 0430 (s. 79)",
+  "predek": 464
+ },
+ "N1767": {
+  "nadpis": "Wenzel Steinz st. (496): rodina v soupisu 1800, Osinalice 9",
+  "stav": "D",
+  "text": "Čp. 9: Wenzl Steinz 63 let, domkář, žena Anna Maria 49, děti Wenzl 31, Joseph 21 (ve dvoře v Berštejně), Franziska 18, Maria Anna 13 a Anton 9. Wenzel st. se tedy narodil asi 1737, Anna Maria (497) asi 1751 a Wenzel ml. (248) asi 1769. Příjmení Anny Marie soupis neuvádí. Ověřeno okem na skenu, který uložil uživatel s pomocí automatického čtení.",
+  "zdroj": "SOA Litoměřice, soupis Nový Berštejn 1800, ebad. a/4270, sken 60",
+  "predek": 496
+ },
+ "N1768": {
+  "nadpis": "Wenzel Steinz ml. (248): rodina v soupisu 1819, Osinalice 9",
+  "stav": "D",
+  "text": "Čp. 9: Wenzl Steinz 51 let, Anna Maria 32, Joseph 6 a Franziska 2 nebo 3 roky. Žena se tedy narodila asi 1787. Křestní zápis Antona z roku 1819 (ebad. 5509/222) je uložený jen v 30 % velikosti, rodné příjmení jeho matky (249) a jména jejích rodičů z něj rozhodnout nelze.",
+  "zdroj": "SOA Litoměřice, soupis 1819, ebad. a/4297, sken 43",
+  "predek": 248
+ },
+ "N1771": {
+  "nadpis": "Wenzel Steinz st. (496): dvě manželky, matkou Wenzela (248) byla první",
+  "stav": "D",
+  "text": "Dne 31. 1. 1775 se v Mühlbergu 9 oženil vdovec Joannes Steintz, dělník, s Annou Marií, dcerou † Matěje Schiw…k (?) ze Schedoweitz. Na jedné straně knihy z roku 1819 jsou dvě vnoučata z domu Neudorf 9: Maria Anna je psaná jako dcera † Johanna Steinze a Anny Marie Schi…kin (?) ze Schedoweitz, kdežto Wenzel (248) jako syn Wenzela Steinze a Marie Anny Rellichin (?) z Jestřebic. V soupisu 1800 je Wenzelovi 31 let (* asi 1769), narodil se tedy před svatbou z roku 1775, a „Anně Marii“ 49 let; ta je druhou manželkou. Otec se píše Wenzel, Johann i Johann Wenzel. Křest Wenzela ani první svatba zatím nalezeny nejsou, kniha 5508 začíná rokem 1774.",
+  "zdroj": "ebad. 5510/37; 5509/222; a/4270/60; a/4348/154 a 155",
+  "predek": 496
+ },
+ "N1772": {
+  "nadpis": "Wenzel Steinz st. (496): zemřel před koncem roku 1806",
+  "stav": "D",
+  "text": "Protokol o pozůstalosti po Johannu Steinzovi z Nových Osinalic č. 9, zemřelém se závětí. Dědici: vdova Anna Maria, děti Johann Wenzl (248), Joseph, Franziska, Maria Anna a Anton. Den je 29., rok 1806, zkratka měsíce je čtená nejistě (říjen nebo prosinec). Domek má převzít Anton.",
+  "zdroj": "ebad. a/4348, skeny 154 a 155",
+  "predek": 496
+ },
+ "N1773": {
+  "nadpis": "Rosina Tacznerová (243): křest 6. 7. 1787",
+  "stav": "D",
+  "text": "Snědovice 51, otec Franz Tatschner, domkář. Souhlasí s věkem 32 let při svatbě roku 1820 (věk podle přepisu z pomocného čtení) a s dvojím číslem domu 51/30 u svatby. Věk 70 let při úmrtí roku 1851 byl nadsazený, dosavadní odhad narození asi 1781 neplatí.",
+  "zdroj": "SOA Litoměřice, Chcebuz 60/5, sken 145 (fol. 8)",
+  "predek": 243
+ },
+ "N1774": {
+  "nadpis": "Anton Heller (242) × Rosina Tacznerová (243): svatba 26. 4. 1820",
+  "stav": "D",
+  "text": "Snědovice 51/30. Ženich 29 let, syn Antona a Magdaleny Hellerových, domkářů ze Želíz 41, matka rozená Klimplin ze Želíz. Nevěsta je dcera Franze a Anny [Elisabethy] Tatschnerových, domkářů ze Snědovic 51/30, matka rozená Brüchin (?) ze Strachal. Příjmení matky (487) tedy může být Brüch nebo Brich, dříve čteno Brückner.",
+  "zdroj": "SOA Litoměřice, Chcebuz 60/13, sken 52",
+  "predek": 243
+ },
+ "N1778": {
+  "nadpis": "Wenzel Steinz (248): křest 14. 12. 1768, Mühlberg",
+  "stav": "D",
+  "text": "Narozen 13. 12. 1768, pokřtěn 14. 12. 1768: „Johann Wentzl“, otec Johann Wentzl Steintz, matka Maria Elisabetha, rozená [Bruchin / Brauchin ?] (příjmení nečitelné), podruzi (Hintersassen) panství, Mühlberg. Kmotr Johann, syn Christopha Siebitzera (?) z Osinalic, svědci mj. Joseph Laster z Osinalic. Souhlasí otec (Johann Wenzel Steinz), ves, věk 31 let v soupisu 1800 a 51 let v soupisu 1819 a úmrtí matky v domě Mühlberg 9. Matka se tedy jmenovala Maria Elisabetha, ne Marie Anna; „Rellich z Jestřebic“ z křtu 1819 se zápisem nesouhlasí a příjmení matky zůstává nejisté.",
+  "zdroj": "ebad. 5507/176 (Horní Vidim 02, str. 348, vlevo nahoře)",
+  "predek": 248
+ },
+ "N1779": {
+  "nadpis": "Maria Elisabetha, první žena Johanna Wenzela Steinze (497): † 22. 10. 1774",
+  "stav": "D",
+  "text": "Mühlberg 9, 25 let: „Maria Elisabetha, Joannis Steintz uxor“, hřbitov farní. Souhlasí dům 9, manžel a poslední sňatek vdovce 31. 1. 1775. Narodila se tedy asi 1749 a roku 1768 jí bylo asi 19 let. V témže domě zemřeli děti Johanna Steinze: 1772 Johannes (zápis 5511/63 vpravo, den nečten) a v říjnu 1774 neuvedená dcera zkřtěná v nouzi (5511/70 vlevo, 12. 10.?).",
+  "zdroj": "ebad. 5511/70 (Horní Vidim 06, str. 68 vlevo uprostřed); děti 5511/63 a 5511/70",
+  "predek": 497
+ },
+ "N1780": {
+  "nadpis": "Joseph Stohr (508) × Katharina Kralová (509): svatba 22. 11. 1778",
+  "stav": "D",
+  "text": "Svatba 22. 11. 1778 v Chcebuzi, Ješovice 10: Josephus, syn polosedláka Johanna Georga Stohra z Ješovic, a Catharina, dcera zemřelého polosedláka Josepha Krala ze Stračí. Svědci Wenzel Jandausch z Ješovic a Joseph, syn zemřelého Josepha Krala ze Stračí (bratr nevěsty). Oddával Jodocus Pux. Otec ženicha (Johann Georg) v roce 1778 žil. Christoph Stohr († před 23. 11. 1777) otcem není. Matka ženicha zůstává neznámá, svatba Johanna Georga Stohra s Dorothea Grafin (?) z 27. 10. 1748 je jen stopa.",
+  "zdroj": "FamilySearch, Chcebuz 1747–1784, snímek 347 (S3HT-65T9-H2Z), s. 686; obraz stažené/rucne/fs/Chcebuz_1747-1784__347_S3HT-65T9-H2Z.jpg",
+  "predek": 508
+ },
+ "N1781": {
+  "nadpis": "Johann Josef Beneš (244): † 4. 3. 1865, Vehlovice 81",
+  "stav": "D",
+  "text": "Domkář Josef Beneš z Vehlovic 81, zemřel 4. 3. 1865 v 9 hodin ráno, pohřben 6. 3., 61 let, tuberkulóza. Věk 61 let (narozen asi 1804) nesouhlasí s křtem 21. 9. 1797 (7615/116), tomu by bylo 67 let; křest zůstává P. V Liběchově do roku 1806 jiný Josef Beneš z naší rodiny není.",
+  "zdroj": "ebad. 7632/110 (Liběchov 13); Vehlovice 7615/116–125, 7617/216, 7631/114–122",
+  "predek": 244
+ },
+ "N1782": {
+  "nadpis": "Jan Beneš (488): † 3. 6. 1818, Vehlovice 23",
+  "stav": "D",
+  "text": "Domkář Johann Benesch, Vehlovice 23, zemřel 3. 6. 1818, pohřben 5. 6., 86 let (druhá číslice čtena jako 6), sešlost věkem. Narodil se tedy asi 1732.",
+  "zdroj": "ebad. 7631/123 (Liběchov 12, s. 32 vlevo nahoře)",
+  "predek": 488
+ },
+ "N1783": {
+  "nadpis": "Anna Benešová (489): † 10. 12. 1824, Vehlovice 23",
+  "stav": "P",
+  "text": "Anna Benesch, podruhyně, Vehlovice 23, zemřela 10. 12. 1824, pohřbena 12. 12., 70 let, otok. Narodila se tedy asi 1754. Manžel v zápisu není, souhlasí jméno, dům 23 a to, že roku 1828 byla zemřelá.",
+  "zdroj": "ebad. 7631/126 (Liběchov 12, s. 39 vpravo nahoře)",
+  "predek": 489
+ },
+ "N1784": {
+  "nadpis": "Wenzel Steinz st. (496) × Maria Elisabetha (497): svatba před 1768 nenalezena",
+  "stav": "P",
+  "text": "Svatby Horní Vidim 05 (5510) od roku 1758 do února 1774 (skeny 3 až 35) jsou přečtené, ženich Steinz tam není. Matka byla roku 1774 stará 25 let, svatba tedy asi 1766–1768; možná byla v farnosti nevěsty nebo je mezi nenačtenými zápisy 1767. Zbývá nepřečtené léto 1767 (sken 20 vpravo) a kniha Jestřebic.",
+  "zdroj": "ebad. 5510/3–35",
+  "predek": 496
  }
 }

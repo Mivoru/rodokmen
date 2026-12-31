@@ -1638,7 +1638,13 @@
   "id": "a242-a243",
   "otec": "a242",
   "matka": "a243",
-  "svatba": null,
+  "svatba": {
+   "text": "26. 4. 1820 Snědovice 51/30",
+   "rok": 1820,
+   "typ": "přesně",
+   "datum": "1820-04-26",
+   "misto": "Snědovice"
+  },
   "stav": "D",
   "nalezy": []
  },
@@ -5494,7 +5500,13 @@
   "id": "a246-a247",
   "otec": "a246",
   "matka": "a247",
-  "svatba": null,
+  "svatba": {
+   "text": "16. 2. 1813 Mlazice",
+   "rok": 1813,
+   "typ": "přesně",
+   "datum": "1813-02-16",
+   "misto": "Mlazice"
+  },
   "stav": "D",
   "nalezy": []
  },
@@ -5502,9 +5514,17 @@
   "id": "a494-a495",
   "otec": "a494",
   "matka": "a495",
-  "svatba": null,
+  "svatba": {
+   "text": "28. 1. 1776 Mlazické vinice 92",
+   "rok": 1776,
+   "typ": "přesně",
+   "datum": "1776-01-28",
+   "misto": "Mlazice"
+  },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1759"
+  ]
  },
  {
   "id": "x-a63",
@@ -5526,7 +5546,13 @@
   "id": "a508-a509",
   "otec": "a508",
   "matka": "a509",
-  "svatba": null,
+  "svatba": {
+   "text": "22. 11. 1778 Ješovice 10 (Chcebuz)",
+   "rok": 1778,
+   "typ": "přesně",
+   "datum": "1778-11-22",
+   "misto": "Ješovice"
+  },
   "stav": "D",
   "nalezy": []
  },
@@ -7223,9 +7249,16 @@
   "id": "a230-a231",
   "otec": "a230",
   "matka": "a231",
-  "svatba": null,
+  "svatba": {
+   "text": "7. 5. 1805",
+   "rok": 1805,
+   "typ": "přesně",
+   "datum": "1805-05-07"
+  },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1732"
+  ]
  },
  {
   "id": "a232-a233",
@@ -7353,8 +7386,14 @@
   "id": "a928-a929",
   "otec": "a928",
   "matka": "a929",
-  "svatba": null,
-  "stav": "P",
+  "svatba": {
+   "text": "17. 11. 1733 Mešno",
+   "rok": 1733,
+   "typ": "přesně",
+   "datum": "1733-11-17",
+   "misto": "Mešno"
+  },
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -7867,8 +7906,14 @@
   "id": "pd203_1-pd203",
   "otec": "pd203_1",
   "matka": "pd203",
-  "svatba": null,
-  "stav": "P",
+  "svatba": {
+   "text": "19. 7. 1767 Mešno",
+   "rok": 1767,
+   "typ": "přesně",
+   "datum": "1767-07-19",
+   "misto": "Mešno"
+  },
+  "stav": "D",
   "nalezy": []
  },
  {
@@ -8348,30 +8393,46 @@
   "id": "a460-a461",
   "otec": "a460",
   "matka": "a461",
-  "svatba": null,
+  "svatba": {
+   "text": "10. 8. 1773",
+   "rok": 1773,
+   "typ": "přesně",
+   "datum": "1773-08-10"
+  },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1740"
+  ]
  },
  {
   "id": "a462-a463",
   "otec": "a462",
   "matka": "a463",
-  "svatba": null,
+  "svatba": {
+   "text": "23. 1. 1781",
+   "rok": 1781,
+   "typ": "přesně",
+   "datum": "1781-01-23"
+  },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "N1741"
+  ]
  },
  {
   "id": "fraimarm-fraimar",
   "otec": "fraimarm",
   "matka": "fraimar",
   "svatba": {
-   "text": "před březnem 1807",
-   "rok": 1807,
-   "typ": "před"
+   "text": "16. 4. 1799",
+   "rok": 1799,
+   "typ": "přesně",
+   "datum": "1799-04-16"
   },
   "stav": "D",
   "nalezy": [
-   "N1701"
+   "N1701",
+   "N1743"
   ]
  },
  {
@@ -8431,6 +8492,173 @@
  {
   "id": "a982-x",
   "otec": "a982",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a492-a493",
+  "otec": "a492",
+  "matka": "a493",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "skaant-skaantm",
+  "otec": "skaant",
+  "matka": "skaantm",
+  "svatba": {
+   "text": "11. 1. 1813 Mlazice",
+   "rok": 1813,
+   "typ": "přesně",
+   "datum": "1813-01-11",
+   "misto": "Mlazice"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a496-a497",
+  "otec": "a496",
+  "matka": "a497",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a498-a499",
+  "otec": "a498",
+  "matka": "a499",
+  "svatba": null,
+  "stav": "P",
+  "nalezy": []
+ },
+ {
+  "id": "ra4fr2-ra4fr2m",
+  "otec": "ra4fr2",
+  "matka": "ra4fr2m",
+  "svatba": {
+   "text": "19. 11. 1878 Kněžice",
+   "rok": 1878,
+   "typ": "přesně",
+   "datum": "1878-11-19",
+   "misto": "Kněžice"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "ra4annm-ra4ann",
+  "otec": "ra4annm",
+  "matka": "ra4ann",
+  "svatba": {
+   "text": "3. 2. 1862 Kněžice",
+   "rok": 1862,
+   "typ": "přesně",
+   "datum": "1862-02-03",
+   "misto": "Kněžice"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a926-a927",
+  "otec": "a926",
+  "matka": "a927",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "N1736"
+  ]
+ },
+ {
+  "id": "a920-a921",
+  "otec": "a920",
+  "matka": "a921",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a922-x",
+  "otec": "a922",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a924-a925",
+  "otec": "a924",
+  "matka": "a925",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a924-fraivet",
+  "otec": "a924",
+  "matka": "fraivet",
+  "svatba": {
+   "text": "5. 3. 1764",
+   "rok": 1764,
+   "typ": "přesně",
+   "datum": "1764-03-05"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1749"
+  ]
+ },
+ {
+  "id": "lischy-silmar82",
+  "otec": "lischy",
+  "matka": "silmar82",
+  "svatba": {
+   "text": "6. 11. 1808",
+   "rok": 1808,
+   "typ": "přesně",
+   "datum": "1808-11-06"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1750"
+  ]
+ },
+ {
+  "id": "a462-slaanna",
+  "otec": "a462",
+  "matka": "slaanna",
+  "svatba": {
+   "text": "4. 7. 1809",
+   "rok": 1809,
+   "typ": "přesně",
+   "datum": "1809-07-04"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1754"
+  ]
+ },
+ {
+  "id": "a496-stzsch",
+  "otec": "a496",
+  "matka": "stzsch",
+  "svatba": {
+   "text": "31. 1. 1775 Mühlberg 9 (Nové Osinalice)",
+   "rok": 1775,
+   "typ": "přesně",
+   "datum": "1775-01-31",
+   "misto": "Osinalice"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a1016-x",
+  "otec": "a1016",
   "matka": null,
   "svatba": null,
   "stav": "D",
