@@ -1943,9 +1943,9 @@
    "typ": "asi"
   },
   "umrti": {
-   "text": "před březnem 1849",
-   "rok": 1849,
-   "typ": "před"
+   "text": "mezi zářím 1827 a březnem 1849",
+   "rok": 1827,
+   "typ": "mezi"
   },
   "popis": "obecní slouha (pastýř), Žantov 6",
   "stav": "D",
@@ -1980,14 +1980,21 @@
    "rok": 1788,
    "typ": "asi"
   },
-  "umrti": null,
+  "umrti": {
+   "text": "13. 9. 1827 Žantov 6, 40 let",
+   "rok": 1827,
+   "typ": "přesně",
+   "datum": "1827-09-13",
+   "misto": "Žantov 6"
+  },
   "popis": "ze Žantova, dcera Václava Vosáhla",
   "stav": "D",
-  "prameny": "148-13 sken 64: při svatbě syna 1857 psaná Marie, stejně i při křtu syna 1824 (95-4 sken 200) a snad 1848; jinde Magdalena",
+  "prameny": "148-13 sken 64: při svatbě syna 1857 psaná Marie, stejně i při křtu syna 1824 (95-4 sken 200) a snad 1848; jinde Magdalena; úmrtí 95-12 sken 96",
   "nalezy": [
    "N1259",
    "N1827",
-   "N1829"
+   "N1829",
+   "N1836"
   ],
   "povolani": [],
   "mista": [
@@ -84812,6 +84819,42 @@
   ],
   "prijmeni": "Miffek",
   "rokRazeni": 1903,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "mal-magd1826",
+  "jmeno": "Magdalena Malátová",
+  "pohlavi": "F",
+  "predek": false,
+  "generace": 7,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": {
+   "text": "1826 Žantov 6 (jen rejstřík)",
+   "rok": 1826,
+   "typ": "přesně",
+   "misto": "Žantov 6"
+  },
+  "umrti": {
+   "text": "17. 2. 1827 Žantov 6, 1 rok",
+   "rok": 1827,
+   "typ": "přesně",
+   "datum": "1827-02-17",
+   "misto": "Žantov 6"
+  },
+  "popis": "",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1837"
+  ],
+  "povolani": [],
+  "mista": [
+   "Žantov"
+  ],
+  "prijmeni": "Malátová",
+  "rokRazeni": 1826,
   "pres": [],
   "jistota": "dolozeno"
  }
