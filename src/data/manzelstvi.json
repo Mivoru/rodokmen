@@ -369,9 +369,17 @@
   "id": "a424-a425",
   "otec": "a424",
   "matka": "a425",
-  "svatba": null,
+  "svatba": {
+   "text": "2. 3. 1813 Žantov 7",
+   "rok": 1813,
+   "typ": "přesně",
+   "datum": "1813-03-02",
+   "misto": "Žantov 7"
+  },
   "stav": "D",
-  "nalezy": []
+  "nalezy": [
+   "1829"
+  ]
  },
  {
   "id": "a426-a427",
@@ -8830,5 +8838,23 @@
   "svatba": null,
   "stav": "D",
   "nalezy": []
+ },
+ {
+  "id": "a468-a469",
+  "otec": "a468",
+  "matka": "a469",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a848-x",
+  "otec": "a848",
+  "matka": null,
+  "svatba": null,
+  "stav": "P",
+  "nalezy": [
+   "1829"
+  ]
  }
 ]

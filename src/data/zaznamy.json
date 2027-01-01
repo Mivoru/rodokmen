@@ -9350,5 +9350,47 @@
   "text": "Žantov 6: 16. 6. 1824 narozen i pokřtěn Václav; otec Václav Malát, obecní slouha (pastýř), matka Marie, dcera zemřelého Václava Vosáhla. Kmotři Jan Draský (?) a Josef Jon z Vinar, Jan Pšenička, chalupník ze Žantova. Poznámka: křestní list vydán k sňatku 13. 6. 1857 (čtení data z výřezu). Dům i zaměstnání otce souhlasí se svatbou 1857.",
   "zdroj": "95-4 sken 200 (str. 220); rejstřík 95-14 sken 101",
   "predek": 212
+ },
+ "N1828": {
+  "nadpis": "Anna Šroubková (469), manželka Jiřího Šroubka (468): úmrtí 1780",
+  "stav": "D",
+  "text": "Pohřbena 12. 10. 1780 v Těnovicích: Anna Schraubkowa, manželka Jiřího Šroubka, sedláka z Vohřeled č. 33, 52 let (* asi 1728). Dům i manžel souhlasí. Že je matkou Vojtěcha (234), Tomáše a Václava, je P: v roce 1798 je druhá manželka Kateřina jejich macecha a jiná dřívější manželka doložena není, vyloučit ji ale nelze.",
+  "zdroj": "Porta, Těnovice 12 (ID 30069536), sken 90, str. 172",
+  "predek": 469
+ },
+ "N1829": {
+  "nadpis": "Václav Malát (424) × Marie Vosáhlová (425): svatba 2. 3. 1813 Žantov 7",
+  "stav": "D",
+  "text": "Lužec, Žantov č. 7, 2. 3. 1813: ženich Václav, syn Jana Maláta, podruha na panství dymokurském (obec čtu nejistě), sám podruh, 30 let, svobodný; nevěsta Mařena (Marie), dcera Václava Vosáhly, chalupníka, 25 let, svobodná. Svědkové Jan Donát a Matěj Donát, baráčníci a kostelníci. Rejstřík 95-14 sken 28 má místo 2. března zkratku, která vypadá jako leden; platí zápis. Václav Vosáhlo, chalupník ze Žantova 7, svědčí i u svateb 1809 až 1811 na téže straně.",
+  "zdroj": "95-9 sken 52 (fol. 107); rejstřík 95-14 sken 28",
+  "predek": 424
+ },
+ "N1830": {
+  "nadpis": "Sčítání 1921, Žlunice 14: rodina Josefa Miffka (54) a Anny (55)",
+  "stav": "D",
+  "text": "Majitel domu Josef Mifek, samostatný hospodář, ženatý, nar. v Milíčevsi, srpen 1860 (den nejistý, 13. až 19.; třetí číslice roku pod úřední značkou, může být 1850; křest v databázi říká 17. 7. 1854, neměněno). Manželka Anna, nar. v březnu 1871 ve Velkých Kozojedech. Děti narozené ve Žlunicích: Václav (srpen 1895), Vincenc (1. 7. 1897), Anna (5. 4. 1899), Emil (6. 9., rok nejspíš 1905), Jaroslav (únor 1903).",
+  "zdroj": "Sčítání 1921 Žlunice, č. p. 14, sken 71 (sběrný arch sken 68)",
+  "predek": 54
+ },
+ "N1831": {
+  "nadpis": "Sčítání 1869, Chotělice 17: František Procházka, bratr Marie a Františky (105)",
+  "stav": "D",
+  "text": "Byt II v č. 17: František Procházka, nar. 1825 v Chotělicích, ženatý, nádeník; manželka Františka, nar. 1825 ve Zbeři; děti Anna (1851), Jan (14. 11. 1856, přiložen křestní list: syn Františka a Františky) a Marie (1862). Byt I: krejčí Jan Hochmal s rodinou, příbuzenství není známo.",
+  "zdroj": "Sčítání 1869 Chotělice, č. p. 17, skeny 56 a 57",
+  "predek": 105
+ },
+ "N1832": {
+  "nadpis": "Sčítání 1869, Chotělice 30: Anna Burešová roz. Procházková (sestra 105)",
+  "stav": "D",
+  "text": "Byt II v č. 30: Václav Bureš, nar. 1828 ve Žlunicích, nádeník; manželka Anna, nar. 1830 v Chotělicích; syn Jan (7. 11. 1860, k archu přiložen křestní list). Starší synové v domácnosti nejsou.",
+  "zdroj": "Sčítání 1869 Chotělice, č. p. 30, skeny 96 a 97",
+  "predek": 105
+ },
+ "N1833": {
+  "nadpis": "Sčítání 1869, Chotělice 30: domácnost Václava Němce",
+  "stav": "D",
+  "text": "Byt I v č. 30: Václav Němec, nar. 1823 v Zásmukách, vdovec, nádeník (roku 1871 si vzal Františku Vaníčkovou, sestru 213); dcery Barbora (1842), Františka (1851, slouží ve Žlunicích), Kateřina (1854), Antonie (1865); syn Josef (13. 11. 1852, má pracovat na dráze u Děčína); vnuci od Barbory Josefa (1865) a Jan Němec (1869).",
+  "zdroj": "Sčítání 1869 Chotělice, č. p. 30, sken 97",
+  "predek": 213
  }
 }

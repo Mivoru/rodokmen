@@ -156,13 +156,28 @@
  },
  {
   "rodina": "a54-a55",
-  "dite": "a27",
+  "dite": "mi2vac",
   "stav": "D"
  },
  {
   "rodina": "a54-a55",
   "dite": "pd91",
   "stav": "P"
+ },
+ {
+  "rodina": "a54-a55",
+  "dite": "a27",
+  "stav": "D"
+ },
+ {
+  "rodina": "a54-a55",
+  "dite": "mi2jar",
+  "stav": "D"
+ },
+ {
+  "rodina": "a54-a55",
+  "dite": "mi2emil",
+  "stav": "D"
  },
  {
   "rodina": "a104-a105",
@@ -8280,21 +8295,6 @@
   "stav": "D"
  },
  {
-  "rodina": "a468-x",
-  "dite": "a234",
-  "stav": "D"
- },
- {
-  "rodina": "a468-x",
-  "dite": "pd341",
-  "stav": "P"
- },
- {
-  "rodina": "a468-x",
-  "dite": "pdsrvac",
-  "stav": "D"
- },
- {
   "rodina": "a470-a471",
   "dite": "a235",
   "stav": "D"
@@ -10262,6 +10262,26 @@
  {
   "rodina": "a850-x",
   "dite": "a425",
+  "stav": "P"
+ },
+ {
+  "rodina": "a468-a469",
+  "dite": "a234",
+  "stav": "P"
+ },
+ {
+  "rodina": "a468-a469",
+  "dite": "pd341",
+  "stav": "P"
+ },
+ {
+  "rodina": "a468-a469",
+  "dite": "pdsrvac",
+  "stav": "P"
+ },
+ {
+  "rodina": "a848-x",
+  "dite": "a424",
   "stav": "P"
  }
 ]
