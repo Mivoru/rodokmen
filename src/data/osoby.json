@@ -1253,8 +1253,8 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1825 (32 let při svatbě 1857)",
-   "rok": 1825,
+   "text": "asi 1824 Lužec (sčítání 1869; 32 let při svatbě 1857)",
+   "rok": 1824,
    "typ": "asi"
   },
   "umrti": null,
@@ -1262,7 +1262,8 @@
   "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1259"
+   "N1259",
+   "N1816"
   ],
   "povolani": [
    "baráčník"
@@ -1271,7 +1272,7 @@
    "Chotělice"
   ],
   "prijmeni": "Malát",
-  "rokRazeni": 1825,
+  "rokRazeni": 1824,
   "pres": [],
   "jistota": "dolozeno"
  },
@@ -1944,7 +1945,7 @@
    "Žantov"
   ],
   "prijmeni": "Malát",
-  "rokRazeni": 1797,
+  "rokRazeni": 1796,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -1971,7 +1972,7 @@
    "Žantov"
   ],
   "prijmeni": "Vosáhlová",
-  "rokRazeni": 1797,
+  "rokRazeni": 1796,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
@@ -2006,7 +2007,8 @@
    "129",
    "N824",
    "N833",
-   "N868"
+   "N868",
+   "N1815"
   ],
   "povolani": [
    "švec a obuvník"
@@ -5162,17 +5164,20 @@
   "vetev": 26,
   "narozeni": null,
   "umrti": {
-   "text": "po srpnu 1775",
-   "rok": 1775,
-   "typ": "po"
+   "text": "pohřben 30. 1. 1779 Chroustov 39, 61 let",
+   "rok": 1779,
+   "typ": "přesně",
+   "datum": "1779-01-30",
+   "misto": "Chroustov 39"
   },
   "popis": "sedlák, Chroustov",
   "stav": "D",
-  "prameny": "190-3 sken 197, otec nevěsty Kateřiny; svatba 190-8 sken 70",
+  "prameny": "190-3 sken 197, otec nevěsty Kateřiny; svatba 190-8 sken 70; úmrtí 190-3 sken 252 (list 249)",
   "nalezy": [
    "304",
    "N1801",
-   "N1802"
+   "N1802",
+   "N1810"
   ],
   "povolani": [
    "sedlák"
@@ -65868,18 +65873,19 @@
   "vetev": 29,
   "narozeni": null,
   "umrti": {
-   "text": "před 11. 5. 1819",
-   "rok": 1819,
-   "typ": "před"
+   "text": "po 30. 3. 1805, před 11. 5. 1819",
+   "rok": 1805,
+   "typ": "po"
   },
   "popis": "voják pluku Kinských, pak chalupník; Hořehledy 7",
   "stav": "D",
-  "prameny": "strom v PDF z 28. 12. 2026: Porta, Tenovice 08 (ID 30069532), snímek 0400",
+  "prameny": "strom v PDF z 28. 12. 2026: Porta, Tenovice 08 (ID 30069532), snímek 0400; k0383 fol. 86",
   "nalezy": [
    "N1511",
    "N1655",
    "N1657",
-   "N1665"
+   "N1665",
+   "N1812"
   ],
   "povolani": [
    "voják",
@@ -66176,12 +66182,14 @@
   "vetev": 29,
   "narozeni": null,
   "umrti": null,
-  "popis": "sedlák, Hořehledy 33",
+  "popis": "sedlák, Hořehledy 33; roku 1789 koupil grunt č. 33 pro syna Václava; žil ještě 7. 12. 1798",
   "stav": "D",
-  "prameny": "strom v PDF z 28. 12. 2026: Porta, Tenovice 08 (ID 30069532), snímek 0400",
+  "prameny": "strom v PDF z 28. 12. 2026: Porta, Tenovice 08 (ID 30069532), snímek 0400; gruntovní kniha Vohřeledy, vs Spálené Poříčí k0383 fol. 85-86",
   "nalezy": [
    "N1520",
-   "N1665"
+   "N1665",
+   "N1811",
+   "N1812"
   ],
   "povolani": [
    "sedlák"
@@ -69343,7 +69351,7 @@
    "Velké Kozojedy"
   ],
   "prijmeni": "Malát",
-  "rokRazeni": 1825,
+  "rokRazeni": 1824,
   "rokOdhad": true,
   "pres": [],
   "jistota": "pravdepodobne"
@@ -69522,11 +69530,12 @@
   "vetev": 29,
   "narozeni": null,
   "umrti": null,
-  "popis": "voják, svědek roku 1780",
-  "stav": "P",
+  "popis": "voják, svědek roku 1780; podíl po otci 1798",
+  "stav": "D",
   "prameny": "",
   "nalezy": [
-   "N1570"
+   "N1570",
+   "N1812"
   ],
   "povolani": [
    "voják"
@@ -69536,7 +69545,7 @@
   "rokRazeni": 1757,
   "rokOdhad": true,
   "pres": [],
-  "jistota": "pravdepodobne"
+  "jistota": "dolozeno"
  },
  {
   "id": "pd370",
@@ -81273,7 +81282,8 @@
    "N1741",
    "N1743",
    "N1747",
-   "N1754"
+   "N1754",
+   "N1813"
   ],
   "povolani": [
    "domkář",
@@ -81382,7 +81392,8 @@
   "prameny": "",
   "nalezy": [
    "N1701",
-   "N1743"
+   "N1743",
+   "N1813"
   ],
   "povolani": [],
   "mista": [
@@ -84554,6 +84565,33 @@
   "mista": [],
   "prijmeni": "Vojtíšek",
   "rokRazeni": 1688,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "dolozeno"
+ },
+ {
+  "id": "pdsrvac",
+  "jmeno": "Václav Šroubek",
+  "pohlavi": "M",
+  "predek": false,
+  "generace": 7,
+  "linie": "spachman",
+  "vetev": 29,
+  "narozeni": null,
+  "umrti": null,
+  "popis": "hospodář na gruntu č. 33 v Hořehledech od roku 1789, dřív na vojně",
+  "stav": "D",
+  "prameny": "",
+  "nalezy": [
+   "N1811",
+   "N1812"
+  ],
+  "povolani": [],
+  "mista": [
+   "Hořehledy"
+  ],
+  "prijmeni": "Šroubek",
+  "rokRazeni": 1757,
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
