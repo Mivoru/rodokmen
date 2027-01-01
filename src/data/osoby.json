@@ -1253,22 +1253,26 @@
   "linie": "pribyl",
   "vetev": 26,
   "narozeni": {
-   "text": "asi 1824 Lužec (sčítání 1869; 32 let při svatbě 1857)",
+   "text": "16. 6. 1824 Žantov 6 (32 let při svatbě 1857; sčítání 1869 uvádí Lužec)",
    "rok": 1824,
-   "typ": "asi"
+   "typ": "přesně",
+   "datum": "1824-06-16",
+   "misto": "Žantov 6"
   },
   "umrti": null,
   "popis": "baráčník, Chotělice 76",
   "stav": "D",
-  "prameny": "",
+  "prameny": "křest 95-4 sken 200 (str. 220)",
   "nalezy": [
    "N1259",
-   "N1816"
+   "N1816",
+   "N1827"
   ],
   "povolani": [
    "baráčník"
   ],
   "mista": [
+   "Žantov",
    "Chotělice"
   ],
   "prijmeni": "Malát",
@@ -1932,11 +1936,12 @@
    "rok": 1849,
    "typ": "před"
   },
-  "popis": "pastevec, Žantov 6",
+  "popis": "obecní slouha (pastýř), Žantov 6",
   "stav": "D",
-  "prameny": "",
+  "prameny": "křest syna 16. 6. 1824, 95-4 sken 200",
   "nalezy": [
-   "N1259"
+   "N1259",
+   "N1827"
   ],
   "povolani": [
    "pastýř a pastevec"
@@ -1961,11 +1966,12 @@
   "vetev": 26,
   "narozeni": null,
   "umrti": null,
-  "popis": "ze Žantova",
+  "popis": "ze Žantova, dcera Václava Vosáhla",
   "stav": "D",
-  "prameny": "148-13 sken 64: při svatbě syna 1857 psaná Marie, stejně snad i 1848; jinde Magdalena",
+  "prameny": "148-13 sken 64: při svatbě syna 1857 psaná Marie, stejně i při křtu syna 1824 (95-4 sken 200) a snad 1848; jinde Magdalena",
   "nalezy": [
-   "N1259"
+   "N1259",
+   "N1827"
   ],
   "povolani": [],
   "mista": [
@@ -84595,5 +84601,34 @@
   "rokOdhad": true,
   "pres": [],
   "jistota": "dolozeno"
+ },
+ {
+  "id": "a850",
+  "jmeno": "Václav Vosáhlo",
+  "pohlavi": "M",
+  "predek": true,
+  "cislo": 850,
+  "generace": 9,
+  "linie": "pribyl",
+  "vetev": 26,
+  "narozeni": null,
+  "umrti": {
+   "text": "před 16. 6. 1824",
+   "rok": 1824,
+   "typ": "před"
+  },
+  "popis": "",
+  "stav": "P",
+  "prameny": "křest vnuka 16. 6. 1824, 95-4 sken 200 (str. 220); jediný zápis",
+  "nalezy": [
+   "N1827"
+  ],
+  "povolani": [],
+  "mista": [],
+  "prijmeni": "Vosáhlo",
+  "rokRazeni": 1768,
+  "rokOdhad": true,
+  "pres": [],
+  "jistota": "pravdepodobne"
  }
 ]

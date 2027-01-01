@@ -8822,5 +8822,13 @@
   "nalezy": [
    "N1809"
   ]
+ },
+ {
+  "id": "a850-x",
+  "otec": "a850",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
  }
 ]
