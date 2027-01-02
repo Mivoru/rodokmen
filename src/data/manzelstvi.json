@@ -8856,5 +8856,423 @@
   "nalezy": [
    "1829"
   ]
+ },
+ {
+  "id": "x-w1mmm",
+  "otec": null,
+  "matka": "w1mmm",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "prfr3-prfr3_1",
+  "otec": "prfr3",
+  "matka": "prfr3_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "p5dm2-p5dm2_1",
+  "otec": "p5dm2",
+  "matka": "p5dm2_1",
+  "svatba": {
+   "text": "17. 5. 1881 Smidary",
+   "rok": 1881,
+   "typ": "přesně",
+   "datum": "1881-05-17",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1965"
+  ]
+ },
+ {
+  "id": "cjm2-cjm2_1",
+  "otec": "cjm2",
+  "matka": "cjm2_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "c6f1-c6f1_1",
+  "otec": "c6f1",
+  "matka": "c6f1_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "c6f2-c6f2_1",
+  "otec": "c6f2",
+  "matka": "c6f2_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "x-duh1",
+  "otec": null,
+  "matka": "duh1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "plannd2_1-plannd2",
+  "otec": "plannd2_1",
+  "matka": "plannd2",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "mianna_1-mianna",
+  "otec": "mianna_1",
+  "matka": "mianna",
+  "svatba": {
+   "text": "3. 10. 1859 Milíčeves",
+   "rok": 1859,
+   "typ": "přesně",
+   "datum": "1859-10-03",
+   "misto": "Milíčeves"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "erjosd1_1-erjosd1",
+  "otec": "erjosd1_1",
+  "matka": "erjosd1",
+  "svatba": {
+   "text": "29. 6. 1830 Robousy",
+   "rok": 1830,
+   "typ": "přesně",
+   "datum": "1830-06-29",
+   "misto": "Robousy"
+  },
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "mifra2_1-mifra2",
+  "otec": "mifra2_1",
+  "matka": "mifra2",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "fl3-fl3_1",
+  "otec": "fl3",
+  "matka": "fl3_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "plvac-plvac_2",
+  "otec": "plvac",
+  "matka": "plvac_2",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "w1fjo_1-w1fjo",
+  "otec": "w1fjo_1",
+  "matka": "w1fjo",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "du6-du6_1",
+  "otec": "du6",
+  "matka": "du6_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "x-a215",
+  "otec": null,
+  "matka": "a215",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "c6f3-c6f3_1",
+  "otec": "c6f3",
+  "matka": "c6f3_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "p5dor_2-p5dor_3",
+  "otec": "p5dor_2",
+  "matka": "p5dor_3",
+  "svatba": {
+   "text": "25. 4. 1881 Smidary",
+   "rok": 1881,
+   "typ": "přesně",
+   "datum": "1881-04-25",
+   "misto": "Smidary"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1967"
+  ]
+ },
+ {
+  "id": "vjfrah1-c6fh2",
+  "otec": "vjfrah1",
+  "matka": "c6fh2",
+  "svatba": {
+   "text": "8. 10. 1895",
+   "rok": 1895,
+   "typ": "přesně",
+   "datum": "1895-10-08"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1971"
+  ]
+ },
+ {
+  "id": "pr40-pr40_1",
+  "otec": "pr40",
+  "matka": "pr40_1",
+  "svatba": {
+   "text": "22. 2. 1897",
+   "rok": 1897,
+   "typ": "přesně",
+   "datum": "1897-02-22"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N1975"
+  ]
+ },
+ {
+  "id": "vkfra-vkfra_1",
+  "otec": "vkfra",
+  "matka": "vkfra_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "cjmarh4-cjmarh4_1",
+  "otec": "cjmarh4",
+  "matka": "cjmarh4_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "w1ann_d1-oud1_1",
+  "otec": "w1ann_d1",
+  "matka": "oud1_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "cjmarh1-cjmarh1_1",
+  "otec": "cjmarh1",
+  "matka": "cjmarh1_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "x-w1ann_d4",
+  "otec": null,
+  "matka": "w1ann_d4",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "x-duc4",
+  "otec": null,
+  "matka": "duc4",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "m64-vjvach4",
+  "otec": "m64",
+  "matka": "vjvach4",
+  "svatba": {
+   "text": "27. 1. 1901",
+   "rok": 1901,
+   "typ": "přesně",
+   "datum": "1901-01-27"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N2003"
+  ]
+ },
+ {
+  "id": "w1ann_d3-oud3_1",
+  "otec": "w1ann_d3",
+  "matka": "oud3_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "vjvach2-vjv2_1",
+  "otec": "vjvach2",
+  "matka": "vjv2_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "dujos_m-dujos",
+  "otec": "dujos_m",
+  "matka": "dujos",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "c6fh4-c6fh4_1",
+  "otec": "c6fh4",
+  "matka": "c6fh4_1",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "w1fne3-vjfrah4",
+  "otec": "w1fne3",
+  "matka": "vjfrah4",
+  "svatba": {
+   "text": "1900",
+   "rok": 1900,
+   "typ": "přesně"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N2025"
+  ]
+ },
+ {
+  "id": "korbmat-skrdor",
+  "otec": "korbmat",
+  "matka": "skrdor",
+  "svatba": {
+   "text": "po 2. 2. 1744 Chválenice",
+   "rok": 1744,
+   "typ": "po",
+   "misto": "Chválenice"
+  },
+  "stav": "D",
+  "nalezy": [
+   "N2030"
+  ]
+ },
+ {
+  "id": "ks60_3-ksfrm",
+  "otec": "ks60_3",
+  "matka": "ksfrm",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "N2037"
+  ]
+ },
+ {
+  "id": "a54-x",
+  "otec": "a54",
+  "matka": null,
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "pd338-sm1mar",
+  "otec": "pd338",
+  "matka": "sm1mar",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "pd188-cvbar",
+  "otec": "pd188",
+  "matka": "cvbar",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "N2046"
+  ]
+ },
+ {
+  "id": "sm1fra-smjos",
+  "otec": "sm1fra",
+  "matka": "smjos",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "N2047"
+  ]
+ },
+ {
+  "id": "sm2jan-smani",
+  "otec": "sm2jan",
+  "matka": "smani",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "N2049"
+  ]
+ },
+ {
+  "id": "mi3va2-mi3va2an",
+  "otec": "mi3va2",
+  "matka": "mi3va2an",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "N2056"
+  ]
+ },
+ {
+  "id": "stoc1-stoc2",
+  "otec": "stoc1",
+  "matka": "stoc2",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
+ },
+ {
+  "id": "a54-mi54kat",
+  "otec": "a54",
+  "matka": "mi54kat",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": [
+   "N2053"
+  ]
+ },
+ {
+  "id": "du1_1-du1b",
+  "otec": "du1_1",
+  "matka": "du1b",
+  "svatba": null,
+  "stav": "D",
+  "nalezy": []
  }
 ]
